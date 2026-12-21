@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DA-07 — Điểm ảnh thô vs Biểu đồ màu (36 loại nông sản)</title>
+  <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="app-shell d-lg-flex">
+    <!-- SIDEBAR DỌC BÊN TRÁI (Offcanvas trên < lg, cố định trên >= lg) -->
+    <aside id="app-sidebar" class="app-sidebar offcanvas-lg offcanvas-start" tabindex="-1" aria-labelledby="sidebar-brand-title">
+      <div class="offcanvas-header d-lg-none justify-content-between align-items-center px-3 pt-3 pb-2">
+        <span id="sidebar-brand-title" class="fw-bold text-white">DA-07 · Menu</span>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#app-sidebar" aria-label="Đóng menu"></button>
+      </div>
+
+      <div class="offcanvas-body flex-column p-3">
+        <div class="d-none d-lg-block px-2 pb-3 mb-2">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <span class="badge mono px-2 py-1" style="background-color: #ffffff; color: var(--accent-primary);">DA-07</span>
+            <span class="fw-bold text-white">36 Nông sản</span>
+          </div>
+          <div class="small sidebar-brand-sub">Điểm ảnh thô vs Biểu đồ màu</div>
+        </div>
+
+        <nav aria-label="Điều hướng 6 màn hình">
+          <div class="sidebar-section-label">Dữ liệu &amp; Mô hình</div>
+          <ul class="nav flex-column sidebar-nav gap-1" role="tablist" aria-orientation="vertical">
+            <li class="nav-item" role="presentation">
+              <button type="button" id="tab-screen-1" class="nav-link tab-btn active" role="tab" aria-selected="true" aria-controls="screen-1" data-screen="screen-1">
+                <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+                <span>Dữ liệu &amp; Nhánh</span>
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button type="button" id="tab-screen-2" class="nav-link tab-btn" role="tab" aria-selected="false" aria-controls="screen-2" data-screen="screen-2">
+                <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm-7 7H3v4c0 1.1.9 2 2 2h4v-2H5v-4zM5 5h4V3H5c-1.1 0-2 .9-2 2v4h2V5zm14-2h-4v2h4v4h2V5c0-1.1-.9-2-2-2zm0 16h-4v2h4c1.1 0 2-.9 2-2v-4h-2v4z"/></svg>
+                <span>Phân loại ảnh</span>
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button type="button" id="tab-screen-3" class="nav-link tab-btn" role="tab" aria-selected="false" aria-controls="screen-3" data-screen="screen-3">
+                <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z"/></svg>
+                <span>Huấn luyện</span>
+              </button>
+            </li>
+
+            <li class="sidebar-section-label mt-2" role="presentation">Phân tích</li>
+            <li class="nav-item" role="presentation">
+              <button type="button" id="tab-screen-4" class="nav-link tab-btn" role="tab" aria-selected="false" aria-controls="screen-4" data-screen="screen-4">
+                <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7" cy="14" r="3"/><circle cx="11" cy="6" r="3"/><circle cx="16.6" cy="17.6" r="2.4"/></svg>
+                <span>Giảm chiều PCA</span>
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button type="button" id="tab-screen-5" class="nav-link tab-btn" role="tab" aria-selected="false" aria-controls="screen-5" data-screen="screen-5">
+                <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9h4v11H4zm12 4h4v7h-4zm-6-9h4v16h-4z"/></svg>
+                <span>Kết quả</span>
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button type="button" id="tab-screen-6" class="nav-link tab-btn" role="tab" aria-selected="false" aria-controls="screen-6" data-screen="screen-6">
+                <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 11V3h-7v3H9V3H2v8h7V8h2v10h4v3h7v-8h-7v3h-2V8h2v3z"/></svg>
+                <span>Song song &amp; Phả hệ</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- VÙNG NỘI DUNG CHÍNH BÊN PHẢI -->
+    <div class="app-main">
+      <header class="mobile-topbar sticky-top d-lg-none px-3 py-2">
+        <div class="d-flex align-items-center justify-content-between gap-2">
+          <div class="d-flex align-items-center gap-2">
+            <button type="button" class="btn btn-outline-secondary" data-bs-toggle="offcanvas" data-bs-target="#app-sidebar" aria-controls="app-sidebar" aria-label="Mở menu điều hướng">
+              Menu
+            </button>
+            <span class="badge mono px-2 py-1" style="background-color: var(--accent-primary); color: #ffffff;">DA-07</span>
+            <span class="fw-bold text-truncate">36 loại nông sản</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="container-fluid py-4 px-3 px-md-4">
+        <div id="error-banner" class="alert alert-danger border-0 d-flex flex-wrap align-items-center justify-content-between gap-2 is-hidden" role="alert">
+          <span id="error-message" class="fw-semibold"></span>
+          <div class="d-flex gap-2">
+            <button type="button" id="btn-retry-load" class="btn btn-danger">Thử lại</button>
+            <button type="button" id="btn-dismiss-error" class="btn btn-outline-danger">Đóng</button>
+          </div>
+        </div>
+
+        <!-- MÀN HÌNH 1: GRID 4 KPI -> 3 NHÁNH -> 2 CỘT (BIỂU ĐỒ + ẢNH MẪU) -> BẢNG FULL-WIDTH -->
+        <section id="screen-1" class="screen-panel is-active" role="tabpanel" aria-labelledby="tab-screen-1">
+          <h1 class="h4 fw-bold mb-3">Dữ liệu &amp; Ba nhánh biểu diễn</h1>
+
+          <div id="kpi-grid" class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3 mb-3">
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Ảnh gốc (Kaggle)</div>
+                  <div id="kpi-goc" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="kpi-goc-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Đã lọc trùng &amp; xung đột</div>
+                  <div id="kpi-loai" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="kpi-loai-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Tập sạch duy nhất</div>
+                  <div id="kpi-sach" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="kpi-sach-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Chia phân tầng (0% rò rỉ)</div>
+                  <div id="kpi-chia" class="fs-4 fw-bold mono mb-1 text-nowrap">—</div>
+                  <div id="kpi-chia-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- SƠ ĐỒ QUY TRÌNH & BA NHÁNH BIỂU DIỄN -->
+          <div class="card mb-3" aria-label="Quy trình xử lý ba nhánh biểu diễn">
+            <div class="card-body py-3">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <span class="fw-semibold">Quy trình xử lý (fit PCA chỉ trên Train · 0% rò rỉ dữ liệu)</span>
+                <span class="small text-secondary mono">Ảnh gốc → Chuẩn hóa 64×64 RGB → 3 nhánh song song → Đánh giá Val/Test</span>
+              </div>
+              <div class="row row-cols-1 row-cols-md-3 g-2">
+                <div class="col">
+                  <div class="p-2 px-3 rounded branch-surface-pixel h-100">
+                    <div class="fw-bold"><span aria-hidden="true">●</span> Nhánh 1: Điểm ảnh thô</div>
+                    <div class="small branch-sub">12.288 chiều (64×64×3) → PCA SVD tự viết → Tâm lớp / k-NN / LogReg</div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="p-2 px-3 rounded branch-surface-color h-100">
+                    <div class="fw-bold"><span aria-hidden="true">■</span> Nhánh 2: Biểu đồ màu HSV</div>
+                    <div class="small branch-sub">B=32 (96 chiều, trần hạng 93d) → PCA SVD tự viết → Bảo toàn phân bố màu</div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="p-2 px-3 rounded branch-surface-fusion h-100">
+                    <div class="fw-bold"><span aria-hidden="true">▲</span> Nhánh 3: Ghép &amp; Phân tầng 2 bậc</div>
+                    <div class="small branch-sub">Chuẩn hóa L2 ghép N1+N2 → Phân lớp phẳng hoặc B8 (6 nhóm cha → 36 lớp)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HÀNG 2 CỘT: BIỂU ĐỒ PHÂN BỐ + ẢNH MẪU & TÂM LỚP -->
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-xl-6">
+              <div class="card h-100">
+                <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+                  <div>
+                    <h2 class="h5 fw-semibold mb-0">Phân bố 36 lớp</h2>
+                    <p id="chart-summary-note" class="small text-secondary mb-0"></p>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <div class="btn-group" role="group" aria-label="Chế độ biểu đồ">
+                      <button type="button" id="btn-chart-sach" class="btn btn-outline-primary active" data-mode="sach">Tập sạch</button>
+                      <button type="button" id="btn-chart-loc" class="btn btn-outline-primary" data-mode="loc">Sạch vs Loại</button>
+                    </div>
+                    <label for="chart-sort-select" class="visually-hidden">Sắp xếp biểu đồ</label>
+                    <select id="chart-sort-select" class="form-select w-auto">
+                      <option value="tong_giam">Giảm dần</option>
+                      <option value="tong_tang">Tăng dần</option>
+                      <option value="ten_az">A → Z</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="chart-wrap">
+                    <canvas id="class-dist-canvas" class="chart-canvas" aria-label="Biểu đồ phân bố ảnh theo 36 lớp"></canvas>
+                    <div id="class-dist-tooltip" class="chart-tooltip is-hidden"></div>
+                  </div>
+                  <div id="chart-legend" class="d-flex flex-wrap gap-3 align-items-center mt-2 text-secondary"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-xl-6">
+              <div class="card h-100">
+                <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+                  <h2 class="h5 fw-semibold mb-0">Ảnh mẫu &amp; Tâm lớp</h2>
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <label for="sample-class-select" class="visually-hidden">Chọn lớp</label>
+                    <select id="sample-class-select" class="form-select w-auto"></select>
+                    <label for="sample-split-select" class="visually-hidden">Chọn tập</label>
+                    <select id="sample-split-select" class="form-select w-auto">
+                      <option value="train">Train</option>
+                      <option value="val">Val</option>
+                      <option value="test">Test</option>
+                      <option value="tat_ca">Tất cả</option>
+                    </select>
+                    <label for="sample-limit-select" class="visually-hidden">Số lượng mẫu</label>
+                    <select id="sample-limit-select" class="form-select w-auto">
+                      <option value="8">8</option>
+                      <option value="12" selected>12</option>
+                      <option value="18">18</option>
+                    </select>
+                    <div class="btn-group" role="group" aria-label="Kích thước ảnh mẫu">
+                      <button type="button" id="btn-img-64" class="btn btn-outline-primary active" data-img-mode="64">64×64</button>
+                      <button type="button" id="btn-img-goc" class="btn btn-outline-primary" data-img-mode="goc">Gốc</button>
+                    </div>
+                    <button type="button" id="btn-refresh-samples" class="btn btn-primary">Đổi</button>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="row g-3 align-items-start">
+                    <aside class="col-12 col-sm-5" aria-label="Ảnh trung bình lớp">
+                      <div class="p-3 surface-muted">
+                        <div class="d-flex flex-column align-items-center text-center pb-2 mb-2">
+                          <img id="mean-class-img" src="" alt="Ảnh trung bình lớp" class="mean-preview-img rounded bg-white mb-2" />
+                          <strong id="mean-class-title" class="fs-5">—</strong>
+                          <span id="mean-class-group" class="small text-secondary">—</span>
+                        </div>
+                        <div id="mean-class-meta" class="small d-grid gap-1"></div>
+                      </div>
+                    </aside>
+                    <div class="col-12 col-sm-7">
+                      <div id="sample-grid" class="row row-cols-2 row-cols-md-3 g-2 sample-grid-scroll"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BẢNG FULL-WIDTH -->
+          <div class="card">
+            <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <div class="d-flex align-items-center gap-2">
+                <h2 class="h5 fw-semibold mb-0">Kiểm kê 36 lớp</h2>
+                <span id="table-count-note" class="badge surface-subtle text-dark mono">36/36</span>
+              </div>
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <label for="search-class" class="visually-hidden">Tìm tên lớp</label>
+                <input type="search" id="search-class" class="form-control w-auto" placeholder="Tìm lớp..." />
+                <label for="filter-group" class="visually-hidden">Lọc nhóm nông sản</label>
+                <select id="filter-group" class="form-select w-auto">
+                  <option value="tat_ca">Tất cả 6 nhóm</option>
+                </select>
+              </div>
+            </div>
+            <div class="card-body p-0">
+              <div class="table-responsive table-scroll">
+                <table id="inventory-table" class="table table-hover table-striped align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th class="is-sortable" tabindex="0" role="button" aria-sort="ascending" data-sort="lop">Lớp <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable" tabindex="0" role="button" aria-sort="none" data-sort="ten_nhom_cha">Nhóm cha <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="kaggle_tong_goc">Gốc <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="tong_bi_loai">Loại <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="hop_le_duy_nhat">Sạch <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="train_sach">Train <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="val_sach">Val <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="test_sach">Test <span aria-hidden="true">↑↓</span></th>
+                      <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-sort="h_trung_binh_do">HSV TB <span aria-hidden="true">↑↓</span></th>
+                      <th>Cỡ gốc TV</th>
+                    </tr>
+                  </thead>
+                  <tbody id="inventory-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÀN HÌNH 2: PHÂN LOẠI ẢNH -->
+        <section id="screen-2" class="screen-panel" role="tabpanel" aria-labelledby="tab-screen-2">
+          <h1 class="h4 fw-bold mb-3">Phân loại ảnh &amp; Đối chiếu mô hình</h1>
+
+          <div class="row g-3 align-items-start">
+            <div class="col-12 col-lg-4">
+              <div class="card">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">Đầu vào &amp; Mô hình</h2>
+                </div>
+                <div class="card-body d-grid gap-3">
+                  <div>
+                    <span class="form-label d-block fw-semibold mb-1">Nguồn ảnh</span>
+                    <div class="btn-group w-100" role="group" aria-label="Nguồn ảnh">
+                      <button type="button" id="m2-src-dataset" class="btn btn-outline-primary active" data-m2-src="dataset">Test / Val</button>
+                      <button type="button" id="m2-src-upload" class="btn btn-outline-primary" data-m2-src="upload">Tải ảnh</button>
+                    </div>
+                  </div>
+
+                  <div id="m2-dataset-box" class="d-grid gap-2">
+                    <div class="row g-2">
+                      <div class="col-6">
+                        <label for="m2-tap-select" class="form-label fw-semibold mb-1">Tập</label>
+                        <select id="m2-tap-select" class="form-select">
+                          <option value="test">Test (436)</option>
+                          <option value="val">Val (435)</option>
+                        </select>
+                      </div>
+                      <div class="col-6">
+                        <label for="m2-lop-filter" class="form-label fw-semibold mb-1">Lớp</label>
+                        <select id="m2-lop-filter" class="form-select">
+                          <option value="tat_ca">36 lớp</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" id="m2-btn-random-list" class="btn btn-outline-secondary flex-fill">Đổi 24 mẫu</button>
+                      <button type="button" id="m2-btn-predict-random" class="btn btn-outline-secondary flex-fill">Thử 1 ảnh</button>
+                    </div>
+                    <div id="m2-thumb-picker" class="thumb-picker p-2 rounded surface-muted" aria-label="Chọn ảnh mẫu"></div>
+                  </div>
+
+                  <div id="m2-upload-box" class="is-hidden">
+                    <label for="m2-file-input" class="form-label fw-semibold mb-1">Tệp ảnh</label>
+                    <input type="file" id="m2-file-input" class="form-control" accept="image/*" />
+                    <div class="form-text">Chuyển RGB + resize 64×64</div>
+                  </div>
+
+                  <div>
+                    <label for="m2-nhanh-select" class="form-label fw-semibold mb-1">Không gian đặc trưng</label>
+                    <select id="m2-nhanh-select" class="form-select">
+                      <option value="ghep_chuan_hoa">N3: Ghép chuẩn hóa (200+93)</option>
+                      <option value="pixel">N1: Điểm ảnh thô (k=200)</option>
+                      <option value="bieu_do_mau">N2: Biểu đồ màu HSV (k=93)</option>
+                    </select>
+                  </div>
+
+                  <div class="row g-2">
+                    <div class="col-12 col-sm-7 flex-grow-1">
+                      <label for="m2-mohinh-select" class="form-label fw-semibold mb-1">Mô hình</label>
+                      <select id="m2-mohinh-select" class="form-select">
+                        <option value="tam_lop_tu_viet">Tâm lớp tự viết</option>
+                        <option value="phan_tang_b8">Phân tầng 2 bậc (PCA+LDA)</option>
+                        <option value="knn_sklearn">k-NN (k=5)</option>
+                        <option value="logreg_sklearn">Logistic Regression</option>
+                      </select>
+                    </div>
+                    <div id="m2-b8-mode-group" class="col-12 col-sm-5 is-hidden">
+                      <label for="m2-b8-chedo" class="form-label fw-semibold mb-1">Chế độ phân tầng</label>
+                      <select id="m2-b8-chedo" class="form-select">
+                        <option value="hard">Hard</option>
+                        <option value="soft">Soft</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <button type="button" id="m2-btn-run" class="btn btn-primary w-100">Dự đoán</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-8 d-grid gap-3">
+              <div class="card">
+                <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+                  <h2 class="h5 fw-semibold mb-0">Kết quả phân loại</h2>
+                  <span id="m2-verdict-badge" class="badge text-bg-secondary fs-6">—</span>
+                </div>
+                <div class="card-body">
+                  <div id="m2-preview-compare" class="row row-cols-1 row-cols-sm-2 g-3 mb-3">
+                    <div class="col">
+                      <div class="p-3 surface-muted text-center d-flex flex-column align-items-center gap-2 h-100">
+                        <strong class="small text-secondary">Đầu vào (64×64)</strong>
+                        <img id="m2-img-input" alt="Ảnh đầu vào 64x64" class="preview-square-120 rounded bg-white" />
+                        <span id="m2-label-input" class="fw-semibold">—</span>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="p-3 surface-muted text-center d-flex flex-column align-items-center gap-2 h-100">
+                        <strong class="small text-secondary">Tâm lớp Top-1</strong>
+                        <img id="m2-img-pred-mean" alt="Ảnh trung bình lớp Top-1" class="preview-square-120 rounded bg-white" />
+                        <span id="m2-label-pred" class="fw-semibold">—</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="m2-b8-panel" class="p-3 surface-subtle mb-3 is-hidden"></div>
+
+                  <h3 id="m2-top5-heading" class="h6 fw-semibold text-secondary mb-2">Top-5 xác suất &amp; khoảng cách Euclid</h3>
+                  <div id="m2-top5-list" class="d-grid gap-2"></div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">Đối chiếu 4 mô hình</h2>
+                </div>
+                <div class="card-body">
+                  <div id="m2-compare4-grid" class="row row-cols-1 row-cols-md-2 g-2"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÀN HÌNH 3: HUẤN LUYỆN & ĐÁNH GIÁ -->
+        <section id="screen-3" class="screen-panel" role="tabpanel" aria-labelledby="tab-screen-3">
+          <h1 class="h4 fw-bold mb-3">Huấn luyện &amp; Đánh giá Validation</h1>
+
+          <div class="row g-3 align-items-start mb-3">
+            <div class="col-12 col-lg-4">
+              <div class="card">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">Siêu tham số</h2>
+                </div>
+                <div class="card-body d-grid gap-3">
+                  <div>
+                    <label for="m3-so-mau" class="form-label fw-semibold mb-1">Mẫu Train: <span id="m3-so-mau-val" class="mono">990</span> / 2025</label>
+                    <input type="range" id="m3-so-mau" class="form-range" min="180" max="2025" step="45" value="990" />
+                  </div>
+
+                  <div>
+                    <label for="m3-nhanh" class="form-label fw-semibold mb-1">Nhánh đặc trưng</label>
+                    <select id="m3-nhanh" class="form-select">
+                      <option value="ghep_chuan_hoa">N3: Ghép chuẩn hóa</option>
+                      <option value="pixel">N1: Điểm ảnh thô</option>
+                      <option value="bieu_do_mau">N2: Biểu đồ màu</option>
+                      <option value="ghep_tho">Ghép thô (không chuẩn hóa)</option>
+                    </select>
+                  </div>
+
+                  <div class="row g-2">
+                    <div class="col-6">
+                      <label for="m3-he-mau" class="form-label fw-semibold mb-1">Hệ màu</label>
+                      <select id="m3-he-mau" class="form-select">
+                        <option value="hsv">HSV</option>
+                        <option value="rgb">RGB</option>
+                      </select>
+                    </div>
+                    <div class="col-6">
+                      <label for="m3-khoang-b" class="form-label fw-semibold mb-1">Khoang B</label>
+                      <select id="m3-khoang-b" class="form-select">
+                        <option value="32">32 (96d)</option>
+                        <option value="16">16 (48d)</option>
+                        <option value="8">8 (24d)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="row g-2">
+                    <div class="col-6">
+                      <label for="m3-k-pca" class="form-label fw-semibold mb-1">PCA k: <span id="m3-k-val" class="mono">20</span></label>
+                      <input type="range" id="m3-k-pca" class="form-range" min="2" max="200" step="1" value="20" />
+                    </div>
+                    <div class="col-6">
+                      <label for="m3-mo-hinh" class="form-label fw-semibold mb-1">Mô hình</label>
+                      <select id="m3-mo-hinh" class="form-select">
+                        <option value="tam_lop_tu_viet">Tâm lớp</option>
+                        <option value="phan_tang_b8">Phân tầng 2 bậc</option>
+                        <option value="knn_sklearn">k-NN (k=5)</option>
+                        <option value="logreg_sklearn">LogReg</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="d-flex gap-2">
+                    <button type="button" id="m3-btn-start" class="btn btn-primary flex-fill">Huấn luyện</button>
+                    <button type="button" id="m3-btn-stop" class="btn btn-outline-danger" disabled>Dừng</button>
+                  </div>
+
+                  <div id="m3-progress-wrap" class="progress is-hidden" style="height: 22px;" role="progressbar" aria-label="Tiến độ huấn luyện" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div id="m3-progress-bar" class="progress-bar mono fw-semibold" style="width: 0%;">0%</div>
+                  </div>
+                  <div id="m3-status-text" class="small text-secondary is-hidden" role="status" aria-live="polite"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-8 d-grid gap-3">
+              <div class="row row-cols-2 row-cols-xl-4 g-3">
+                <div class="col">
+                  <article class="card h-100">
+                    <div class="card-body">
+                      <div class="text-secondary fw-semibold mb-1">Val macro-F1</div>
+                      <div id="m3-kpi-f1" class="fs-3 fw-bold mono">—</div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article class="card h-100">
+                    <div class="card-body">
+                      <div class="text-secondary fw-semibold mb-1">Val Accuracy</div>
+                      <div id="m3-kpi-acc" class="fs-3 fw-bold mono">—</div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article class="card h-100">
+                    <div class="card-body">
+                      <div class="text-secondary fw-semibold mb-1">Val Top-3</div>
+                      <div id="m3-kpi-top3" class="fs-3 fw-bold mono">—</div>
+                    </div>
+                  </article>
+                </div>
+                <div class="col">
+                  <article class="card h-100">
+                    <div class="card-body">
+                      <div class="text-secondary fw-semibold mb-1">Phương sai · Thời gian</div>
+                      <div id="m3-kpi-var" class="fs-5 fw-bold mono">—</div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+                  <h2 class="h5 fw-semibold mb-0">Ma trận nhầm lẫn 36×36 (Validation)</h2>
+                  <span class="small text-secondary mono">Recall: 0.0 → 1.0</span>
+                </div>
+                <div class="card-body">
+                  <div class="heatmap-wrap">
+                    <canvas id="m3-heatmap-canvas" class="heatmap-canvas" aria-label="Bản đồ nhiệt ma trận nhầm lẫn 36 lớp"></canvas>
+                    <div id="m3-heatmap-tooltip" class="chart-tooltip is-hidden"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">Lịch sử thử nghiệm</h2>
+                </div>
+                <div class="card-body p-0">
+                  <div class="table-responsive table-scroll-sm">
+                    <table class="table table-hover table-striped align-middle mb-0">
+                      <thead>
+                        <tr>
+                          <th>Cấu hình</th>
+                          <th class="text-end">Mẫu</th>
+                          <th class="text-end">k</th>
+                          <th class="text-end">macro-F1</th>
+                          <th class="text-end">Top-3</th>
+                          <th class="text-end">Giây</th>
+                        </tr>
+                      </thead>
+                      <tbody id="m3-history-tbody"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">F1 theo 36 lớp (Validation)</h2>
+                </div>
+                <div class="card-body p-0">
+                  <div class="table-responsive table-scroll-sm">
+                    <table id="m3-f1-table" class="table table-hover table-striped align-middle mb-0">
+                      <thead>
+                        <tr>
+                          <th class="is-sortable" tabindex="0" role="button" aria-sort="none" data-m3-sort="lop">Lớp <span aria-hidden="true">↑↓</span></th>
+                          <th class="is-sortable" tabindex="0" role="button" aria-sort="none" data-m3-sort="ten_nhom_cha">Nhóm cha <span aria-hidden="true">↑↓</span></th>
+                          <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="none" data-m3-sort="so_mau_val">Mẫu <span aria-hidden="true">↑↓</span></th>
+                          <th class="is-sortable text-end" tabindex="0" role="button" aria-sort="descending" data-m3-sort="f1">F1 <span aria-hidden="true">↑↓</span></th>
+                        </tr>
+                      </thead>
+                      <tbody id="m3-f1-tbody"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÀN HÌNH 4: GIẢM CHIỀU PCA -->
+        <section id="screen-4" class="screen-panel" role="tabpanel" aria-labelledby="tab-screen-4">
+          <h1 class="h4 fw-bold mb-3">Phân tích giảm chiều PCA</h1>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <div class="row g-3 align-items-center">
+                <div class="col-12 col-lg-auto">
+                  <span class="form-label fw-semibold d-block mb-1">Nhánh PCA</span>
+                  <div class="btn-group" role="group" aria-label="Chọn nhánh PCA">
+                    <button type="button" id="m4-branch-pixel" class="btn btn-outline-primary active" data-m4-branch="pixel"><span aria-hidden="true">●</span> Điểm ảnh (12.288d)</button>
+                    <button type="button" id="m4-branch-color" class="btn btn-outline-primary" data-m4-branch="bieu_do_mau"><span aria-hidden="true">■</span> HSV (96d)</button>
+                  </div>
+                </div>
+
+                <div class="col-12 col-lg">
+                  <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                    <label for="m4-k-slider" class="form-label fw-semibold mb-0">PCA: <span id="m4-k-display" class="mono text-primary">k = 20</span></label>
+                    <input type="range" id="m4-k-slider" class="form-range flex-grow-1" style="min-width: 180px; width: auto;" min="1" max="200" step="1" value="20" />
+                  </div>
+                  <div id="m4-quick-k" class="d-flex flex-wrap gap-1">
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="2">2</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="5">5</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="10">10</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm active" data-m4-k="20">20</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="50">50</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="93">93</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="100">100</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-m4-k="200">200</button>
+                  </div>
+                </div>
+
+                <div class="col-12 col-lg-auto">
+                  <label for="m4-f1-model" class="form-label fw-semibold mb-1">Mô hình F1</label>
+                  <select id="m4-f1-model" class="form-select">
+                    <option value="tam_lop_tu_viet">Tâm lớp</option>
+                    <option value="knn_sklearn">k-NN (k=5)</option>
+                    <option value="logreg_sklearn">LogReg</option>
+                    <option value="phan_tang_b8">Phân tầng 2 bậc</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3 mb-3">
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Số chiều giữ (k / D)</div>
+                  <div id="m4-kpi-k" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m4-kpi-k-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Tỷ lệ nén (1 − k/D)</div>
+                  <div id="m4-kpi-comp" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m4-kpi-comp-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Phương sai tích lũy</div>
+                  <div id="m4-kpi-var" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m4-kpi-var-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Val macro-F1 tại k</div>
+                  <div id="m4-kpi-f1" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m4-kpi-f1-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">Phương sai tích lũy theo k</h2>
+                </div>
+                <div class="card-body">
+                  <div class="chart-wrap chart-wrap-md">
+                    <canvas id="m4-var-canvas" class="chart-canvas-md" aria-label="Đường cong phương sai tích lũy PCA"></canvas>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">Validation macro-F1 theo k</h2>
+                </div>
+                <div class="card-body">
+                  <div class="chart-wrap chart-wrap-md">
+                    <canvas id="m4-f1-canvas" class="chart-canvas-md" aria-label="Đường cong Validation macro-F1 theo k"></canvas>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <h2 class="h5 fw-semibold mb-0">Chiếu 2D PCA (Train &amp; 36 tâm lớp)</h2>
+              <div class="d-flex flex-wrap gap-2">
+                <label for="m4-scatter-axes" class="visually-hidden">Cặp trục PCA</label>
+                <select id="m4-scatter-axes" class="form-select w-auto">
+                  <option value="pc1_pc2">PC1 vs PC2</option>
+                  <option value="pc1_pc3">PC1 vs PC3</option>
+                </select>
+                <label for="m4-scatter-mode" class="visually-hidden">Chế độ điểm</label>
+                <select id="m4-scatter-mode" class="form-select w-auto">
+                  <option value="all">2.025 mẫu + 36 tâm</option>
+                  <option value="centroids">36 tâm lớp</option>
+                </select>
+                <label for="m4-scatter-group" class="visually-hidden">Lọc nhóm</label>
+                <select id="m4-scatter-group" class="form-select w-auto">
+                  <option value="tat_ca">6 nhóm</option>
+                </select>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="chart-wrap">
+                <canvas id="m4-scatter-canvas" class="chart-canvas" aria-label="Biểu đồ phân tán 2D không gian PCA"></canvas>
+                <div id="m4-scatter-tooltip" class="chart-tooltip is-hidden"></div>
+              </div>
+              <div id="m4-scatter-legend" class="d-flex flex-wrap gap-3 align-items-center mt-2 text-secondary"></div>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+                  <div>
+                    <h2 id="m4-pc16-title" class="h5 fw-semibold mb-0">16 Eigenfruits đầu tiên</h2>
+                    <p id="m4-pc16-sub" class="small text-secondary mb-0"></p>
+                  </div>
+                  <label for="m4-pc-color-select" class="visually-hidden">Chọn PC màu</label>
+                  <select id="m4-pc-color-select" class="form-select w-auto is-hidden"></select>
+                </div>
+                <div class="card-body">
+                  <div id="m4-eigen-grid" class="eigen-grid"></div>
+                  <div id="m4-color-pc-wrap" class="chart-wrap chart-wrap-md is-hidden">
+                    <canvas id="m4-color-pc-canvas" class="chart-canvas-md" aria-label="Trọng số thành phần chính màu"></canvas>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+                  <h2 class="h5 fw-semibold mb-0">Tái tạo ngược từ k PC</h2>
+                  <div class="d-flex gap-2">
+                    <label for="m4-recon-class" class="visually-hidden">Chọn lớp</label>
+                    <select id="m4-recon-class" class="form-select w-auto"></select>
+                    <button type="button" id="m4-btn-next-sample" class="btn btn-outline-secondary">Ảnh kế</button>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div id="m4-recon-pixel-box" class="row row-cols-1 row-cols-sm-3 g-2 mb-3">
+                    <div class="col">
+                      <div class="p-2 surface-muted text-center d-flex flex-column align-items-center gap-1 h-100">
+                        <strong class="small">Gốc 64×64</strong>
+                        <img id="m4-img-orig" alt="Ảnh gốc 64x64" class="preview-square-96 rounded bg-white" />
+                        <span id="m4-lbl-orig" class="small text-secondary">—</span>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="p-2 surface-muted text-center d-flex flex-column align-items-center gap-1 h-100">
+                        <strong id="m4-title-recon" class="small">Tái tạo k PC</strong>
+                        <img id="m4-img-recon" alt="Ảnh tái tạo PCA" class="preview-square-96 rounded bg-white" />
+                        <span id="m4-lbl-recon" class="small text-secondary">—</span>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="p-2 surface-muted text-center d-flex flex-column align-items-center gap-1 h-100">
+                        <strong class="small">Phần dư ×3</strong>
+                        <img id="m4-img-resid" alt="Phần dư tái tạo" class="preview-square-96 rounded bg-white" />
+                        <span id="m4-lbl-resid" class="small text-secondary">—</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="m4-recon-color-box" class="chart-wrap chart-wrap-sm mb-3 is-hidden">
+                    <canvas id="m4-recon-color-canvas" class="chart-canvas-sm" aria-label="Tái tạo biểu đồ màu HSV"></canvas>
+                  </div>
+
+                  <div id="m4-recon-metrics" class="p-3 surface-subtle mb-0">—</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2 class="h5 fw-semibold mb-0">Góc chính không gian con (m=10)</h2>
+            </div>
+            <div class="card-body p-0">
+              <div class="table-responsive table-scroll-sm">
+                <table class="table table-hover table-striped align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Nhánh</th>
+                      <th>Cặp không gian con</th>
+                      <th class="text-end">Min (°)</th>
+                      <th class="text-end">TB (°)</th>
+                      <th class="text-end">Max (°)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="m4-angles-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÀN HÌNH 5: KẾT QUẢ THỰC NGHIỆM -->
+        <section id="screen-5" class="screen-panel" role="tabpanel" aria-labelledby="tab-screen-5">
+          <h1 class="h4 fw-bold mb-3">So sánh kết quả thực nghiệm</h1>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <div class="row g-3 align-items-end">
+                <div class="col-12 col-lg-auto flex-grow-1">
+                  <span class="form-label fw-semibold d-block mb-1">Thực nghiệm</span>
+                  <div id="m5-view-group" class="btn-group flex-wrap" role="group" aria-label="Chọn thực nghiệm">
+                    <button type="button" class="btn btn-outline-primary active" data-m5-view="nhanh">Hai nhánh (Val)</button>
+                    <button type="button" class="btn btn-outline-primary" data-m5-view="test">Test cuối</button>
+                    <button type="button" class="btn btn-outline-primary" data-m5-view="kich_thuoc">Cỡ ảnh 32/64/96</button>
+                    <button type="button" class="btn btn-outline-primary" data-m5-view="kiem_dinh">Kiểm định</button>
+                    <button type="button" class="btn btn-outline-primary" data-m5-view="bieu_do_mau">RGB vs HSV</button>
+                    <button type="button" class="btn btn-outline-primary" data-m5-view="b8">Phân tầng 2 bậc</button>
+                  </div>
+                </div>
+
+                <div class="col-6 col-md-3 col-lg-auto">
+                  <label for="m5-metric-select" class="form-label fw-semibold mb-1">Độ đo</label>
+                  <select id="m5-metric-select" class="form-select">
+                    <option value="macro_f1">macro-F1</option>
+                    <option value="accuracy">Accuracy</option>
+                    <option value="top3">Top-3</option>
+                  </select>
+                </div>
+
+                <div class="col-6 col-md-3 col-lg-auto">
+                  <label for="m5-k-select" class="form-label fw-semibold mb-1">PCA k (Val)</label>
+                  <select id="m5-k-select" class="form-select">
+                    <option value="toi_uu" selected>Tốt nhất</option>
+                    <option value="20">k = 20</option>
+                    <option value="50">k = 50</option>
+                    <option value="93">k = 93 / 100</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3 mb-3">
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Tốt nhất (Test)</div>
+                  <div id="m5-kpi-best-test" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m5-kpi-best-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Ghép vs Pixel (Test)</div>
+                  <div id="m5-kpi-fusion-gain" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m5-kpi-fusion-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Phân tầng 2 bậc (Test)</div>
+                  <div id="m5-kpi-b8-gain" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m5-kpi-b8-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100">
+                <div class="card-body">
+                  <div class="text-secondary fw-semibold mb-1">Kiểm định p &lt; 0.05</div>
+                  <div id="m5-kpi-sig-tests" class="fs-3 fw-bold mono mb-1">—</div>
+                  <div id="m5-kpi-sig-sub" class="small text-secondary">—</div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header">
+                  <h2 id="m5-main-chart-title" class="h5 fw-semibold mb-0">So sánh 3 nhánh (mean ± std)</h2>
+                </div>
+                <div class="card-body">
+                  <div class="chart-wrap chart-wrap-md">
+                    <canvas id="m5-main-canvas" class="chart-canvas-md" aria-label="Biểu đồ so sánh 3 nhánh và mô hình"></canvas>
+                    <div id="m5-main-tooltip" class="chart-tooltip is-hidden"></div>
+                  </div>
+                  <div id="m5-main-legend" class="d-flex flex-wrap gap-3 align-items-center mt-2 text-secondary"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="card h-100">
+                <div class="card-header">
+                  <h2 class="h5 fw-semibold mb-0">ΔF1 = HSV − Điểm ảnh (36 lớp)</h2>
+                  <p id="m5-delta-summary" class="small text-secondary mb-0"></p>
+                </div>
+                <div class="card-body">
+                  <div class="chart-wrap chart-wrap-md">
+                    <canvas id="m5-delta-canvas" class="chart-canvas-md" aria-label="Biểu đồ chênh lệch F1 giữa nhánh màu và nhánh điểm ảnh"></canvas>
+                    <div id="m5-delta-tooltip" class="chart-tooltip is-hidden"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <div class="d-flex align-items-center gap-2">
+                <h2 id="m5-table-title" class="h5 fw-semibold mb-0">Bảng số liệu</h2>
+                <span id="m5-table-sub" class="badge surface-subtle text-dark mono"></span>
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <label for="m5-table-search" class="visually-hidden">Lọc bảng kết quả</label>
+                <input type="search" id="m5-table-search" class="form-control" placeholder="Lọc..." />
+                <a id="m5-btn-download-csv" class="btn btn-outline-secondary text-nowrap" href="/api/ket-qua/tai-csv?bang=nhanh" download>Tải CSV</a>
+              </div>
+            </div>
+            <div class="card-body p-0">
+              <div class="table-responsive table-scroll">
+                <table id="m5-results-table" class="table table-hover table-striped align-middle mb-0">
+                  <thead id="m5-results-thead"></thead>
+                  <tbody id="m5-results-tbody"></tbody>
+                </table>
+              </div>
+              <div id="m5-std-note" class="px-3 py-2 small text-secondary border-top">
+                Ghi chú độ lệch chuẩn (± std): Tâm lớp, k-NN và LogReg là thuật toán tất định trên cùng tập chia cố định nên std = 0.0000 qua 5 hạt giống; mốc đối chiếu đoán ngẫu nhiên 36 lớp có macro-F1 = 0.0280 ± 0.0100.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÀN HÌNH 6: SONG SONG & CÂY PHẢ HỆ -->
+        <section id="screen-6" class="screen-panel" role="tabpanel" aria-labelledby="tab-screen-6">
+          <h1 class="h4 fw-bold mb-3">Song song hai nhánh &amp; Cây phả hệ 36 lớp</h1>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <div class="row g-3 align-items-end">
+                <div class="col-6 col-md-2">
+                  <label for="m6-tap-select" class="form-label fw-semibold mb-1">Tập</label>
+                  <select id="m6-tap-select" class="form-select">
+                    <option value="test">Test (436)</option>
+                    <option value="val">Val (435)</option>
+                  </select>
+                </div>
+                <div class="col-6 col-md-3">
+                  <label for="m6-class-select" class="form-label fw-semibold mb-1">Lớp</label>
+                  <select id="m6-class-select" class="form-select"></select>
+                </div>
+                <div class="col-12 col-md-3">
+                  <span class="form-label fw-semibold d-block mb-1">Ảnh mẫu</span>
+                  <div class="btn-group w-100" role="group" aria-label="Điều hướng ảnh">
+                    <button type="button" id="m6-btn-prev" class="btn btn-outline-secondary">Trước</button>
+                    <button type="button" id="m6-btn-next" class="btn btn-outline-secondary">Sau</button>
+                    <button type="button" id="m6-btn-random" class="btn btn-primary">Ngẫu nhiên</button>
+                  </div>
+                </div>
+                <div class="col-6 col-md-2">
+                  <label for="m6-k-pixel" class="form-label fw-semibold mb-1">Pixel k: <span id="m6-k-pixel-val" class="mono">100</span></label>
+                  <input type="range" id="m6-k-pixel" class="form-range" min="1" max="200" step="1" value="100" />
+                </div>
+                <div class="col-6 col-md-2">
+                  <label for="m6-k-color" id="m6-k-color-label" class="form-label fw-semibold mb-1">HSV k: <span id="m6-k-color-val" class="mono">93</span></label>
+                  <input type="range" id="m6-k-color" class="form-range" min="1" max="93" step="1" value="93" />
+                </div>
+              </div>
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3 pt-2">
+                <div class="d-flex flex-wrap align-items-center gap-2">
+                  <span id="m6-sample-badge" class="fw-semibold mono">—</span>
+                  <span id="m6-loading-status" class="small text-secondary is-hidden" role="status" aria-live="polite">Đang tính biểu đồ màu &amp; PCA...</span>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-2">
+                  <label for="m6-color-space" class="form-label fw-semibold mb-0">Hệ màu:</label>
+                  <select id="m6-color-space" class="form-select w-auto">
+                    <option value="hsv" selected>HSV</option>
+                    <option value="rgb">RGB</option>
+                  </select>
+                  <label for="m6-color-bins" class="form-label fw-semibold mb-0">Khoang B:</label>
+                  <select id="m6-color-bins" class="form-select w-auto">
+                    <option value="32" selected>B = 32 (96d)</option>
+                    <option value="16">B = 16 (48d)</option>
+                    <option value="8">B = 8 (24d)</option>
+                  </select>
+                  <label for="m6-b8-mode" class="form-label fw-semibold mb-0">Phân tầng:</label>
+                  <select id="m6-b8-mode" class="form-select w-auto">
+                    <option value="hard">Hard</option>
+                    <option value="soft">Soft</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="m6-cards-row" class="row g-3 mb-3">
+            <div class="col-12 col-lg-4">
+              <div class="card h-100">
+                <div class="card-header branch-surface-pixel rounded-top d-flex justify-content-between align-items-center py-2 px-3">
+                  <span class="fw-bold"><span aria-hidden="true">●</span> Nhánh 1: Điểm ảnh</span>
+                  <span id="m6-px-verdict" class="badge text-bg-secondary">—</span>
+                </div>
+                <div class="card-body d-grid gap-2">
+                  <div class="row row-cols-3 g-2 text-center">
+                    <div class="col">
+                      <div class="p-2 surface-muted h-100 d-flex flex-column align-items-center">
+                        <span class="small fw-semibold">Gốc</span>
+                        <img id="m6-img-orig" alt="Ảnh gốc 64x64" class="img-fluid rounded bg-white my-1" style="aspect-ratio:1/1;object-fit:cover;max-width:84px;" />
+                        <span id="m6-img-orig-meta" class="text-secondary mono small">—</span>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="p-2 surface-muted h-100 d-flex flex-column align-items-center">
+                        <span class="small fw-semibold">Tái tạo</span>
+                        <img id="m6-img-recon" alt="Ảnh tái tạo từ k PC" class="img-fluid rounded bg-white my-1" style="aspect-ratio:1/1;object-fit:cover;max-width:84px;" />
+                        <span id="m6-img-recon-meta" class="text-secondary mono small">—</span>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="p-2 surface-muted h-100 d-flex flex-column align-items-center">
+                        <span class="small fw-semibold">Dư ×3</span>
+                        <img id="m6-img-resid" alt="Phần dư tái tạo pixel" class="img-fluid rounded bg-white my-1" style="aspect-ratio:1/1;object-fit:cover;max-width:84px;" />
+                        <span id="m6-img-resid-meta" class="text-secondary mono small">—</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div id="m6-px-top3" class="d-grid gap-1"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <div class="card h-100">
+                <div class="card-header branch-surface-color rounded-top d-flex justify-content-between align-items-center py-2 px-3">
+                  <span id="m6-color-card-title" class="fw-bold"><span aria-hidden="true">■</span> Nhánh 2: Màu HSV</span>
+                  <span id="m6-color-verdict" class="badge text-bg-secondary">—</span>
+                </div>
+                <div class="card-body d-grid gap-2">
+                  <div class="chart-wrap chart-wrap-sm">
+                    <canvas id="m6-hsv-canvas" class="chart-canvas-sm" aria-label="Biểu đồ 3 kênh màu H S V và đường tái tạo PCA"></canvas>
+                  </div>
+                  <div id="m6-hsv-meta" class="small text-secondary mono">—</div>
+                  <div id="m6-color-top3" class="d-grid gap-1"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <div class="card h-100">
+                <div class="card-header branch-surface-fusion rounded-top d-flex justify-content-between align-items-center py-2 px-3">
+                  <span class="fw-bold"><span aria-hidden="true">▲</span> Nhánh 3: Phẳng vs Phân tầng 2 bậc</span>
+                  <span id="m6-b8-verdict" class="badge text-bg-secondary">—</span>
+                </div>
+                <div class="card-body">
+                  <p class="small text-secondary mb-2">Cấu hình chuẩn đã huấn luyện sẵn (HSV B=32 · Phẳng k=200+93 vs B8 k=100), giữ cố định khi chỉnh thanh trượt bên trên.</p>
+                  <div id="m6-b8-decision-box" class="d-grid gap-2">—</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <h2 class="h5 fw-semibold mb-0">Cây phả hệ 36 lớp</h2>
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <div class="btn-group" role="group" aria-label="Không gian cây phả hệ">
+                  <button type="button" id="m6-tree-branch-pixel" class="btn btn-outline-primary active" data-m6-tree="pixel"><span aria-hidden="true">●</span> Điểm ảnh</button>
+                  <button type="button" id="m6-tree-branch-color" class="btn btn-outline-primary" data-m6-tree="bieu_do_mau"><span aria-hidden="true">■</span> Màu HSV</button>
+                </div>
+                <label for="m6-group-filter" class="visually-hidden">Lọc nhóm cha</label>
+                <select id="m6-group-filter" class="form-select w-auto">
+                  <option value="tat_ca">6 nhóm cha</option>
+                </select>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="row g-3">
+                <div class="col-12 col-xl-8">
+                  <div class="chart-wrap chart-wrap-lg">
+                    <canvas id="m6-dendrogram-canvas" class="chart-canvas-lg" aria-label="Cây phả hệ phân cấp 36 lớp nông sản"></canvas>
+                    <div id="m6-dendrogram-tooltip" class="chart-tooltip is-hidden"></div>
+                  </div>
+                  <div id="m6-tree-legend" class="d-flex flex-wrap gap-3 align-items-center mt-2 text-secondary"></div>
+                </div>
+                <div class="col-12 col-xl-4">
+                  <div id="m6-group-detail-card" class="p-3 surface-muted h-100">
+                    <h3 class="h6 fw-semibold mb-2">Chi tiết nhóm / lớp</h3>
+                    <div id="m6-group-detail-body" class="d-grid gap-2 text-secondary">
+                      Chọn một lớp trên cây để xem đối chiếu Phân tầng (Hard) vs (Soft).
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2 class="h5 fw-semibold mb-0">Phẳng vs Phân tầng 2 bậc theo 6 nhóm (Test)</h2>
+            </div>
+            <div class="card-body p-0">
+              <div class="table-responsive">
+                <table class="table table-hover table-striped align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Nhóm cha</th>
+                      <th class="text-end">Lớp</th>
+                      <th class="text-end">Mẫu</th>
+                      <th class="text-end">Tầng 1</th>
+                      <th class="text-end">Phẳng</th>
+                      <th class="text-end">Phân tầng (Hard)</th>
+                      <th class="text-end">Phân tầng (Soft)</th>
+                      <th>Nhầm nội nhóm</th>
+                    </tr>
+                  </thead>
+                  <tbody id="m6-b8-group-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="/static/js/charts.js"></script>
+  <script src="/static/js/canvas.js"></script>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

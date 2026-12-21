@@ -1,0 +1,9 @@
+cap_so_sanh,k_a,k_b,macro_f1_a,macro_f1_b,wilcoxon_stat,wilcoxon_p,mcnemar_chi_a_dung,mcnemar_chi_b_dung,mcnemar_p,y_nghia_005_wilcoxon,y_nghia_005_mcnemar
+tam_lop: pixel vs bieu_do_mau,200,93,0.142166,0.152489,196.0000,0.641965,47,52,0.687885,khong,khong
+tam_lop: pixel vs ghep_chuan_hoa,200,200,0.142166,0.178223,119.0000,0.151291,29,48,0.039540,khong,co
+tam_lop: bieu_do_mau vs ghep_chuan_hoa,93,200,0.152489,0.178223,135.0000,0.074421,16,30,0.054076,khong,khong
+tam_lop: ghep_tho vs ghep_chuan_hoa,200,200,0.142166,0.178223,119.0000,0.151291,29,48,0.039540,khong,co
+tam_lop: pixel_khong_pca vs pixel_pca,0,200,0.142226,0.142166,1.0000,0.654721,0,0,1.000000,khong,khong
+logreg: pixel vs bieu_do_mau,20,93,0.185975,0.193008,281.0000,0.777869,49,56,0.558394,khong,khong
+logreg: bieu_do_mau vs ghep_chuan_hoa,93,200,0.193008,0.275156,47.0000,0.000082,15,51,0.000010,co,co
+knn: pixel vs bieu_do_mau,20,20,0.193418,0.250733,157.0000,0.027334,52,70,0.123427,co,khong

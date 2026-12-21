@@ -1,0 +1,10 @@
+fastapi==0.165.0
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
+pydantic==2.14.4
+pytest==9.2.0
+python-multipart==0.0.34
+scikit-learn==1.9.1
+scipy==1.18.1
+uvicorn==0.54.0

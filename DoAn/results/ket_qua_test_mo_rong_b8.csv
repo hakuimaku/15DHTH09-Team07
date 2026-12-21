@@ -1,0 +1,9 @@
+nhanh,kien_truc,che_do,k,val_tieu_chi,test_tang1_acc,test_oracle_tang2_f1,test_macro_f1,test_accuracy,test_top3,test_loi_phan_cap,test_nham_noi_nhom,test_nham_xuyen_nhom
+pixel,phang,flat,200,macro_f1,0.341743,N/A,0.106066,0.142202,0.302752,1.516055,0.199541,0.658257
+pixel,pca_lda_rieng,hard,100,macro_f1,0.360092,0.476541,0.160141,0.176606,0.300459,1.463303,0.183486,0.639908
+pixel,pca_lda_rieng,hard,50,loi_phan_cap,0.373853,0.474796,0.141274,0.162844,0.309633,1.463303,0.211009,0.626147
+bieu_do_mau,phang,flat,93,macro_f1,0.408257,N/A,0.159368,0.176606,0.417431,1.415138,0.231651,0.591743
+bieu_do_mau,pca_lda_rieng,hard,93,macro_f1,0.477064,0.442301,0.208719,0.229358,0.392202,1.293578,0.247706,0.522936
+bieu_do_mau,pca_lda_rieng,hard,20,loi_phan_cap,0.458716,0.530792,0.214368,0.245413,0.394495,1.295872,0.213303,0.541284
+ghep_chuan_hoa,phang,flat,200,macro_f1,0.399083,N/A,0.169490,0.190367,0.401376,1.410550,0.208716,0.600917
+ghep_chuan_hoa,pca_lda_rieng,hard,100,macro_f1,0.504587,0.526302,0.248263,0.268349,0.424312,1.227064,0.236239,0.495413

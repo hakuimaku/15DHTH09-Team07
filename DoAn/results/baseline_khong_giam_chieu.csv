@@ -1,0 +1,4 @@
+ten_baseline,macro_f1_mean,macro_f1_std,accuracy_mean,accuracy_std,top3_mean,top3_std,ghi_chu
+Doan ngau nhien deu (36 lop),0.027977,0.009955,0.028966,0.009968,0.089655,0.015927,5_hat_giong
+Doan lop dong nhat (train),0.001732,0.000000,0.032184,0.000000,0.096552,0.000000,tat_dinh
+"Tam lop pixel tho (12288 chieu, khong PCA)",0.142226,0.000000,0.156322,0.000000,0.296552,0.000000,tat_dinh

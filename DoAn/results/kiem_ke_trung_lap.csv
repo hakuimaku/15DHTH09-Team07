@@ -1,0 +1,948 @@
+loai_su_kien,hash_hoac_cum,tap_goc,lop,duong_dan,ghi_chu
+trung_chinh_xac,4aa598b9bd9281dc,validation,apple,validation/apple/Image_1.jpg,ban_sao_cua: train/apple/Image_1.jpg
+trung_chinh_xac,4aa598b9bd9281dc,validation,apple,validation/apple/Image_10.jpg,ban_sao_cua: train/apple/Image_1.jpg
+trung_chinh_xac,4aa598b9bd9281dc,test,apple,test/apple/Image_1.jpg,ban_sao_cua: train/apple/Image_1.jpg
+trung_chinh_xac,4aa598b9bd9281dc,test,apple,test/apple/Image_10.jpg,ban_sao_cua: train/apple/Image_1.jpg
+trung_chinh_xac,08af3b12ada44527,validation,apple,validation/apple/Image_2.jpg,ban_sao_cua: train/apple/Image_2.jpg
+trung_chinh_xac,08af3b12ada44527,test,apple,test/apple/Image_2.jpg,ban_sao_cua: train/apple/Image_2.jpg
+trung_chinh_xac,a55b739ec1db7ade,validation,apple,validation/apple/Image_3.jpg,ban_sao_cua: train/apple/Image_3.jpg
+trung_chinh_xac,a55b739ec1db7ade,test,apple,test/apple/Image_3.jpg,ban_sao_cua: train/apple/Image_3.jpg
+trung_chinh_xac,0432b3eb36e45c65,validation,apple,validation/apple/Image_6.JPG,ban_sao_cua: train/apple/Image_5.JPG
+trung_chinh_xac,0432b3eb36e45c65,test,apple,test/apple/Image_6.JPG,ban_sao_cua: train/apple/Image_5.JPG
+trung_chinh_xac,06b6aafd5f630f0a,validation,apple,validation/apple/Image_7.jpg,ban_sao_cua: train/apple/Image_6.jpg
+trung_chinh_xac,06b6aafd5f630f0a,test,apple,test/apple/Image_7.jpg,ban_sao_cua: train/apple/Image_6.jpg
+trung_chinh_xac,e25bc77578c02426,validation,apple,validation/apple/Image_8.jpg,ban_sao_cua: train/apple/Image_9.jpg
+trung_chinh_xac,e25bc77578c02426,test,apple,test/apple/Image_8.jpg,ban_sao_cua: train/apple/Image_9.jpg
+trung_chinh_xac,48029d47d04e835a,train,banana,train/banana/Image_93.jpg,ban_sao_cua: train/banana/Image_1.jpg
+trung_chinh_xac,48029d47d04e835a,validation,banana,validation/banana/Image_1.jpg,ban_sao_cua: train/banana/Image_1.jpg
+trung_chinh_xac,48029d47d04e835a,validation,banana,validation/banana/Image_10.jpg,ban_sao_cua: train/banana/Image_1.jpg
+trung_chinh_xac,48029d47d04e835a,test,banana,test/banana/Image_1.jpg,ban_sao_cua: train/banana/Image_1.jpg
+trung_chinh_xac,48029d47d04e835a,test,banana,test/banana/Image_10.jpg,ban_sao_cua: train/banana/Image_1.jpg
+trung_chinh_xac,f29be9cf669225ef,train,banana,train/banana/Image_95.jpg,ban_sao_cua: train/banana/Image_3.jpg
+trung_chinh_xac,f29be9cf669225ef,validation,banana,validation/banana/Image_3.jpg,ban_sao_cua: train/banana/Image_3.jpg
+trung_chinh_xac,f29be9cf669225ef,test,banana,test/banana/Image_3.jpg,ban_sao_cua: train/banana/Image_3.jpg
+trung_chinh_xac,58a81f9815be0ab0,train,banana,train/banana/Image_96.jpg,ban_sao_cua: train/banana/Image_4.jpg
+trung_chinh_xac,58a81f9815be0ab0,validation,banana,validation/banana/Image_4.jpg,ban_sao_cua: train/banana/Image_4.jpg
+trung_chinh_xac,58a81f9815be0ab0,test,banana,test/banana/Image_4.jpg,ban_sao_cua: train/banana/Image_4.jpg
+trung_chinh_xac,94a7b6bcb499efcf,train,banana,train/banana/Image_97.jpg,ban_sao_cua: train/banana/Image_5.jpg
+trung_chinh_xac,94a7b6bcb499efcf,validation,banana,validation/banana/Image_5.jpg,ban_sao_cua: train/banana/Image_5.jpg
+trung_chinh_xac,94a7b6bcb499efcf,test,banana,test/banana/Image_5.jpg,ban_sao_cua: train/banana/Image_5.jpg
+trung_chinh_xac,d2471ab844da332f,train,banana,train/banana/Image_98.jpg,ban_sao_cua: train/banana/Image_6.jpg
+trung_chinh_xac,d2471ab844da332f,validation,banana,validation/banana/Image_6.jpg,ban_sao_cua: train/banana/Image_6.jpg
+trung_chinh_xac,d2471ab844da332f,test,banana,test/banana/Image_6.jpg,ban_sao_cua: train/banana/Image_6.jpg
+trung_chinh_xac,a9bc817c907e3454,test,banana,test/banana/Image_8.jpg,ban_sao_cua: train/banana/Image_8.jpg
+trung_chinh_xac,3d7c2d0fec2eab18,train,beetroot,train/beetroot/Image_91.jpg,ban_sao_cua: train/beetroot/Image_1.jpg
+trung_chinh_xac,3d7c2d0fec2eab18,validation,beetroot,validation/beetroot/Image_1.jpg,ban_sao_cua: train/beetroot/Image_1.jpg
+trung_chinh_xac,3d7c2d0fec2eab18,test,beetroot,test/beetroot/Image_1.jpg,ban_sao_cua: train/beetroot/Image_1.jpg
+trung_chinh_xac,af7d3da0af311702,train,beetroot,train/beetroot/Image_100.jpg,ban_sao_cua: train/beetroot/Image_10.jpg
+trung_chinh_xac,af7d3da0af311702,validation,beetroot,validation/beetroot/Image_9.jpg,ban_sao_cua: train/beetroot/Image_10.jpg
+trung_chinh_xac,af7d3da0af311702,test,beetroot,test/beetroot/Image_9.jpg,ban_sao_cua: train/beetroot/Image_10.jpg
+trung_chinh_xac,50333aa6964964f8,train,beetroot,train/beetroot/Image_92.jpg,ban_sao_cua: train/beetroot/Image_2.jpg
+trung_chinh_xac,50333aa6964964f8,validation,beetroot,validation/beetroot/Image_2.jpg,ban_sao_cua: train/beetroot/Image_2.jpg
+trung_chinh_xac,50333aa6964964f8,test,beetroot,test/beetroot/Image_2.jpg,ban_sao_cua: train/beetroot/Image_2.jpg
+trung_chinh_xac,562a24c0f0b6c4b1,train,beetroot,train/beetroot/Image_93.jpg,ban_sao_cua: train/beetroot/Image_3.jpg
+trung_chinh_xac,562a24c0f0b6c4b1,validation,beetroot,validation/beetroot/Image_3.jpg,ban_sao_cua: train/beetroot/Image_3.jpg
+trung_chinh_xac,562a24c0f0b6c4b1,test,beetroot,test/beetroot/Image_3.jpg,ban_sao_cua: train/beetroot/Image_3.jpg
+trung_chinh_xac,b91280f4511a4141,train,beetroot,train/beetroot/Image_94.jpg,ban_sao_cua: train/beetroot/Image_4.jpg
+trung_chinh_xac,b91280f4511a4141,validation,beetroot,validation/beetroot/Image_4.jpg,ban_sao_cua: train/beetroot/Image_4.jpg
+trung_chinh_xac,b91280f4511a4141,test,beetroot,test/beetroot/Image_4.jpg,ban_sao_cua: train/beetroot/Image_4.jpg
+trung_chinh_xac,97f412fd4d122770,train,beetroot,train/beetroot/Image_95.jpg,ban_sao_cua: train/beetroot/Image_5.jpg
+trung_chinh_xac,97f412fd4d122770,validation,beetroot,validation/beetroot/Image_5.jpg,ban_sao_cua: train/beetroot/Image_5.jpg
+trung_chinh_xac,97f412fd4d122770,test,beetroot,test/beetroot/Image_5.jpg,ban_sao_cua: train/beetroot/Image_5.jpg
+trung_chinh_xac,e03babd4307d76cf,train,beetroot,train/beetroot/Image_96.jpg,ban_sao_cua: train/beetroot/Image_6.jpg
+trung_chinh_xac,e03babd4307d76cf,validation,beetroot,validation/beetroot/Image_6.jpg,ban_sao_cua: train/beetroot/Image_6.jpg
+trung_chinh_xac,e03babd4307d76cf,test,beetroot,test/beetroot/Image_6.jpg,ban_sao_cua: train/beetroot/Image_6.jpg
+trung_chinh_xac,6fed8e2a2ed85a3d,train,beetroot,train/beetroot/Image_97.jpg,ban_sao_cua: train/beetroot/Image_7.jpg
+trung_chinh_xac,6fed8e2a2ed85a3d,validation,beetroot,validation/beetroot/Image_7.jpg,ban_sao_cua: train/beetroot/Image_7.jpg
+trung_chinh_xac,6fed8e2a2ed85a3d,test,beetroot,test/beetroot/Image_7.jpg,ban_sao_cua: train/beetroot/Image_7.jpg
+trung_chinh_xac,891aeddbbeb6af31,train,beetroot,train/beetroot/Image_98.jpg,ban_sao_cua: train/beetroot/Image_8.jpg
+trung_chinh_xac,891aeddbbeb6af31,validation,beetroot,validation/beetroot/Image_8.jpg,ban_sao_cua: train/beetroot/Image_8.jpg
+trung_chinh_xac,891aeddbbeb6af31,test,beetroot,test/beetroot/Image_8.jpg,ban_sao_cua: train/beetroot/Image_8.jpg
+trung_chinh_xac,4c54f4eb500044f3,train,beetroot,train/beetroot/Image_99.jpg,ban_sao_cua: train/beetroot/Image_9.jpg
+trung_chinh_xac,4c54f4eb500044f3,validation,beetroot,validation/beetroot/Image_10.jpg,ban_sao_cua: train/beetroot/Image_9.jpg
+trung_chinh_xac,4c54f4eb500044f3,test,beetroot,test/beetroot/Image_10.jpg,ban_sao_cua: train/beetroot/Image_9.jpg
+trung_chinh_xac,bf60cb5291ca8cb2,train,bell pepper,train/bell pepper/Image_97.jpg,ban_sao_cua: train/bell pepper/Image_1.jpg
+trung_chinh_xac,bf60cb5291ca8cb2,validation,bell pepper,validation/bell pepper/Image_1.jpg,ban_sao_cua: train/bell pepper/Image_1.jpg
+trung_chinh_xac,bf60cb5291ca8cb2,validation,bell pepper,validation/bell pepper/Image_9.jpg,ban_sao_cua: train/bell pepper/Image_1.jpg
+trung_chinh_xac,bf60cb5291ca8cb2,test,bell pepper,test/bell pepper/Image_1.jpg,ban_sao_cua: train/bell pepper/Image_1.jpg
+trung_chinh_xac,bf60cb5291ca8cb2,test,bell pepper,test/bell pepper/Image_9.jpg,ban_sao_cua: train/bell pepper/Image_1.jpg
+trung_chinh_xac,b54e3fb15ecbd94b,train,bell pepper,train/bell pepper/Image_4.jpg,ban_sao_cua: train/bell pepper/Image_100.jpg
+trung_chinh_xac,b54e3fb15ecbd94b,validation,bell pepper,validation/bell pepper/Image_4.jpg,ban_sao_cua: train/bell pepper/Image_100.jpg
+trung_chinh_xac,b54e3fb15ecbd94b,test,bell pepper,test/bell pepper/Image_4.jpg,ban_sao_cua: train/bell pepper/Image_100.jpg
+trung_chinh_xac,9f197242f63bb150,train,bell pepper,train/bell pepper/Image_98.jpg,ban_sao_cua: train/bell pepper/Image_2.jpg
+trung_chinh_xac,9f197242f63bb150,validation,bell pepper,validation/bell pepper/Image_10.jpg,ban_sao_cua: train/bell pepper/Image_2.jpg
+trung_chinh_xac,9f197242f63bb150,validation,bell pepper,validation/bell pepper/Image_2.jpg,ban_sao_cua: train/bell pepper/Image_2.jpg
+trung_chinh_xac,9f197242f63bb150,test,bell pepper,test/bell pepper/Image_10.jpg,ban_sao_cua: train/bell pepper/Image_2.jpg
+trung_chinh_xac,9f197242f63bb150,test,bell pepper,test/bell pepper/Image_2.jpg,ban_sao_cua: train/bell pepper/Image_2.jpg
+trung_chinh_xac,434db4facca7e40f,train,bell pepper,train/bell pepper/Image_99.jpeg,ban_sao_cua: train/bell pepper/Image_3.jpeg
+trung_chinh_xac,434db4facca7e40f,test,bell pepper,test/bell pepper/Image_3.jpeg,ban_sao_cua: train/bell pepper/Image_3.jpeg
+xung_dot_nhan,58859dd2978ecf5f,train,bell pepper,train/bell pepper/Image_30.jpg,"trung_hash_giua_cac_lop: [bell pepper, capsicum]"
+xung_dot_nhan,58859dd2978ecf5f,train,capsicum,train/capsicum/Image_4.jpg,"trung_hash_giua_cac_lop: [bell pepper, capsicum]"
+xung_dot_nhan,58859dd2978ecf5f,validation,capsicum,validation/capsicum/Image_5.jpg,"trung_hash_giua_cac_lop: [bell pepper, capsicum]"
+xung_dot_nhan,58859dd2978ecf5f,test,capsicum,test/capsicum/Image_5.jpg,"trung_hash_giua_cac_lop: [bell pepper, capsicum]"
+trung_chinh_xac,fa6f76e96cbc2947,train,bell pepper,train/bell pepper/Image_67.png,ban_sao_cua: train/bell pepper/Image_46.png
+xung_dot_nhan,6a049bb2a53b2382,train,bell pepper,train/bell pepper/Image_48.png,"trung_hash_giua_cac_lop: [bell pepper, paprika]"
+xung_dot_nhan,6a049bb2a53b2382,train,paprika,train/paprika/Image_86.png,"trung_hash_giua_cac_lop: [bell pepper, paprika]"
+trung_chinh_xac,ddcf3b43a808ebb6,validation,bell pepper,validation/bell pepper/Image_5.jpg,ban_sao_cua: train/bell pepper/Image_5.jpg
+trung_chinh_xac,ddcf3b43a808ebb6,test,bell pepper,test/bell pepper/Image_5.jpg,ban_sao_cua: train/bell pepper/Image_5.jpg
+trung_chinh_xac,6925cccd15c2c684,validation,bell pepper,validation/bell pepper/Image_6.jpg,ban_sao_cua: train/bell pepper/Image_6.jpg
+trung_chinh_xac,6925cccd15c2c684,test,bell pepper,test/bell pepper/Image_6.jpg,ban_sao_cua: train/bell pepper/Image_6.jpg
+trung_chinh_xac,662560ec9d6fdc38,validation,bell pepper,validation/bell pepper/Image_7.jpg,ban_sao_cua: train/bell pepper/Image_7.jpg
+trung_chinh_xac,662560ec9d6fdc38,test,bell pepper,test/bell pepper/Image_7.jpg,ban_sao_cua: train/bell pepper/Image_7.jpg
+trung_chinh_xac,9135591e00d22d9c,validation,bell pepper,validation/bell pepper/Image_8.jpg,ban_sao_cua: train/bell pepper/Image_8.jpg
+trung_chinh_xac,9135591e00d22d9c,test,bell pepper,test/bell pepper/Image_8.jpg,ban_sao_cua: train/bell pepper/Image_8.jpg
+xung_dot_nhan,be0fd6eefd006996,train,bell pepper,train/bell pepper/Image_88.jpg,"trung_hash_giua_cac_lop: [bell pepper, capsicum]"
+xung_dot_nhan,be0fd6eefd006996,train,capsicum,train/capsicum/Image_81.jpg,"trung_hash_giua_cac_lop: [bell pepper, capsicum]"
+trung_chinh_xac,cb6cf58e3be45dd5,train,cabbage,train/cabbage/Image_91.jpg,ban_sao_cua: train/cabbage/Image_1.jpg
+trung_chinh_xac,cb6cf58e3be45dd5,validation,cabbage,validation/cabbage/Image_1.jpg,ban_sao_cua: train/cabbage/Image_1.jpg
+trung_chinh_xac,cb6cf58e3be45dd5,validation,cabbage,validation/cabbage/Image_10.jpg,ban_sao_cua: train/cabbage/Image_1.jpg
+trung_chinh_xac,cb6cf58e3be45dd5,test,cabbage,test/cabbage/Image_1.jpg,ban_sao_cua: train/cabbage/Image_1.jpg
+trung_chinh_xac,cb6cf58e3be45dd5,test,cabbage,test/cabbage/Image_10.jpg,ban_sao_cua: train/cabbage/Image_1.jpg
+trung_chinh_xac,b96523d3dea9ebfc,train,cabbage,train/cabbage/Image_100.jpg,ban_sao_cua: train/cabbage/Image_10.jpg
+trung_chinh_xac,e41cef61c5659746,train,cabbage,train/cabbage/Image_92.jpg,ban_sao_cua: train/cabbage/Image_2.jpg
+trung_chinh_xac,e41cef61c5659746,validation,cabbage,validation/cabbage/Image_2.jpg,ban_sao_cua: train/cabbage/Image_2.jpg
+trung_chinh_xac,e41cef61c5659746,test,cabbage,test/cabbage/Image_2.jpg,ban_sao_cua: train/cabbage/Image_2.jpg
+trung_chinh_xac,fd2001a5c949f101,train,cabbage,train/cabbage/Image_93.jpg,ban_sao_cua: train/cabbage/Image_3.jpg
+trung_chinh_xac,fd2001a5c949f101,validation,cabbage,validation/cabbage/Image_3.jpg,ban_sao_cua: train/cabbage/Image_3.jpg
+trung_chinh_xac,fd2001a5c949f101,test,cabbage,test/cabbage/Image_3.jpg,ban_sao_cua: train/cabbage/Image_3.jpg
+trung_chinh_xac,71fda8c8bf478894,train,cabbage,train/cabbage/Image_94.jpg,ban_sao_cua: train/cabbage/Image_4.jpg
+trung_chinh_xac,71fda8c8bf478894,validation,cabbage,validation/cabbage/Image_4.jpg,ban_sao_cua: train/cabbage/Image_4.jpg
+trung_chinh_xac,71fda8c8bf478894,test,cabbage,test/cabbage/Image_4.jpg,ban_sao_cua: train/cabbage/Image_4.jpg
+trung_chinh_xac,c7ec4de41fa9a4fb,train,cabbage,train/cabbage/Image_95.jpg,ban_sao_cua: train/cabbage/Image_5.jpg
+trung_chinh_xac,c7ec4de41fa9a4fb,validation,cabbage,validation/cabbage/Image_7.jpg,ban_sao_cua: train/cabbage/Image_5.jpg
+trung_chinh_xac,c7ec4de41fa9a4fb,test,cabbage,test/cabbage/Image_7.jpg,ban_sao_cua: train/cabbage/Image_5.jpg
+trung_chinh_xac,8693f390d5cf5cc2,train,cabbage,train/cabbage/Image_96.jpg,ban_sao_cua: train/cabbage/Image_6.jpg
+trung_chinh_xac,8693f390d5cf5cc2,validation,cabbage,validation/cabbage/Image_8.jpg,ban_sao_cua: train/cabbage/Image_6.jpg
+trung_chinh_xac,8693f390d5cf5cc2,test,cabbage,test/cabbage/Image_8.jpg,ban_sao_cua: train/cabbage/Image_6.jpg
+trung_chinh_xac,3a37491d8772fb19,train,cabbage,train/cabbage/Image_97.jpg,ban_sao_cua: train/cabbage/Image_7.jpg
+trung_chinh_xac,3a37491d8772fb19,validation,cabbage,validation/cabbage/Image_6.jpg,ban_sao_cua: train/cabbage/Image_7.jpg
+trung_chinh_xac,3a37491d8772fb19,test,cabbage,test/cabbage/Image_6.jpg,ban_sao_cua: train/cabbage/Image_7.jpg
+trung_chinh_xac,7e29acf49ffb8801,train,cabbage,train/cabbage/Image_98.jpg,ban_sao_cua: train/cabbage/Image_8.jpg
+trung_chinh_xac,7e29acf49ffb8801,validation,cabbage,validation/cabbage/Image_9.jpg,ban_sao_cua: train/cabbage/Image_8.jpg
+trung_chinh_xac,7e29acf49ffb8801,test,cabbage,test/cabbage/Image_9.jpg,ban_sao_cua: train/cabbage/Image_8.jpg
+trung_chinh_xac,9a8c5a8617c7c67e,train,cabbage,train/cabbage/Image_99.jpg,ban_sao_cua: train/cabbage/Image_9.jpg
+trung_chinh_xac,9a8c5a8617c7c67e,validation,cabbage,validation/cabbage/Image_5.jpg,ban_sao_cua: train/cabbage/Image_9.jpg
+trung_chinh_xac,9a8c5a8617c7c67e,test,cabbage,test/cabbage/Image_5.jpg,ban_sao_cua: train/cabbage/Image_9.jpg
+trung_chinh_xac,f0dc4d42a846a197,train,capsicum,train/capsicum/Image_98.jpg,ban_sao_cua: train/capsicum/Image_1.jpg
+trung_chinh_xac,f0dc4d42a846a197,validation,capsicum,validation/capsicum/Image_1.jpg,ban_sao_cua: train/capsicum/Image_1.jpg
+trung_chinh_xac,f0dc4d42a846a197,validation,capsicum,validation/capsicum/Image_10.jpg,ban_sao_cua: train/capsicum/Image_1.jpg
+trung_chinh_xac,f0dc4d42a846a197,test,capsicum,test/capsicum/Image_1.jpg,ban_sao_cua: train/capsicum/Image_1.jpg
+trung_chinh_xac,f0dc4d42a846a197,test,capsicum,test/capsicum/Image_10.jpg,ban_sao_cua: train/capsicum/Image_1.jpg
+trung_chinh_xac,e6fb9aca545ca9b9,train,capsicum,train/capsicum/Image_3.JPG,ban_sao_cua: train/capsicum/Image_100.JPG
+trung_chinh_xac,e6fb9aca545ca9b9,validation,capsicum,validation/capsicum/Image_3.JPG,ban_sao_cua: train/capsicum/Image_100.JPG
+trung_chinh_xac,e6fb9aca545ca9b9,test,capsicum,test/capsicum/Image_3.JPG,ban_sao_cua: train/capsicum/Image_100.JPG
+trung_chinh_xac,53909c838c159412,train,capsicum,train/capsicum/Image_99.jpg,ban_sao_cua: train/capsicum/Image_2.jpg
+trung_chinh_xac,53909c838c159412,validation,capsicum,validation/capsicum/Image_2.jpg,ban_sao_cua: train/capsicum/Image_2.jpg
+trung_chinh_xac,53909c838c159412,test,capsicum,test/capsicum/Image_2.jpg,ban_sao_cua: train/capsicum/Image_2.jpg
+trung_chinh_xac,f9d0803c954fdc2b,validation,capsicum,validation/capsicum/Image_4.jpg,ban_sao_cua: train/capsicum/Image_5.jpg
+trung_chinh_xac,f9d0803c954fdc2b,test,capsicum,test/capsicum/Image_4.jpg,ban_sao_cua: train/capsicum/Image_5.jpg
+trung_chinh_xac,4163ff8d648a14d8,validation,capsicum,validation/capsicum/Image_7.jpg,ban_sao_cua: train/capsicum/Image_6.jpg
+trung_chinh_xac,4163ff8d648a14d8,test,capsicum,test/capsicum/Image_7.jpg,ban_sao_cua: train/capsicum/Image_6.jpg
+trung_chinh_xac,4b31756499348dde,validation,capsicum,validation/capsicum/Image_6.jpg,ban_sao_cua: train/capsicum/Image_7.jpg
+trung_chinh_xac,4b31756499348dde,test,capsicum,test/capsicum/Image_6.jpg,ban_sao_cua: train/capsicum/Image_7.jpg
+trung_chinh_xac,5081a07a0d37630f,validation,capsicum,validation/capsicum/Image_8.jpg,ban_sao_cua: train/capsicum/Image_8.jpg
+trung_chinh_xac,5081a07a0d37630f,test,capsicum,test/capsicum/Image_8.jpg,ban_sao_cua: train/capsicum/Image_8.jpg
+trung_chinh_xac,aea76ad7fe7d4cf8,validation,capsicum,validation/capsicum/Image_9.jpg,ban_sao_cua: train/capsicum/Image_9.jpg
+trung_chinh_xac,aea76ad7fe7d4cf8,test,capsicum,test/capsicum/Image_9.jpg,ban_sao_cua: train/capsicum/Image_9.jpg
+trung_chinh_xac,0aef7ea19f1bba83,train,carrot,train/carrot/Image_94.jpg,ban_sao_cua: train/carrot/Image_1.jpg
+trung_chinh_xac,0aef7ea19f1bba83,validation,carrot,validation/carrot/Image_1.jpg,ban_sao_cua: train/carrot/Image_1.jpg
+trung_chinh_xac,0aef7ea19f1bba83,validation,carrot,validation/carrot/Image_10.jpg,ban_sao_cua: train/carrot/Image_1.jpg
+trung_chinh_xac,0aef7ea19f1bba83,test,carrot,test/carrot/Image_1.jpg,ban_sao_cua: train/carrot/Image_1.jpg
+trung_chinh_xac,0aef7ea19f1bba83,test,carrot,test/carrot/Image_10.jpg,ban_sao_cua: train/carrot/Image_1.jpg
+trung_chinh_xac,26bc0c9c8d2d47f3,test,carrot,test/carrot/Image_9.jpeg,ban_sao_cua: train/carrot/Image_10.jpeg
+trung_chinh_xac,f3e6dc52bb9c7adf,train,carrot,train/carrot/Image_7.jpg,ban_sao_cua: train/carrot/Image_100.jpg
+trung_chinh_xac,bb9b05314c75e71d,validation,carrot,validation/carrot/Image_2.jpg,ban_sao_cua: train/carrot/Image_2.jpg
+trung_chinh_xac,bb9b05314c75e71d,test,carrot,test/carrot/Image_2.jpg,ban_sao_cua: train/carrot/Image_2.jpg
+trung_chinh_xac,067b9bcb8b0d8cfe,train,carrot,train/carrot/Image_96.jpg,ban_sao_cua: train/carrot/Image_3.jpg
+trung_chinh_xac,067b9bcb8b0d8cfe,validation,carrot,validation/carrot/Image_3.jpg,ban_sao_cua: train/carrot/Image_3.jpg
+trung_chinh_xac,067b9bcb8b0d8cfe,test,carrot,test/carrot/Image_3.jpg,ban_sao_cua: train/carrot/Image_3.jpg
+trung_chinh_xac,56f94f83b0b99681,train,carrot,train/carrot/Image_98.jpg,ban_sao_cua: train/carrot/Image_5.jpg
+trung_chinh_xac,56f94f83b0b99681,validation,carrot,validation/carrot/Image_6.jpg,ban_sao_cua: train/carrot/Image_5.jpg
+trung_chinh_xac,56f94f83b0b99681,test,carrot,test/carrot/Image_6.jpg,ban_sao_cua: train/carrot/Image_5.jpg
+trung_chinh_xac,fcc431c0b190a2f2,train,carrot,train/carrot/Image_99.jpg,ban_sao_cua: train/carrot/Image_6.jpg
+trung_chinh_xac,fcc431c0b190a2f2,validation,carrot,validation/carrot/Image_5.jpg,ban_sao_cua: train/carrot/Image_6.jpg
+trung_chinh_xac,fcc431c0b190a2f2,test,carrot,test/carrot/Image_5.jpg,ban_sao_cua: train/carrot/Image_6.jpg
+trung_chinh_xac,1b907dcc7624fdaf,validation,carrot,validation/carrot/Image_7.JPG,ban_sao_cua: train/carrot/Image_8.JPG
+trung_chinh_xac,1b907dcc7624fdaf,test,carrot,test/carrot/Image_7.JPG,ban_sao_cua: train/carrot/Image_8.JPG
+trung_chinh_xac,709a2119fafdd7f0,validation,carrot,validation/carrot/Image_8.jpg,ban_sao_cua: train/carrot/Image_9.jpg
+trung_chinh_xac,709a2119fafdd7f0,test,carrot,test/carrot/Image_8.jpg,ban_sao_cua: train/carrot/Image_9.jpg
+trung_chinh_xac,79c7dec6958123d3,train,cauliflower,train/cauliflower/Image_97.jpg,ban_sao_cua: train/cauliflower/Image_1.jpg
+trung_chinh_xac,79c7dec6958123d3,validation,cauliflower,validation/cauliflower/Image_1.jpg,ban_sao_cua: train/cauliflower/Image_1.jpg
+trung_chinh_xac,79c7dec6958123d3,test,cauliflower,test/cauliflower/Image_1.jpg,ban_sao_cua: train/cauliflower/Image_1.jpg
+trung_chinh_xac,c554c7db311e4b4a,validation,cauliflower,validation/cauliflower/Image_9.jpg,ban_sao_cua: train/cauliflower/Image_10.jpg
+trung_chinh_xac,c554c7db311e4b4a,test,cauliflower,test/cauliflower/Image_9.jpg,ban_sao_cua: train/cauliflower/Image_10.jpg
+trung_chinh_xac,f864f5f93fd2ecf6,train,cauliflower,train/cauliflower/Image_4.jpg,ban_sao_cua: train/cauliflower/Image_100.jpg
+trung_chinh_xac,f864f5f93fd2ecf6,validation,cauliflower,validation/cauliflower/Image_4.jpg,ban_sao_cua: train/cauliflower/Image_100.jpg
+trung_chinh_xac,f864f5f93fd2ecf6,test,cauliflower,test/cauliflower/Image_4.jpg,ban_sao_cua: train/cauliflower/Image_100.jpg
+trung_chinh_xac,e8c14b96c398c0a7,validation,cauliflower,validation/cauliflower/Image_10.jpg,ban_sao_cua: train/cauliflower/Image_11.jpg
+trung_chinh_xac,e8c14b96c398c0a7,test,cauliflower,test/cauliflower/Image_10.jpg,ban_sao_cua: train/cauliflower/Image_11.jpg
+trung_chinh_xac,00745282f76a4bb2,train,cauliflower,train/cauliflower/Image_98.jpg,ban_sao_cua: train/cauliflower/Image_2.jpg
+trung_chinh_xac,00745282f76a4bb2,validation,cauliflower,validation/cauliflower/Image_2.jpg,ban_sao_cua: train/cauliflower/Image_2.jpg
+trung_chinh_xac,00745282f76a4bb2,test,cauliflower,test/cauliflower/Image_2.jpg,ban_sao_cua: train/cauliflower/Image_2.jpg
+trung_chinh_xac,e741cd738404976f,train,cauliflower,train/cauliflower/Image_99.jpg,ban_sao_cua: train/cauliflower/Image_3.jpg
+trung_chinh_xac,e741cd738404976f,validation,cauliflower,validation/cauliflower/Image_3.jpg,ban_sao_cua: train/cauliflower/Image_3.jpg
+trung_chinh_xac,e741cd738404976f,test,cauliflower,test/cauliflower/Image_3.jpg,ban_sao_cua: train/cauliflower/Image_3.jpg
+trung_chinh_xac,e7faec407a897b42,validation,cauliflower,validation/cauliflower/Image_5.JPG,ban_sao_cua: train/cauliflower/Image_5.JPG
+trung_chinh_xac,e7faec407a897b42,test,cauliflower,test/cauliflower/Image_5.JPG,ban_sao_cua: train/cauliflower/Image_5.JPG
+trung_chinh_xac,6b6c70ab0c96b9d8,validation,cauliflower,validation/cauliflower/Image_6.jpg,ban_sao_cua: train/cauliflower/Image_7.jpg
+trung_chinh_xac,6b6c70ab0c96b9d8,test,cauliflower,test/cauliflower/Image_6.jpg,ban_sao_cua: train/cauliflower/Image_7.jpg
+trung_chinh_xac,e47af5b443eb14d2,validation,cauliflower,validation/cauliflower/Image_7.jpg,ban_sao_cua: train/cauliflower/Image_8.jpg
+trung_chinh_xac,e47af5b443eb14d2,test,cauliflower,test/cauliflower/Image_7.jpg,ban_sao_cua: train/cauliflower/Image_8.jpg
+trung_chinh_xac,a62ee16567467646,validation,cauliflower,validation/cauliflower/Image_8.jpg,ban_sao_cua: train/cauliflower/Image_9.jpg
+trung_chinh_xac,a62ee16567467646,test,cauliflower,test/cauliflower/Image_8.jpg,ban_sao_cua: train/cauliflower/Image_9.jpg
+trung_chinh_xac,419784ea0b2188c6,train,chilli pepper,train/chilli pepper/Image_99.jpg,ban_sao_cua: train/chilli pepper/Image_1.jpg
+trung_chinh_xac,419784ea0b2188c6,validation,chilli pepper,validation/chilli pepper/Image_1.jpg,ban_sao_cua: train/chilli pepper/Image_1.jpg
+trung_chinh_xac,419784ea0b2188c6,validation,chilli pepper,validation/chilli pepper/Image_10.jpg,ban_sao_cua: train/chilli pepper/Image_1.jpg
+trung_chinh_xac,419784ea0b2188c6,test,chilli pepper,test/chilli pepper/Image_1.jpg,ban_sao_cua: train/chilli pepper/Image_1.jpg
+trung_chinh_xac,419784ea0b2188c6,test,chilli pepper,test/chilli pepper/Image_10.jpg,ban_sao_cua: train/chilli pepper/Image_1.jpg
+trung_chinh_xac,b625bb051e38e895,validation,chilli pepper,validation/chilli pepper/Image_3.jpg,ban_sao_cua: train/chilli pepper/Image_3.jpg
+trung_chinh_xac,b625bb051e38e895,test,chilli pepper,test/chilli pepper/Image_3.jpg,ban_sao_cua: train/chilli pepper/Image_3.jpg
+xung_dot_nhan,cb0dfb899989c283,train,chilli pepper,train/chilli pepper/Image_32.jpg,"trung_hash_giua_cac_lop: [chilli pepper, jalepeno]"
+xung_dot_nhan,cb0dfb899989c283,train,jalepeno,train/jalepeno/Image_17.jpg,"trung_hash_giua_cac_lop: [chilli pepper, jalepeno]"
+xung_dot_nhan,e79832de0c503f30,train,chilli pepper,train/chilli pepper/Image_38.jpg,"trung_hash_giua_cac_lop: [chilli pepper, jalepeno]"
+xung_dot_nhan,e79832de0c503f30,train,jalepeno,train/jalepeno/Image_62.jpg,"trung_hash_giua_cac_lop: [chilli pepper, jalepeno]"
+trung_chinh_xac,6ac74bd09bf5ed74,validation,chilli pepper,validation/chilli pepper/Image_7.jpg,ban_sao_cua: train/chilli pepper/Image_4.jpg
+trung_chinh_xac,6ac74bd09bf5ed74,test,chilli pepper,test/chilli pepper/Image_7.jpg,ban_sao_cua: train/chilli pepper/Image_4.jpg
+trung_chinh_xac,bf13d3a83c8c5b25,validation,chilli pepper,validation/chilli pepper/Image_4.jpg,ban_sao_cua: train/chilli pepper/Image_5.jpg
+trung_chinh_xac,bf13d3a83c8c5b25,test,chilli pepper,test/chilli pepper/Image_4.jpg,ban_sao_cua: train/chilli pepper/Image_5.jpg
+trung_chinh_xac,ae4988cc3cb8d9ea,validation,chilli pepper,validation/chilli pepper/Image_5.png,ban_sao_cua: train/chilli pepper/Image_6.png
+trung_chinh_xac,ae4988cc3cb8d9ea,test,chilli pepper,test/chilli pepper/Image_5.png,ban_sao_cua: train/chilli pepper/Image_6.png
+trung_chinh_xac,3902f13615851771,test,chilli pepper,test/chilli pepper/Image_6.jpeg,ban_sao_cua: train/chilli pepper/Image_7.jpeg
+trung_chinh_xac,10bff46f081a944f,validation,chilli pepper,validation/chilli pepper/Image_8.jpg,ban_sao_cua: train/chilli pepper/Image_8.jpg
+trung_chinh_xac,10bff46f081a944f,test,chilli pepper,test/chilli pepper/Image_8.jpg,ban_sao_cua: train/chilli pepper/Image_8.jpg
+trung_chinh_xac,0cb4c5fcf11e0ba2,validation,chilli pepper,validation/chilli pepper/Image_9.jpg,ban_sao_cua: train/chilli pepper/Image_9.jpg
+trung_chinh_xac,0cb4c5fcf11e0ba2,test,chilli pepper,test/chilli pepper/Image_9.jpg,ban_sao_cua: train/chilli pepper/Image_9.jpg
+xung_dot_nhan,2c74e28fd71b2480,train,corn,train/corn/Image_1.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2c74e28fd71b2480,train,corn,train/corn/Image_95.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2c74e28fd71b2480,train,sweetcorn,train/sweetcorn/Image_9.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2c74e28fd71b2480,validation,corn,validation/corn/Image_1.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2c74e28fd71b2480,validation,sweetcorn,validation/sweetcorn/Image_9.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2c74e28fd71b2480,test,corn,test/corn/Image_1.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2c74e28fd71b2480,test,sweetcorn,test/sweetcorn/Image_9.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+trung_chinh_xac,8f0c10f441177877,validation,corn,validation/corn/Image_10.jpg,ban_sao_cua: train/corn/Image_10.jpg
+trung_chinh_xac,8f0c10f441177877,test,corn,test/corn/Image_10.jpg,ban_sao_cua: train/corn/Image_10.jpg
+trung_chinh_xac,6c84fa46adcb7a72,train,corn,train/corn/Image_6.jpg,ban_sao_cua: train/corn/Image_100.jpg
+trung_chinh_xac,6c84fa46adcb7a72,validation,corn,validation/corn/Image_6.jpg,ban_sao_cua: train/corn/Image_100.jpg
+trung_chinh_xac,6c84fa46adcb7a72,test,corn,test/corn/Image_6.jpg,ban_sao_cua: train/corn/Image_100.jpg
+xung_dot_nhan,6a761ee0e8735f82,train,corn,train/corn/Image_12.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,6a761ee0e8735f82,train,sweetcorn,train/sweetcorn/Image_38.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,5abb201bafadccff,train,corn,train/corn/Image_18.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,5abb201bafadccff,train,sweetcorn,train/sweetcorn/Image_22.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,ef65a54497302a89,train,corn,train/corn/Image_2.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,ef65a54497302a89,train,corn,train/corn/Image_96.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,ef65a54497302a89,train,sweetcorn,train/sweetcorn/Image_23.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,ef65a54497302a89,validation,corn,validation/corn/Image_2.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,ef65a54497302a89,test,corn,test/corn/Image_2.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,99ce35697c25cdf1,train,corn,train/corn/Image_20.png,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,99ce35697c25cdf1,train,sweetcorn,train/sweetcorn/Image_56.png,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,d08924a0f87a2dbb,train,corn,train/corn/Image_21.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,d08924a0f87a2dbb,train,sweetcorn,train/sweetcorn/Image_33.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,train,corn,train/corn/Image_3.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,train,corn,train/corn/Image_97.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,train,sweetcorn,train/sweetcorn/Image_7.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,train,sweetcorn,train/sweetcorn/Image_99.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,validation,corn,validation/corn/Image_3.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,validation,sweetcorn,validation/sweetcorn/Image_5.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,test,corn,test/corn/Image_3.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,2f8ac12d30ac790c,test,sweetcorn,test/sweetcorn/Image_5.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+trung_chinh_xac,3b92c6e1b23cab00,train,corn,train/corn/Image_98.jpg,ban_sao_cua: train/corn/Image_4.jpg
+trung_chinh_xac,3b92c6e1b23cab00,validation,corn,validation/corn/Image_4.jpg,ban_sao_cua: train/corn/Image_4.jpg
+trung_chinh_xac,3b92c6e1b23cab00,test,corn,test/corn/Image_4.jpg,ban_sao_cua: train/corn/Image_4.jpg
+trung_chinh_xac,f10c10c6990566cd,train,corn,train/corn/Image_99.jpg,ban_sao_cua: train/corn/Image_5.jpg
+trung_chinh_xac,f10c10c6990566cd,validation,corn,validation/corn/Image_5.jpg,ban_sao_cua: train/corn/Image_5.jpg
+trung_chinh_xac,f10c10c6990566cd,test,corn,test/corn/Image_5.jpg,ban_sao_cua: train/corn/Image_5.jpg
+xung_dot_nhan,5a80babc15fbdc82,train,corn,train/corn/Image_52.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,5a80babc15fbdc82,train,sweetcorn,train/sweetcorn/Image_84.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+trung_chinh_xac,91bdcccc245bfc98,validation,corn,validation/corn/Image_7.jpg,ban_sao_cua: train/corn/Image_7.jpg
+xung_dot_nhan,528937e7e05ae677,train,corn,train/corn/Image_74.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,528937e7e05ae677,train,sweetcorn,train/sweetcorn/Image_20.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,31c045cfb128fdae,train,corn,train/corn/Image_8.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,31c045cfb128fdae,train,sweetcorn,train/sweetcorn/Image_42.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,31c045cfb128fdae,validation,corn,validation/corn/Image_8.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,31c045cfb128fdae,test,corn,test/corn/Image_8.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+trung_chinh_xac,9582cf30182b7cc2,validation,corn,validation/corn/Image_9.jpg,ban_sao_cua: train/corn/Image_9.jpg
+trung_chinh_xac,9582cf30182b7cc2,test,corn,test/corn/Image_9.jpg,ban_sao_cua: train/corn/Image_9.jpg
+xung_dot_nhan,acaad2c5e351b2e5,train,corn,train/corn/Image_90.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+xung_dot_nhan,acaad2c5e351b2e5,train,sweetcorn,train/sweetcorn/Image_46.jpg,"trung_hash_giua_cac_lop: [corn, sweetcorn]"
+trung_chinh_xac,3c3cdcb9c86c2781,train,cucumber,train/cucumber/Image_93.jpg,ban_sao_cua: train/cucumber/Image_1.jpg
+trung_chinh_xac,3c3cdcb9c86c2781,validation,cucumber,validation/cucumber/Image_1.jpg,ban_sao_cua: train/cucumber/Image_1.jpg
+trung_chinh_xac,3c3cdcb9c86c2781,validation,cucumber,validation/cucumber/Image_10.jpg,ban_sao_cua: train/cucumber/Image_1.jpg
+trung_chinh_xac,3c3cdcb9c86c2781,test,cucumber,test/cucumber/Image_1.jpg,ban_sao_cua: train/cucumber/Image_1.jpg
+trung_chinh_xac,3c3cdcb9c86c2781,test,cucumber,test/cucumber/Image_10.jpg,ban_sao_cua: train/cucumber/Image_1.jpg
+trung_chinh_xac,09e9000d36ff954a,train,cucumber,train/cucumber/Image_8.jpg,ban_sao_cua: train/cucumber/Image_100.jpg
+trung_chinh_xac,03831088da56edc4,validation,cucumber,validation/cucumber/Image_9.jpg,ban_sao_cua: train/cucumber/Image_11.jpg
+trung_chinh_xac,03831088da56edc4,test,cucumber,test/cucumber/Image_9.jpg,ban_sao_cua: train/cucumber/Image_11.jpg
+trung_chinh_xac,68ee0eed13e29225,train,cucumber,train/cucumber/Image_94.jpg,ban_sao_cua: train/cucumber/Image_2.jpg
+trung_chinh_xac,68ee0eed13e29225,validation,cucumber,validation/cucumber/Image_2.jpg,ban_sao_cua: train/cucumber/Image_2.jpg
+trung_chinh_xac,68ee0eed13e29225,test,cucumber,test/cucumber/Image_2.jpg,ban_sao_cua: train/cucumber/Image_2.jpg
+trung_chinh_xac,a7260d17dcf11dd6,train,cucumber,train/cucumber/Image_95.jpg,ban_sao_cua: train/cucumber/Image_3.jpg
+trung_chinh_xac,a7260d17dcf11dd6,validation,cucumber,validation/cucumber/Image_3.jpg,ban_sao_cua: train/cucumber/Image_3.jpg
+trung_chinh_xac,a7260d17dcf11dd6,test,cucumber,test/cucumber/Image_3.jpg,ban_sao_cua: train/cucumber/Image_3.jpg
+trung_chinh_xac,b4ac81ab1f7b3f56,train,cucumber,train/cucumber/Image_96.jpg,ban_sao_cua: train/cucumber/Image_4.jpg
+trung_chinh_xac,b4ac81ab1f7b3f56,validation,cucumber,validation/cucumber/Image_5.jpg,ban_sao_cua: train/cucumber/Image_4.jpg
+trung_chinh_xac,b4ac81ab1f7b3f56,test,cucumber,test/cucumber/Image_5.jpg,ban_sao_cua: train/cucumber/Image_4.jpg
+trung_chinh_xac,8bc103c6c276ba28,train,cucumber,train/cucumber/Image_97.jpg,ban_sao_cua: train/cucumber/Image_5.jpg
+trung_chinh_xac,8bc103c6c276ba28,validation,cucumber,validation/cucumber/Image_6.jpg,ban_sao_cua: train/cucumber/Image_5.jpg
+trung_chinh_xac,8bc103c6c276ba28,test,cucumber,test/cucumber/Image_6.jpg,ban_sao_cua: train/cucumber/Image_5.jpg
+trung_chinh_xac,063b835c5cbbe805,train,cucumber,train/cucumber/Image_98.jpg,ban_sao_cua: train/cucumber/Image_6.jpg
+trung_chinh_xac,063b835c5cbbe805,validation,cucumber,validation/cucumber/Image_4.jpg,ban_sao_cua: train/cucumber/Image_6.jpg
+trung_chinh_xac,063b835c5cbbe805,test,cucumber,test/cucumber/Image_4.jpg,ban_sao_cua: train/cucumber/Image_6.jpg
+trung_chinh_xac,3b8a9678b1a19482,train,cucumber,train/cucumber/Image_99.jpg,ban_sao_cua: train/cucumber/Image_7.jpg
+trung_chinh_xac,3b8a9678b1a19482,validation,cucumber,validation/cucumber/Image_7.jpg,ban_sao_cua: train/cucumber/Image_7.jpg
+trung_chinh_xac,3b8a9678b1a19482,test,cucumber,test/cucumber/Image_7.jpg,ban_sao_cua: train/cucumber/Image_7.jpg
+trung_chinh_xac,b3202751fe72a2a7,validation,cucumber,validation/cucumber/Image_8.jpg,ban_sao_cua: train/cucumber/Image_9.jpg
+trung_chinh_xac,b3202751fe72a2a7,test,cucumber,test/cucumber/Image_8.jpg,ban_sao_cua: train/cucumber/Image_9.jpg
+trung_chinh_xac,7c5106493f6e6733,train,eggplant,train/eggplant/Image_94.jpg,ban_sao_cua: train/eggplant/Image_1.jpg
+trung_chinh_xac,7c5106493f6e6733,validation,eggplant,validation/eggplant/Image_1.jpg,ban_sao_cua: train/eggplant/Image_1.jpg
+trung_chinh_xac,7c5106493f6e6733,test,eggplant,test/eggplant/Image_1.jpg,ban_sao_cua: train/eggplant/Image_1.jpg
+trung_chinh_xac,9d7954d2617bc208,train,eggplant,train/eggplant/Image_6.jpg,ban_sao_cua: train/eggplant/Image_100.jpg
+trung_chinh_xac,6848f508b34979ba,validation,eggplant,validation/eggplant/Image_7.jpg,ban_sao_cua: train/eggplant/Image_11.jpg
+trung_chinh_xac,6848f508b34979ba,test,eggplant,test/eggplant/Image_7.jpg,ban_sao_cua: train/eggplant/Image_11.jpg
+trung_chinh_xac,d3624aac6f9536dc,validation,eggplant,validation/eggplant/Image_8.jpg,ban_sao_cua: train/eggplant/Image_12.jpg
+trung_chinh_xac,d3624aac6f9536dc,test,eggplant,test/eggplant/Image_8.jpg,ban_sao_cua: train/eggplant/Image_12.jpg
+trung_chinh_xac,b0ada31a8f7f797a,train,eggplant,train/eggplant/Image_95.jpg,ban_sao_cua: train/eggplant/Image_2.jpg
+trung_chinh_xac,b0ada31a8f7f797a,validation,eggplant,validation/eggplant/Image_2.jpg,ban_sao_cua: train/eggplant/Image_2.jpg
+trung_chinh_xac,b0ada31a8f7f797a,test,eggplant,test/eggplant/Image_2.jpg,ban_sao_cua: train/eggplant/Image_2.jpg
+trung_chinh_xac,288b86bc61687e3f,train,eggplant,train/eggplant/Image_96.jpg,ban_sao_cua: train/eggplant/Image_3.jpg
+trung_chinh_xac,288b86bc61687e3f,validation,eggplant,validation/eggplant/Image_3.jpg,ban_sao_cua: train/eggplant/Image_3.jpg
+trung_chinh_xac,288b86bc61687e3f,test,eggplant,test/eggplant/Image_3.jpg,ban_sao_cua: train/eggplant/Image_3.jpg
+trung_chinh_xac,a532945063799a76,train,eggplant,train/eggplant/Image_97.jpg,ban_sao_cua: train/eggplant/Image_4.jpg
+trung_chinh_xac,a532945063799a76,validation,eggplant,validation/eggplant/Image_5.jpg,ban_sao_cua: train/eggplant/Image_4.jpg
+trung_chinh_xac,a532945063799a76,test,eggplant,test/eggplant/Image_5.jpg,ban_sao_cua: train/eggplant/Image_4.jpg
+trung_chinh_xac,8c611db3b858ef52,train,eggplant,train/eggplant/Image_98.jpg,ban_sao_cua: train/eggplant/Image_5.jpg
+trung_chinh_xac,8c611db3b858ef52,validation,eggplant,validation/eggplant/Image_4.jpg,ban_sao_cua: train/eggplant/Image_5.jpg
+trung_chinh_xac,8c611db3b858ef52,test,eggplant,test/eggplant/Image_4.jpg,ban_sao_cua: train/eggplant/Image_5.jpg
+trung_chinh_xac,1b11f855fe6550d6,validation,eggplant,validation/eggplant/Image_9.jpg,ban_sao_cua: train/eggplant/Image_7.jpg
+trung_chinh_xac,1b11f855fe6550d6,test,eggplant,test/eggplant/Image_9.jpg,ban_sao_cua: train/eggplant/Image_7.jpg
+trung_chinh_xac,301edd8e0b58c9d0,validation,eggplant,validation/eggplant/Image_10.jpg,ban_sao_cua: train/eggplant/Image_8.jpg
+trung_chinh_xac,301edd8e0b58c9d0,test,eggplant,test/eggplant/Image_10.jpg,ban_sao_cua: train/eggplant/Image_8.jpg
+trung_chinh_xac,a11fa2ddc22b508f,validation,eggplant,validation/eggplant/Image_6.jpg,ban_sao_cua: train/eggplant/Image_99.jpg
+trung_chinh_xac,a11fa2ddc22b508f,test,eggplant,test/eggplant/Image_6.jpg,ban_sao_cua: train/eggplant/Image_99.jpg
+trung_chinh_xac,56d0bf837b267c77,train,garlic,train/garlic/Image_96.jpg,ban_sao_cua: train/garlic/Image_1.jpg
+trung_chinh_xac,56d0bf837b267c77,validation,garlic,validation/garlic/Image_1.jpg,ban_sao_cua: train/garlic/Image_1.jpg
+trung_chinh_xac,56d0bf837b267c77,test,garlic,test/garlic/Image_1.jpg,ban_sao_cua: train/garlic/Image_1.jpg
+trung_chinh_xac,32a8ad5b390d2c75,validation,garlic,validation/garlic/Image_10.jpg,ban_sao_cua: train/garlic/Image_10.jpg
+trung_chinh_xac,32a8ad5b390d2c75,test,garlic,test/garlic/Image_10.jpg,ban_sao_cua: train/garlic/Image_10.jpg
+trung_chinh_xac,69b132b8eab19b92,train,garlic,train/garlic/Image_5.jpg,ban_sao_cua: train/garlic/Image_100.jpg
+trung_chinh_xac,69b132b8eab19b92,validation,garlic,validation/garlic/Image_5.jpg,ban_sao_cua: train/garlic/Image_100.jpg
+trung_chinh_xac,69b132b8eab19b92,test,garlic,test/garlic/Image_5.jpg,ban_sao_cua: train/garlic/Image_100.jpg
+trung_chinh_xac,10ed0246eada5a7c,train,garlic,train/garlic/Image_97.jpg,ban_sao_cua: train/garlic/Image_2.jpg
+trung_chinh_xac,10ed0246eada5a7c,validation,garlic,validation/garlic/Image_2.jpg,ban_sao_cua: train/garlic/Image_2.jpg
+trung_chinh_xac,10ed0246eada5a7c,test,garlic,test/garlic/Image_2.jpg,ban_sao_cua: train/garlic/Image_2.jpg
+trung_chinh_xac,74a1ff874bdd0439,train,garlic,train/garlic/Image_98.jpg,ban_sao_cua: train/garlic/Image_3.jpg
+trung_chinh_xac,74a1ff874bdd0439,validation,garlic,validation/garlic/Image_3.jpg,ban_sao_cua: train/garlic/Image_3.jpg
+trung_chinh_xac,74a1ff874bdd0439,test,garlic,test/garlic/Image_3.jpg,ban_sao_cua: train/garlic/Image_3.jpg
+trung_chinh_xac,4bff732a82f8eb1f,train,garlic,train/garlic/Image_99.jpg,ban_sao_cua: train/garlic/Image_4.jpg
+trung_chinh_xac,4bff732a82f8eb1f,validation,garlic,validation/garlic/Image_4.jpg,ban_sao_cua: train/garlic/Image_4.jpg
+trung_chinh_xac,4bff732a82f8eb1f,test,garlic,test/garlic/Image_4.jpg,ban_sao_cua: train/garlic/Image_4.jpg
+trung_chinh_xac,e2e598045a589352,validation,garlic,validation/garlic/Image_6.jpg,ban_sao_cua: train/garlic/Image_6.jpg
+trung_chinh_xac,e2e598045a589352,test,garlic,test/garlic/Image_6.jpg,ban_sao_cua: train/garlic/Image_6.jpg
+trung_chinh_xac,a15e72da16b62de5,validation,garlic,validation/garlic/Image_7.jpg,ban_sao_cua: train/garlic/Image_7.jpg
+trung_chinh_xac,a15e72da16b62de5,test,garlic,test/garlic/Image_7.jpg,ban_sao_cua: train/garlic/Image_7.jpg
+trung_chinh_xac,d288bafaa502d343,validation,garlic,validation/garlic/Image_9.jpg,ban_sao_cua: train/garlic/Image_8.jpg
+trung_chinh_xac,d288bafaa502d343,test,garlic,test/garlic/Image_9.jpg,ban_sao_cua: train/garlic/Image_8.jpg
+trung_chinh_xac,e3a1871f7d9add12,validation,garlic,validation/garlic/Image_8.jpg,ban_sao_cua: train/garlic/Image_9.jpg
+trung_chinh_xac,e3a1871f7d9add12,test,garlic,test/garlic/Image_8.jpg,ban_sao_cua: train/garlic/Image_9.jpg
+trung_chinh_xac,141e03a8d203c16d,train,ginger,train/ginger/Image_98.jpg,ban_sao_cua: train/ginger/Image_1.jpg
+trung_chinh_xac,141e03a8d203c16d,validation,ginger,validation/ginger/Image_10.jpg,ban_sao_cua: train/ginger/Image_1.jpg
+trung_chinh_xac,141e03a8d203c16d,validation,ginger,validation/ginger/Image_2.jpg,ban_sao_cua: train/ginger/Image_1.jpg
+trung_chinh_xac,141e03a8d203c16d,test,ginger,test/ginger/Image_10.jpg,ban_sao_cua: train/ginger/Image_1.jpg
+trung_chinh_xac,141e03a8d203c16d,test,ginger,test/ginger/Image_2.jpg,ban_sao_cua: train/ginger/Image_1.jpg
+trung_chinh_xac,573a0935033897a5,train,ginger,train/ginger/Image_3.jpg,ban_sao_cua: train/ginger/Image_100.jpg
+trung_chinh_xac,573a0935033897a5,validation,ginger,validation/ginger/Image_3.jpg,ban_sao_cua: train/ginger/Image_100.jpg
+trung_chinh_xac,573a0935033897a5,test,ginger,test/ginger/Image_3.jpg,ban_sao_cua: train/ginger/Image_100.jpg
+trung_chinh_xac,8aab7a351ac41adf,train,ginger,train/ginger/Image_99.jpg,ban_sao_cua: train/ginger/Image_2.jpg
+trung_chinh_xac,8aab7a351ac41adf,validation,ginger,validation/ginger/Image_1.jpg,ban_sao_cua: train/ginger/Image_2.jpg
+trung_chinh_xac,8aab7a351ac41adf,test,ginger,test/ginger/Image_1.jpg,ban_sao_cua: train/ginger/Image_2.jpg
+trung_chinh_xac,b12d2dde9cfff8d7,validation,ginger,validation/ginger/Image_4.jpg,ban_sao_cua: train/ginger/Image_4.jpg
+trung_chinh_xac,b12d2dde9cfff8d7,test,ginger,test/ginger/Image_4.jpg,ban_sao_cua: train/ginger/Image_4.jpg
+trung_chinh_xac,a30ffba7d1f23b6a,validation,ginger,validation/ginger/Image_6.jpg,ban_sao_cua: train/ginger/Image_5.jpg
+trung_chinh_xac,a30ffba7d1f23b6a,test,ginger,test/ginger/Image_6.jpg,ban_sao_cua: train/ginger/Image_5.jpg
+trung_chinh_xac,f78be3d52524ad46,validation,ginger,validation/ginger/Image_5.jpg,ban_sao_cua: train/ginger/Image_6.jpg
+trung_chinh_xac,f78be3d52524ad46,test,ginger,test/ginger/Image_5.jpg,ban_sao_cua: train/ginger/Image_6.jpg
+trung_chinh_xac,e773f284b4666cb2,validation,ginger,validation/ginger/Image_8.jpg,ban_sao_cua: train/ginger/Image_7.jpg
+trung_chinh_xac,e773f284b4666cb2,test,ginger,test/ginger/Image_8.jpg,ban_sao_cua: train/ginger/Image_7.jpg
+trung_chinh_xac,458cd1cbc5ebd7e6,validation,ginger,validation/ginger/Image_7.jpg,ban_sao_cua: train/ginger/Image_8.jpg
+trung_chinh_xac,458cd1cbc5ebd7e6,test,ginger,test/ginger/Image_7.jpg,ban_sao_cua: train/ginger/Image_8.jpg
+trung_chinh_xac,2e705808a3c05fac,validation,ginger,validation/ginger/Image_9.jpg,ban_sao_cua: train/ginger/Image_9.jpg
+trung_chinh_xac,2e705808a3c05fac,test,ginger,test/ginger/Image_9.jpg,ban_sao_cua: train/ginger/Image_9.jpg
+trung_chinh_xac,9c00d6d4a6b7f4bd,train,grapes,train/grapes/Image_96.jpg,ban_sao_cua: train/grapes/Image_1.jpg
+trung_chinh_xac,9c00d6d4a6b7f4bd,validation,grapes,validation/grapes/Image_1.jpg,ban_sao_cua: train/grapes/Image_1.jpg
+trung_chinh_xac,9c00d6d4a6b7f4bd,test,grapes,test/grapes/Image_1.jpg,ban_sao_cua: train/grapes/Image_1.jpg
+trung_chinh_xac,dbc82a9740b814b2,validation,grapes,validation/grapes/Image_6.jpg,ban_sao_cua: train/grapes/Image_10.jpg
+trung_chinh_xac,dbc82a9740b814b2,test,grapes,test/grapes/Image_6.jpg,ban_sao_cua: train/grapes/Image_10.jpg
+trung_chinh_xac,1d956dce6a5cd04d,train,grapes,train/grapes/Image_5.jpeg,ban_sao_cua: train/grapes/Image_100.jpeg
+trung_chinh_xac,1d956dce6a5cd04d,test,grapes,test/grapes/Image_5.jpeg,ban_sao_cua: train/grapes/Image_100.jpeg
+trung_chinh_xac,180569af99d57b52,validation,grapes,validation/grapes/Image_9.jpg,ban_sao_cua: train/grapes/Image_12.jpg
+trung_chinh_xac,180569af99d57b52,test,grapes,test/grapes/Image_9.jpg,ban_sao_cua: train/grapes/Image_12.jpg
+trung_chinh_xac,71ccd2d0b180cf28,validation,grapes,validation/grapes/Image_10.jpg,ban_sao_cua: train/grapes/Image_18.jpg
+trung_chinh_xac,71ccd2d0b180cf28,test,grapes,test/grapes/Image_10.jpg,ban_sao_cua: train/grapes/Image_18.jpg
+trung_chinh_xac,274bbf2d43185bdb,train,grapes,train/grapes/Image_97.jpg,ban_sao_cua: train/grapes/Image_2.jpg
+trung_chinh_xac,274bbf2d43185bdb,validation,grapes,validation/grapes/Image_3.jpg,ban_sao_cua: train/grapes/Image_2.jpg
+trung_chinh_xac,274bbf2d43185bdb,test,grapes,test/grapes/Image_3.jpg,ban_sao_cua: train/grapes/Image_2.jpg
+trung_chinh_xac,0c2e2ef30abcf109,train,grapes,train/grapes/Image_98.jpg,ban_sao_cua: train/grapes/Image_3.jpg
+trung_chinh_xac,0c2e2ef30abcf109,validation,grapes,validation/grapes/Image_2.jpg,ban_sao_cua: train/grapes/Image_3.jpg
+trung_chinh_xac,0c2e2ef30abcf109,test,grapes,test/grapes/Image_2.jpg,ban_sao_cua: train/grapes/Image_3.jpg
+trung_chinh_xac,8f3d73d3f21196f7,train,grapes,train/grapes/Image_99.jpg,ban_sao_cua: train/grapes/Image_4.jpg
+trung_chinh_xac,8f3d73d3f21196f7,validation,grapes,validation/grapes/Image_4.jpg,ban_sao_cua: train/grapes/Image_4.jpg
+trung_chinh_xac,8f3d73d3f21196f7,test,grapes,test/grapes/Image_4.jpg,ban_sao_cua: train/grapes/Image_4.jpg
+trung_chinh_xac,91506a2750370508,validation,grapes,validation/grapes/Image_7.JPG,ban_sao_cua: train/grapes/Image_6.JPG
+trung_chinh_xac,91506a2750370508,test,grapes,test/grapes/Image_7.JPG,ban_sao_cua: train/grapes/Image_6.JPG
+trung_chinh_xac,eda3bd409d05281a,validation,grapes,validation/grapes/Image_8.jpg,ban_sao_cua: train/grapes/Image_9.jpg
+trung_chinh_xac,eda3bd409d05281a,test,grapes,test/grapes/Image_8.jpg,ban_sao_cua: train/grapes/Image_9.jpg
+trung_chinh_xac,8088be289b6bb393,train,jalepeno,train/jalepeno/Image_98.jpeg,ban_sao_cua: train/jalepeno/Image_1.jpeg
+trung_chinh_xac,8088be289b6bb393,test,jalepeno,test/jalepeno/Image_1.jpeg,ban_sao_cua: train/jalepeno/Image_1.jpeg
+trung_chinh_xac,d995f72ee6f6b514,validation,jalepeno,validation/jalepeno/Image_7.jpg,ban_sao_cua: train/jalepeno/Image_10.jpg
+trung_chinh_xac,d995f72ee6f6b514,test,jalepeno,test/jalepeno/Image_7.jpg,ban_sao_cua: train/jalepeno/Image_10.jpg
+trung_chinh_xac,a42757048f697b5a,train,jalepeno,train/jalepeno/Image_3.jpg,ban_sao_cua: train/jalepeno/Image_100.jpg
+trung_chinh_xac,a42757048f697b5a,validation,jalepeno,validation/jalepeno/Image_3.jpg,ban_sao_cua: train/jalepeno/Image_100.jpg
+trung_chinh_xac,a42757048f697b5a,test,jalepeno,test/jalepeno/Image_3.jpg,ban_sao_cua: train/jalepeno/Image_100.jpg
+trung_chinh_xac,c3137bc3dd6bcd6f,train,jalepeno,train/jalepeno/Image_99.jpg,ban_sao_cua: train/jalepeno/Image_2.jpg
+trung_chinh_xac,c3137bc3dd6bcd6f,validation,jalepeno,validation/jalepeno/Image_2.jpg,ban_sao_cua: train/jalepeno/Image_2.jpg
+trung_chinh_xac,c3137bc3dd6bcd6f,test,jalepeno,test/jalepeno/Image_2.jpg,ban_sao_cua: train/jalepeno/Image_2.jpg
+trung_chinh_xac,65f842321d898a86,validation,jalepeno,validation/jalepeno/Image_4.jpg,ban_sao_cua: train/jalepeno/Image_4.jpg
+trung_chinh_xac,65f842321d898a86,test,jalepeno,test/jalepeno/Image_4.jpg,ban_sao_cua: train/jalepeno/Image_4.jpg
+trung_chinh_xac,64cd359a0ece606d,validation,jalepeno,validation/jalepeno/Image_5.jpg,ban_sao_cua: train/jalepeno/Image_5.jpg
+trung_chinh_xac,64cd359a0ece606d,test,jalepeno,test/jalepeno/Image_5.jpg,ban_sao_cua: train/jalepeno/Image_5.jpg
+trung_chinh_xac,221eeccf6d0104c6,validation,jalepeno,validation/jalepeno/Image_6.jpg,ban_sao_cua: train/jalepeno/Image_6.jpg
+trung_chinh_xac,221eeccf6d0104c6,test,jalepeno,test/jalepeno/Image_6.jpg,ban_sao_cua: train/jalepeno/Image_6.jpg
+trung_chinh_xac,186c34f1d70714ca,validation,jalepeno,validation/jalepeno/Image_10.jpg,ban_sao_cua: train/jalepeno/Image_7.jpg
+trung_chinh_xac,186c34f1d70714ca,test,jalepeno,test/jalepeno/Image_10.jpg,ban_sao_cua: train/jalepeno/Image_7.jpg
+trung_chinh_xac,0d763aefb8bbac1b,validation,jalepeno,validation/jalepeno/Image_8.jpg,ban_sao_cua: train/jalepeno/Image_8.jpg
+trung_chinh_xac,0d763aefb8bbac1b,test,jalepeno,test/jalepeno/Image_8.jpg,ban_sao_cua: train/jalepeno/Image_8.jpg
+trung_chinh_xac,8fea60ed17de5e9f,validation,jalepeno,validation/jalepeno/Image_9.jpg,ban_sao_cua: train/jalepeno/Image_9.jpg
+trung_chinh_xac,8fea60ed17de5e9f,test,jalepeno,test/jalepeno/Image_9.jpg,ban_sao_cua: train/jalepeno/Image_9.jpg
+trung_chinh_xac,d3ebf373c35d91d1,train,kiwi,train/kiwi/Image_97.jpg,ban_sao_cua: train/kiwi/Image_1.jpg
+trung_chinh_xac,d3ebf373c35d91d1,validation,kiwi,validation/kiwi/Image_1.jpg,ban_sao_cua: train/kiwi/Image_1.jpg
+trung_chinh_xac,d3ebf373c35d91d1,test,kiwi,test/kiwi/Image_1.jpg,ban_sao_cua: train/kiwi/Image_1.jpg
+trung_chinh_xac,255f8869fd88da5f,validation,kiwi,validation/kiwi/Image_9.jpg,ban_sao_cua: train/kiwi/Image_10.jpg
+trung_chinh_xac,255f8869fd88da5f,test,kiwi,test/kiwi/Image_9.jpg,ban_sao_cua: train/kiwi/Image_10.jpg
+trung_chinh_xac,02891d932e6cff2c,train,kiwi,train/kiwi/Image_4.jpg,ban_sao_cua: train/kiwi/Image_100.jpg
+trung_chinh_xac,02891d932e6cff2c,validation,kiwi,validation/kiwi/Image_4.jpg,ban_sao_cua: train/kiwi/Image_100.jpg
+trung_chinh_xac,02891d932e6cff2c,test,kiwi,test/kiwi/Image_4.jpg,ban_sao_cua: train/kiwi/Image_100.jpg
+trung_chinh_xac,9bff58eb51a2a318,train,kiwi,train/kiwi/Image_98.jpg,ban_sao_cua: train/kiwi/Image_2.jpg
+trung_chinh_xac,9bff58eb51a2a318,validation,kiwi,validation/kiwi/Image_2.jpg,ban_sao_cua: train/kiwi/Image_2.jpg
+trung_chinh_xac,9bff58eb51a2a318,test,kiwi,test/kiwi/Image_2.jpg,ban_sao_cua: train/kiwi/Image_2.jpg
+trung_chinh_xac,b3a4adc28612cb76,train,kiwi,train/kiwi/Image_99.jpg,ban_sao_cua: train/kiwi/Image_3.jpg
+trung_chinh_xac,b3a4adc28612cb76,validation,kiwi,validation/kiwi/Image_3.jpg,ban_sao_cua: train/kiwi/Image_3.jpg
+trung_chinh_xac,b3a4adc28612cb76,test,kiwi,test/kiwi/Image_3.jpg,ban_sao_cua: train/kiwi/Image_3.jpg
+trung_chinh_xac,05846bfae0988011,validation,kiwi,validation/kiwi/Image_5.jpg,ban_sao_cua: train/kiwi/Image_5.jpg
+trung_chinh_xac,05846bfae0988011,test,kiwi,test/kiwi/Image_5.jpg,ban_sao_cua: train/kiwi/Image_5.jpg
+trung_chinh_xac,9cb233553d0c23ed,validation,kiwi,validation/kiwi/Image_7.jpg,ban_sao_cua: train/kiwi/Image_6.jpg
+trung_chinh_xac,9cb233553d0c23ed,test,kiwi,test/kiwi/Image_7.jpg,ban_sao_cua: train/kiwi/Image_6.jpg
+trung_chinh_xac,8699e0a302280d73,validation,kiwi,validation/kiwi/Image_8.jpg,ban_sao_cua: train/kiwi/Image_7.jpg
+trung_chinh_xac,8699e0a302280d73,test,kiwi,test/kiwi/Image_8.jpg,ban_sao_cua: train/kiwi/Image_7.jpg
+trung_chinh_xac,18a77a5dbfd9263b,validation,kiwi,validation/kiwi/Image_6.jpg,ban_sao_cua: train/kiwi/Image_8.jpg
+trung_chinh_xac,18a77a5dbfd9263b,test,kiwi,test/kiwi/Image_6.jpg,ban_sao_cua: train/kiwi/Image_8.jpg
+trung_chinh_xac,a8f91e2e17f04b01,validation,kiwi,validation/kiwi/Image_10.jpg,ban_sao_cua: train/kiwi/Image_9.jpg
+trung_chinh_xac,a8f91e2e17f04b01,test,kiwi,test/kiwi/Image_10.jpg,ban_sao_cua: train/kiwi/Image_9.jpg
+trung_chinh_xac,56b44929295e9018,train,lemon,train/lemon/Image_95.png,ban_sao_cua: train/lemon/Image_1.png
+trung_chinh_xac,56b44929295e9018,validation,lemon,validation/lemon/Image_1.png,ban_sao_cua: train/lemon/Image_1.png
+trung_chinh_xac,56b44929295e9018,test,lemon,test/lemon/Image_1.png,ban_sao_cua: train/lemon/Image_1.png
+trung_chinh_xac,2ecdb2f200226d74,validation,lemon,validation/lemon/Image_10.jpg,ban_sao_cua: train/lemon/Image_10.jpg
+trung_chinh_xac,2ecdb2f200226d74,test,lemon,test/lemon/Image_10.jpg,ban_sao_cua: train/lemon/Image_10.jpg
+trung_chinh_xac,85fbdb7ebe064371,train,lemon,train/lemon/Image_6.png,ban_sao_cua: train/lemon/Image_100.png
+trung_chinh_xac,85fbdb7ebe064371,validation,lemon,validation/lemon/Image_6.png,ban_sao_cua: train/lemon/Image_100.png
+trung_chinh_xac,85fbdb7ebe064371,test,lemon,test/lemon/Image_6.png,ban_sao_cua: train/lemon/Image_100.png
+trung_chinh_xac,6fc057993ddabc3e,train,lemon,train/lemon/Image_96.jpg,ban_sao_cua: train/lemon/Image_2.jpg
+trung_chinh_xac,6fc057993ddabc3e,validation,lemon,validation/lemon/Image_2.jpg,ban_sao_cua: train/lemon/Image_2.jpg
+trung_chinh_xac,6fc057993ddabc3e,test,lemon,test/lemon/Image_2.jpg,ban_sao_cua: train/lemon/Image_2.jpg
+trung_chinh_xac,91e9ce71b305ad9d,train,lemon,train/lemon/Image_97.jpg,ban_sao_cua: train/lemon/Image_3.jpg
+trung_chinh_xac,91e9ce71b305ad9d,validation,lemon,validation/lemon/Image_3.jpg,ban_sao_cua: train/lemon/Image_3.jpg
+trung_chinh_xac,91e9ce71b305ad9d,test,lemon,test/lemon/Image_3.jpg,ban_sao_cua: train/lemon/Image_3.jpg
+trung_chinh_xac,9df2ab96f771de02,train,lemon,train/lemon/Image_98.jpg,ban_sao_cua: train/lemon/Image_4.jpg
+trung_chinh_xac,9df2ab96f771de02,validation,lemon,validation/lemon/Image_4.jpg,ban_sao_cua: train/lemon/Image_4.jpg
+trung_chinh_xac,9df2ab96f771de02,test,lemon,test/lemon/Image_4.jpg,ban_sao_cua: train/lemon/Image_4.jpg
+trung_chinh_xac,09e90fe6fad06cf9,train,lemon,train/lemon/Image_99.jpg,ban_sao_cua: train/lemon/Image_5.jpg
+trung_chinh_xac,09e90fe6fad06cf9,validation,lemon,validation/lemon/Image_5.jpg,ban_sao_cua: train/lemon/Image_5.jpg
+trung_chinh_xac,09e90fe6fad06cf9,test,lemon,test/lemon/Image_5.jpg,ban_sao_cua: train/lemon/Image_5.jpg
+trung_chinh_xac,345fae7e5720b13b,validation,lemon,validation/lemon/Image_7.jpg,ban_sao_cua: train/lemon/Image_7.jpg
+trung_chinh_xac,345fae7e5720b13b,test,lemon,test/lemon/Image_7.jpg,ban_sao_cua: train/lemon/Image_7.jpg
+trung_chinh_xac,abac226607ed65f5,validation,lemon,validation/lemon/Image_9.png,ban_sao_cua: train/lemon/Image_8.png
+trung_chinh_xac,abac226607ed65f5,test,lemon,test/lemon/Image_9.png,ban_sao_cua: train/lemon/Image_8.png
+trung_chinh_xac,8994d10a1b4e1365,validation,lemon,validation/lemon/Image_8.jpg,ban_sao_cua: train/lemon/Image_9.jpg
+trung_chinh_xac,8994d10a1b4e1365,test,lemon,test/lemon/Image_8.jpg,ban_sao_cua: train/lemon/Image_9.jpg
+trung_chinh_xac,c96200a48dcc88a4,train,lettuce,train/lettuce/Image_96.jpg,ban_sao_cua: train/lettuce/Image_1.jpg
+trung_chinh_xac,c96200a48dcc88a4,validation,lettuce,validation/lettuce/Image_1.jpg,ban_sao_cua: train/lettuce/Image_1.jpg
+trung_chinh_xac,c96200a48dcc88a4,test,lettuce,test/lettuce/Image_1.jpg,ban_sao_cua: train/lettuce/Image_1.jpg
+trung_chinh_xac,d59292c59dd6157c,validation,lettuce,validation/lettuce/Image_10.jpg,ban_sao_cua: train/lettuce/Image_10.jpg
+trung_chinh_xac,d59292c59dd6157c,test,lettuce,test/lettuce/Image_10.jpg,ban_sao_cua: train/lettuce/Image_10.jpg
+trung_chinh_xac,8ca6ca7bb2b23bd8,train,lettuce,train/lettuce/Image_5.jpeg,ban_sao_cua: train/lettuce/Image_100.jpeg
+trung_chinh_xac,8ca6ca7bb2b23bd8,test,lettuce,test/lettuce/Image_5.jpeg,ban_sao_cua: train/lettuce/Image_100.jpeg
+trung_chinh_xac,cce562b662e9bb35,train,lettuce,train/lettuce/Image_97.jpg,ban_sao_cua: train/lettuce/Image_2.jpg
+trung_chinh_xac,cce562b662e9bb35,validation,lettuce,validation/lettuce/Image_2.jpg,ban_sao_cua: train/lettuce/Image_2.jpg
+trung_chinh_xac,cce562b662e9bb35,test,lettuce,test/lettuce/Image_2.jpg,ban_sao_cua: train/lettuce/Image_2.jpg
+trung_chinh_xac,6396455bc4376c7f,train,lettuce,train/lettuce/Image_98.jpg,ban_sao_cua: train/lettuce/Image_3.jpg
+trung_chinh_xac,6396455bc4376c7f,validation,lettuce,validation/lettuce/Image_3.jpg,ban_sao_cua: train/lettuce/Image_3.jpg
+trung_chinh_xac,6396455bc4376c7f,test,lettuce,test/lettuce/Image_3.jpg,ban_sao_cua: train/lettuce/Image_3.jpg
+trung_chinh_xac,2a80f383bc83601a,train,lettuce,train/lettuce/Image_99.jpg,ban_sao_cua: train/lettuce/Image_4.jpg
+trung_chinh_xac,2a80f383bc83601a,validation,lettuce,validation/lettuce/Image_4.jpg,ban_sao_cua: train/lettuce/Image_4.jpg
+trung_chinh_xac,2a80f383bc83601a,test,lettuce,test/lettuce/Image_4.jpg,ban_sao_cua: train/lettuce/Image_4.jpg
+trung_chinh_xac,0ec87a2bbbbd2418,validation,lettuce,validation/lettuce/Image_6.jpg,ban_sao_cua: train/lettuce/Image_6.jpg
+trung_chinh_xac,0ec87a2bbbbd2418,test,lettuce,test/lettuce/Image_6.jpg,ban_sao_cua: train/lettuce/Image_6.jpg
+trung_chinh_xac,ac93a1e6bad6fe06,validation,lettuce,validation/lettuce/Image_7.jpg,ban_sao_cua: train/lettuce/Image_7.jpg
+trung_chinh_xac,ac93a1e6bad6fe06,test,lettuce,test/lettuce/Image_7.jpg,ban_sao_cua: train/lettuce/Image_7.jpg
+trung_chinh_xac,eef3fb794cf99594,validation,lettuce,validation/lettuce/Image_9.jpg,ban_sao_cua: train/lettuce/Image_8.jpg
+trung_chinh_xac,eef3fb794cf99594,test,lettuce,test/lettuce/Image_9.jpg,ban_sao_cua: train/lettuce/Image_8.jpg
+trung_chinh_xac,61de521283f9f33c,validation,lettuce,validation/lettuce/Image_8.jpg,ban_sao_cua: train/lettuce/Image_9.jpg
+trung_chinh_xac,61de521283f9f33c,test,lettuce,test/lettuce/Image_8.jpg,ban_sao_cua: train/lettuce/Image_9.jpg
+trung_chinh_xac,0e800c47be7eb2b5,train,mango,train/mango/Image_91.jpg,ban_sao_cua: train/mango/Image_1.jpg
+trung_chinh_xac,0e800c47be7eb2b5,validation,mango,validation/mango/Image_1.jpg,ban_sao_cua: train/mango/Image_1.jpg
+trung_chinh_xac,0e800c47be7eb2b5,test,mango,test/mango/Image_1.jpg,ban_sao_cua: train/mango/Image_1.jpg
+trung_chinh_xac,ebaaeca0f9d43fcb,train,mango,train/mango/Image_100.jpg,ban_sao_cua: train/mango/Image_10.jpg
+trung_chinh_xac,ebaaeca0f9d43fcb,validation,mango,validation/mango/Image_8.jpg,ban_sao_cua: train/mango/Image_10.jpg
+trung_chinh_xac,ebaaeca0f9d43fcb,test,mango,test/mango/Image_8.jpg,ban_sao_cua: train/mango/Image_10.jpg
+trung_chinh_xac,f060857dbfc2ba0f,train,mango,train/mango/Image_92.jpg,ban_sao_cua: train/mango/Image_2.jpg
+trung_chinh_xac,f060857dbfc2ba0f,validation,mango,validation/mango/Image_2.jpg,ban_sao_cua: train/mango/Image_2.jpg
+trung_chinh_xac,f060857dbfc2ba0f,test,mango,test/mango/Image_2.jpg,ban_sao_cua: train/mango/Image_2.jpg
+trung_chinh_xac,c3fa66b0d6049e25,train,mango,train/mango/Image_93.jpg,ban_sao_cua: train/mango/Image_3.jpg
+trung_chinh_xac,c3fa66b0d6049e25,validation,mango,validation/mango/Image_4.jpg,ban_sao_cua: train/mango/Image_3.jpg
+trung_chinh_xac,c3fa66b0d6049e25,test,mango,test/mango/Image_4.jpg,ban_sao_cua: train/mango/Image_3.jpg
+trung_chinh_xac,222aa3533ae44a6a,train,mango,train/mango/Image_94.jpg,ban_sao_cua: train/mango/Image_4.jpg
+trung_chinh_xac,222aa3533ae44a6a,validation,mango,validation/mango/Image_3.jpg,ban_sao_cua: train/mango/Image_4.jpg
+trung_chinh_xac,222aa3533ae44a6a,test,mango,test/mango/Image_3.jpg,ban_sao_cua: train/mango/Image_4.jpg
+trung_chinh_xac,42098604c3607a47,train,mango,train/mango/Image_95.jpg,ban_sao_cua: train/mango/Image_5.jpg
+trung_chinh_xac,42098604c3607a47,validation,mango,validation/mango/Image_6.jpg,ban_sao_cua: train/mango/Image_5.jpg
+trung_chinh_xac,42098604c3607a47,test,mango,test/mango/Image_6.jpg,ban_sao_cua: train/mango/Image_5.jpg
+trung_chinh_xac,95d214f58d3077d4,train,mango,train/mango/Image_96.jpg,ban_sao_cua: train/mango/Image_6.jpg
+trung_chinh_xac,95d214f58d3077d4,validation,mango,validation/mango/Image_5.jpg,ban_sao_cua: train/mango/Image_6.jpg
+trung_chinh_xac,95d214f58d3077d4,test,mango,test/mango/Image_5.jpg,ban_sao_cua: train/mango/Image_6.jpg
+trung_chinh_xac,351965fcf661a31c,train,mango,train/mango/Image_97.jpg,ban_sao_cua: train/mango/Image_7.jpg
+trung_chinh_xac,351965fcf661a31c,validation,mango,validation/mango/Image_10.jpg,ban_sao_cua: train/mango/Image_7.jpg
+trung_chinh_xac,351965fcf661a31c,test,mango,test/mango/Image_10.jpg,ban_sao_cua: train/mango/Image_7.jpg
+trung_chinh_xac,0aa83761990c65ff,train,mango,train/mango/Image_98.jpg,ban_sao_cua: train/mango/Image_8.jpg
+trung_chinh_xac,0aa83761990c65ff,validation,mango,validation/mango/Image_7.jpg,ban_sao_cua: train/mango/Image_8.jpg
+trung_chinh_xac,0aa83761990c65ff,test,mango,test/mango/Image_7.jpg,ban_sao_cua: train/mango/Image_8.jpg
+trung_chinh_xac,65d981e926907c50,train,mango,train/mango/Image_99.jpg,ban_sao_cua: train/mango/Image_9.jpg
+trung_chinh_xac,65d981e926907c50,validation,mango,validation/mango/Image_9.jpg,ban_sao_cua: train/mango/Image_9.jpg
+trung_chinh_xac,65d981e926907c50,test,mango,test/mango/Image_9.jpg,ban_sao_cua: train/mango/Image_9.jpg
+trung_chinh_xac,25118293eba7e250,train,onion,train/onion/Image_87.jpg,ban_sao_cua: train/onion/Image_1.jpg
+trung_chinh_xac,25118293eba7e250,validation,onion,validation/onion/Image_1.jpg,ban_sao_cua: train/onion/Image_1.jpg
+trung_chinh_xac,25118293eba7e250,validation,onion,validation/onion/Image_10.jpg,ban_sao_cua: train/onion/Image_1.jpg
+trung_chinh_xac,25118293eba7e250,test,onion,test/onion/Image_1.jpg,ban_sao_cua: train/onion/Image_1.jpg
+trung_chinh_xac,25118293eba7e250,test,onion,test/onion/Image_10.jpg,ban_sao_cua: train/onion/Image_1.jpg
+trung_chinh_xac,ed6ad5768c2db588,train,onion,train/onion/Image_95.jpg,ban_sao_cua: train/onion/Image_10.jpg
+trung_chinh_xac,4ec7900d0d1acb1a,train,onion,train/onion/Image_15.jpg,ban_sao_cua: train/onion/Image_100.jpg
+trung_chinh_xac,9ce41819905b7f61,train,onion,train/onion/Image_96.jpg,ban_sao_cua: train/onion/Image_11.jpg
+trung_chinh_xac,e24edb547f1afe92,train,onion,train/onion/Image_97.jpg,ban_sao_cua: train/onion/Image_12.jpg
+trung_chinh_xac,6a569ea4dd22366c,train,onion,train/onion/Image_98.jpg,ban_sao_cua: train/onion/Image_13.jpg
+trung_chinh_xac,0837cbc4f5f506dc,train,onion,train/onion/Image_99.jpg,ban_sao_cua: train/onion/Image_14.jpg
+trung_chinh_xac,a47550aac087d6c6,train,onion,train/onion/Image_88.jpg,ban_sao_cua: train/onion/Image_2.jpg
+trung_chinh_xac,a47550aac087d6c6,validation,onion,validation/onion/Image_2.jpg,ban_sao_cua: train/onion/Image_2.jpg
+trung_chinh_xac,a47550aac087d6c6,test,onion,test/onion/Image_2.jpg,ban_sao_cua: train/onion/Image_2.jpg
+trung_chinh_xac,ba8c85c11645b48c,train,onion,train/onion/Image_89.jpg,ban_sao_cua: train/onion/Image_3.jpg
+trung_chinh_xac,ba8c85c11645b48c,validation,onion,validation/onion/Image_3.jpg,ban_sao_cua: train/onion/Image_3.jpg
+trung_chinh_xac,ba8c85c11645b48c,test,onion,test/onion/Image_3.jpg,ban_sao_cua: train/onion/Image_3.jpg
+trung_chinh_xac,92dd6d4c06de4049,validation,onion,validation/onion/Image_4.jpg,ban_sao_cua: train/onion/Image_4.jpg
+trung_chinh_xac,92dd6d4c06de4049,test,onion,test/onion/Image_4.jpg,ban_sao_cua: train/onion/Image_4.jpg
+trung_chinh_xac,056509d572666fb7,train,onion,train/onion/Image_90.jpg,ban_sao_cua: train/onion/Image_5.jpg
+trung_chinh_xac,056509d572666fb7,validation,onion,validation/onion/Image_5.jpg,ban_sao_cua: train/onion/Image_5.jpg
+trung_chinh_xac,056509d572666fb7,test,onion,test/onion/Image_5.jpg,ban_sao_cua: train/onion/Image_5.jpg
+trung_chinh_xac,ad6df9bec26d3b56,train,onion,train/onion/Image_91.jpg,ban_sao_cua: train/onion/Image_6.jpg
+trung_chinh_xac,ad6df9bec26d3b56,validation,onion,validation/onion/Image_8.jpg,ban_sao_cua: train/onion/Image_6.jpg
+trung_chinh_xac,ad6df9bec26d3b56,test,onion,test/onion/Image_8.jpg,ban_sao_cua: train/onion/Image_6.jpg
+trung_chinh_xac,f3171d45810c3556,train,onion,train/onion/Image_92.jpg,ban_sao_cua: train/onion/Image_7.jpg
+trung_chinh_xac,f3171d45810c3556,validation,onion,validation/onion/Image_9.jpg,ban_sao_cua: train/onion/Image_7.jpg
+trung_chinh_xac,f3171d45810c3556,test,onion,test/onion/Image_9.jpg,ban_sao_cua: train/onion/Image_7.jpg
+trung_chinh_xac,b8c658699c2ef173,train,onion,train/onion/Image_93.jpg,ban_sao_cua: train/onion/Image_8.jpg
+trung_chinh_xac,b8c658699c2ef173,validation,onion,validation/onion/Image_6.jpg,ban_sao_cua: train/onion/Image_8.jpg
+trung_chinh_xac,b8c658699c2ef173,test,onion,test/onion/Image_6.jpg,ban_sao_cua: train/onion/Image_8.jpg
+trung_chinh_xac,bcd233d6ee918870,train,onion,train/onion/Image_94.png,ban_sao_cua: train/onion/Image_9.png
+trung_chinh_xac,bcd233d6ee918870,validation,onion,validation/onion/Image_7.png,ban_sao_cua: train/onion/Image_9.png
+trung_chinh_xac,bcd233d6ee918870,test,onion,test/onion/Image_7.png,ban_sao_cua: train/onion/Image_9.png
+trung_chinh_xac,9fe982732db83296,train,orange,train/orange/Image_97.png,ban_sao_cua: train/orange/Image_1.png
+trung_chinh_xac,9fe982732db83296,validation,orange,validation/orange/Image_1.png,ban_sao_cua: train/orange/Image_1.png
+trung_chinh_xac,9fe982732db83296,validation,orange,validation/orange/Image_10.png,ban_sao_cua: train/orange/Image_1.png
+trung_chinh_xac,9fe982732db83296,test,orange,test/orange/Image_1.png,ban_sao_cua: train/orange/Image_1.png
+trung_chinh_xac,9fe982732db83296,test,orange,test/orange/Image_10.png,ban_sao_cua: train/orange/Image_1.png
+trung_chinh_xac,620cba69c53cf46a,train,orange,train/orange/Image_4.jpg,ban_sao_cua: train/orange/Image_100.jpg
+trung_chinh_xac,620cba69c53cf46a,validation,orange,validation/orange/Image_4.jpg,ban_sao_cua: train/orange/Image_100.jpg
+trung_chinh_xac,620cba69c53cf46a,test,orange,test/orange/Image_4.jpg,ban_sao_cua: train/orange/Image_100.jpg
+trung_chinh_xac,d22dc14f2c32c4fe,train,orange,train/orange/Image_98.jpg,ban_sao_cua: train/orange/Image_2.jpg
+trung_chinh_xac,d22dc14f2c32c4fe,validation,orange,validation/orange/Image_2.jpg,ban_sao_cua: train/orange/Image_2.jpg
+trung_chinh_xac,d22dc14f2c32c4fe,test,orange,test/orange/Image_2.jpg,ban_sao_cua: train/orange/Image_2.jpg
+trung_chinh_xac,cca7f1ee55051f82,train,orange,train/orange/Image_99.jpg,ban_sao_cua: train/orange/Image_3.jpg
+trung_chinh_xac,cca7f1ee55051f82,validation,orange,validation/orange/Image_3.jpg,ban_sao_cua: train/orange/Image_3.jpg
+trung_chinh_xac,cca7f1ee55051f82,test,orange,test/orange/Image_3.jpg,ban_sao_cua: train/orange/Image_3.jpg
+trung_chinh_xac,96af042414ee362f,validation,orange,validation/orange/Image_5.jpg,ban_sao_cua: train/orange/Image_5.jpg
+trung_chinh_xac,96af042414ee362f,test,orange,test/orange/Image_5.jpg,ban_sao_cua: train/orange/Image_5.jpg
+trung_chinh_xac,d9d0bd3f16cdcbe7,validation,orange,validation/orange/Image_6.jpg,ban_sao_cua: train/orange/Image_6.jpg
+trung_chinh_xac,d9d0bd3f16cdcbe7,test,orange,test/orange/Image_6.jpg,ban_sao_cua: train/orange/Image_6.jpg
+trung_chinh_xac,d9f37febb6399b33,validation,orange,validation/orange/Image_7.jpg,ban_sao_cua: train/orange/Image_7.jpg
+trung_chinh_xac,d9f37febb6399b33,test,orange,test/orange/Image_7.jpg,ban_sao_cua: train/orange/Image_7.jpg
+trung_chinh_xac,7c2267dc13fa5dfb,test,orange,test/orange/Image_8.jpeg,ban_sao_cua: train/orange/Image_8.jpeg
+trung_chinh_xac,d18a73482a88eff2,validation,orange,validation/orange/Image_9.jpg,ban_sao_cua: train/orange/Image_9.jpg
+trung_chinh_xac,d18a73482a88eff2,test,orange,test/orange/Image_9.jpg,ban_sao_cua: train/orange/Image_9.jpg
+trung_chinh_xac,89968c49741235c7,train,paprika,train/paprika/Image_94.jpg,ban_sao_cua: train/paprika/Image_1.jpg
+trung_chinh_xac,89968c49741235c7,validation,paprika,validation/paprika/Image_1.jpg,ban_sao_cua: train/paprika/Image_1.jpg
+trung_chinh_xac,89968c49741235c7,validation,paprika,validation/paprika/Image_10.jpg,ban_sao_cua: train/paprika/Image_1.jpg
+trung_chinh_xac,89968c49741235c7,test,paprika,test/paprika/Image_1.jpg,ban_sao_cua: train/paprika/Image_1.jpg
+trung_chinh_xac,89968c49741235c7,test,paprika,test/paprika/Image_10.jpg,ban_sao_cua: train/paprika/Image_1.jpg
+trung_chinh_xac,fe8a11cc1a7e492f,train,paprika,train/paprika/Image_7.jpg,ban_sao_cua: train/paprika/Image_100.jpg
+trung_chinh_xac,fe8a11cc1a7e492f,validation,paprika,validation/paprika/Image_7.jpg,ban_sao_cua: train/paprika/Image_100.jpg
+trung_chinh_xac,fe8a11cc1a7e492f,test,paprika,test/paprika/Image_7.jpg,ban_sao_cua: train/paprika/Image_100.jpg
+trung_chinh_xac,84475374a4fc5bba,train,paprika,train/paprika/Image_95.jpg,ban_sao_cua: train/paprika/Image_2.jpg
+trung_chinh_xac,84475374a4fc5bba,validation,paprika,validation/paprika/Image_2.jpg,ban_sao_cua: train/paprika/Image_2.jpg
+trung_chinh_xac,84475374a4fc5bba,test,paprika,test/paprika/Image_2.jpg,ban_sao_cua: train/paprika/Image_2.jpg
+trung_chinh_xac,fbf5f4e75fa67189,train,paprika,train/paprika/Image_96.jpg,ban_sao_cua: train/paprika/Image_3.jpg
+trung_chinh_xac,fbf5f4e75fa67189,validation,paprika,validation/paprika/Image_4.jpg,ban_sao_cua: train/paprika/Image_3.jpg
+trung_chinh_xac,fbf5f4e75fa67189,test,paprika,test/paprika/Image_4.jpg,ban_sao_cua: train/paprika/Image_3.jpg
+trung_chinh_xac,16c8e58a10491662,train,paprika,train/paprika/Image_97.jpg,ban_sao_cua: train/paprika/Image_4.jpg
+trung_chinh_xac,16c8e58a10491662,validation,paprika,validation/paprika/Image_3.jpg,ban_sao_cua: train/paprika/Image_4.jpg
+trung_chinh_xac,16c8e58a10491662,test,paprika,test/paprika/Image_3.jpg,ban_sao_cua: train/paprika/Image_4.jpg
+trung_chinh_xac,e355795e3e06adc3,train,paprika,train/paprika/Image_98.jpg,ban_sao_cua: train/paprika/Image_5.jpg
+trung_chinh_xac,e355795e3e06adc3,validation,paprika,validation/paprika/Image_5.jpg,ban_sao_cua: train/paprika/Image_5.jpg
+trung_chinh_xac,e355795e3e06adc3,test,paprika,test/paprika/Image_5.jpg,ban_sao_cua: train/paprika/Image_5.jpg
+trung_chinh_xac,ef9136deb204ecd3,train,paprika,train/paprika/Image_99.jpg,ban_sao_cua: train/paprika/Image_6.jpg
+trung_chinh_xac,ef9136deb204ecd3,validation,paprika,validation/paprika/Image_6.jpg,ban_sao_cua: train/paprika/Image_6.jpg
+trung_chinh_xac,ef9136deb204ecd3,test,paprika,test/paprika/Image_6.jpg,ban_sao_cua: train/paprika/Image_6.jpg
+trung_chinh_xac,0db3395847887577,validation,paprika,validation/paprika/Image_8.jpg,ban_sao_cua: train/paprika/Image_8.jpg
+trung_chinh_xac,0db3395847887577,test,paprika,test/paprika/Image_8.jpg,ban_sao_cua: train/paprika/Image_8.jpg
+trung_chinh_xac,e277b19b5a07aed7,validation,paprika,validation/paprika/Image_9.jpg,ban_sao_cua: train/paprika/Image_9.jpg
+trung_chinh_xac,e277b19b5a07aed7,test,paprika,test/paprika/Image_9.jpg,ban_sao_cua: train/paprika/Image_9.jpg
+trung_chinh_xac,abb094e3fe80ef1f,train,pear,train/pear/Image_93.jpg,ban_sao_cua: train/pear/Image_1.jpg
+trung_chinh_xac,abb094e3fe80ef1f,validation,pear,validation/pear/Image_2.jpg,ban_sao_cua: train/pear/Image_1.jpg
+trung_chinh_xac,abb094e3fe80ef1f,validation,pear,validation/pear/Image_8.jpg,ban_sao_cua: train/pear/Image_1.jpg
+trung_chinh_xac,abb094e3fe80ef1f,test,pear,test/pear/Image_2.jpg,ban_sao_cua: train/pear/Image_1.jpg
+trung_chinh_xac,abb094e3fe80ef1f,test,pear,test/pear/Image_8.jpg,ban_sao_cua: train/pear/Image_1.jpg
+trung_chinh_xac,7f6d4e701725eddf,train,pear,train/pear/Image_9.jpg,ban_sao_cua: train/pear/Image_100.jpg
+trung_chinh_xac,364fa046c9460ae6,train,pear,train/pear/Image_95.jpg,ban_sao_cua: train/pear/Image_2.jpg
+trung_chinh_xac,364fa046c9460ae6,validation,pear,validation/pear/Image_10.jpg,ban_sao_cua: train/pear/Image_2.jpg
+trung_chinh_xac,364fa046c9460ae6,validation,pear,validation/pear/Image_3.jpg,ban_sao_cua: train/pear/Image_2.jpg
+trung_chinh_xac,364fa046c9460ae6,test,pear,test/pear/Image_10.jpg,ban_sao_cua: train/pear/Image_2.jpg
+trung_chinh_xac,364fa046c9460ae6,test,pear,test/pear/Image_3.jpg,ban_sao_cua: train/pear/Image_2.jpg
+trung_chinh_xac,7410d1ff793ea99f,train,pear,train/pear/Image_94.jpg,ban_sao_cua: train/pear/Image_3.jpg
+trung_chinh_xac,7410d1ff793ea99f,validation,pear,validation/pear/Image_1.jpg,ban_sao_cua: train/pear/Image_3.jpg
+trung_chinh_xac,7410d1ff793ea99f,validation,pear,validation/pear/Image_9.jpg,ban_sao_cua: train/pear/Image_3.jpg
+trung_chinh_xac,7410d1ff793ea99f,test,pear,test/pear/Image_1.jpg,ban_sao_cua: train/pear/Image_3.jpg
+trung_chinh_xac,7410d1ff793ea99f,test,pear,test/pear/Image_9.jpg,ban_sao_cua: train/pear/Image_3.jpg
+trung_chinh_xac,6ab2b55095f51b80,train,pear,train/pear/Image_96.jpg,ban_sao_cua: train/pear/Image_4.jpg
+trung_chinh_xac,6ab2b55095f51b80,validation,pear,validation/pear/Image_4.jpg,ban_sao_cua: train/pear/Image_4.jpg
+trung_chinh_xac,6ab2b55095f51b80,test,pear,test/pear/Image_4.jpg,ban_sao_cua: train/pear/Image_4.jpg
+trung_chinh_xac,4e668509bbc9787c,train,pear,train/pear/Image_97.jpg,ban_sao_cua: train/pear/Image_5.jpg
+trung_chinh_xac,4e668509bbc9787c,validation,pear,validation/pear/Image_5.jpg,ban_sao_cua: train/pear/Image_5.jpg
+trung_chinh_xac,4e668509bbc9787c,test,pear,test/pear/Image_5.jpg,ban_sao_cua: train/pear/Image_5.jpg
+trung_chinh_xac,3b67d3299055b186,train,pear,train/pear/Image_98.jpg,ban_sao_cua: train/pear/Image_6.jpg
+trung_chinh_xac,3b67d3299055b186,validation,pear,validation/pear/Image_6.jpg,ban_sao_cua: train/pear/Image_6.jpg
+trung_chinh_xac,3b67d3299055b186,test,pear,test/pear/Image_6.jpg,ban_sao_cua: train/pear/Image_6.jpg
+trung_chinh_xac,0d5791a579b76b9b,train,pear,train/pear/Image_99.jpg,ban_sao_cua: train/pear/Image_7.jpg
+trung_chinh_xac,0d5791a579b76b9b,validation,pear,validation/pear/Image_7.jpg,ban_sao_cua: train/pear/Image_7.jpg
+trung_chinh_xac,0d5791a579b76b9b,test,pear,test/pear/Image_7.jpg,ban_sao_cua: train/pear/Image_7.jpg
+trung_chinh_xac,989320c10fec6c20,train,peas,train/peas/Image_93.jpg,ban_sao_cua: train/peas/Image_1.jpg
+trung_chinh_xac,989320c10fec6c20,validation,peas,validation/peas/Image_1.jpg,ban_sao_cua: train/peas/Image_1.jpg
+trung_chinh_xac,989320c10fec6c20,test,peas,test/peas/Image_1.jpg,ban_sao_cua: train/peas/Image_1.jpg
+trung_chinh_xac,40e68a0b27ef8f22,train,peas,train/peas/Image_8.jpg,ban_sao_cua: train/peas/Image_100.jpg
+trung_chinh_xac,40e68a0b27ef8f22,validation,peas,validation/peas/Image_8.jpg,ban_sao_cua: train/peas/Image_100.jpg
+trung_chinh_xac,40e68a0b27ef8f22,test,peas,test/peas/Image_8.jpg,ban_sao_cua: train/peas/Image_100.jpg
+trung_chinh_xac,66c5cfa869620df7,validation,peas,validation/peas/Image_10.jpg,ban_sao_cua: train/peas/Image_11.jpg
+trung_chinh_xac,66c5cfa869620df7,test,peas,test/peas/Image_10.jpg,ban_sao_cua: train/peas/Image_11.jpg
+trung_chinh_xac,e698db47d8048bf9,train,peas,train/peas/Image_94.jpg,ban_sao_cua: train/peas/Image_2.jpg
+trung_chinh_xac,e698db47d8048bf9,validation,peas,validation/peas/Image_2.jpg,ban_sao_cua: train/peas/Image_2.jpg
+trung_chinh_xac,e698db47d8048bf9,test,peas,test/peas/Image_2.jpg,ban_sao_cua: train/peas/Image_2.jpg
+trung_chinh_xac,0334dc8316c2fdbf,train,peas,train/peas/Image_95.jpg,ban_sao_cua: train/peas/Image_3.jpg
+trung_chinh_xac,0334dc8316c2fdbf,validation,peas,validation/peas/Image_3.jpg,ban_sao_cua: train/peas/Image_3.jpg
+trung_chinh_xac,0334dc8316c2fdbf,test,peas,test/peas/Image_3.jpg,ban_sao_cua: train/peas/Image_3.jpg
+trung_chinh_xac,4d0e27f01f03f391,train,peas,train/peas/Image_96.jpg,ban_sao_cua: train/peas/Image_4.jpg
+trung_chinh_xac,4d0e27f01f03f391,validation,peas,validation/peas/Image_4.jpg,ban_sao_cua: train/peas/Image_4.jpg
+trung_chinh_xac,4d0e27f01f03f391,test,peas,test/peas/Image_4.jpg,ban_sao_cua: train/peas/Image_4.jpg
+trung_chinh_xac,0d69ef23386d28f1,train,peas,train/peas/Image_97.png,ban_sao_cua: train/peas/Image_5.png
+trung_chinh_xac,0d69ef23386d28f1,validation,peas,validation/peas/Image_6.png,ban_sao_cua: train/peas/Image_5.png
+trung_chinh_xac,0d69ef23386d28f1,test,peas,test/peas/Image_6.png,ban_sao_cua: train/peas/Image_5.png
+trung_chinh_xac,2ff40f767d8bfb30,train,peas,train/peas/Image_98.jpg,ban_sao_cua: train/peas/Image_6.jpg
+trung_chinh_xac,2ff40f767d8bfb30,validation,peas,validation/peas/Image_5.jpg,ban_sao_cua: train/peas/Image_6.jpg
+trung_chinh_xac,2ff40f767d8bfb30,test,peas,test/peas/Image_5.jpg,ban_sao_cua: train/peas/Image_6.jpg
+trung_chinh_xac,c73e4af88586d0b2,train,peas,train/peas/Image_99.jpg,ban_sao_cua: train/peas/Image_7.jpg
+trung_chinh_xac,c73e4af88586d0b2,validation,peas,validation/peas/Image_9.jpg,ban_sao_cua: train/peas/Image_7.jpg
+trung_chinh_xac,c73e4af88586d0b2,test,peas,test/peas/Image_9.jpg,ban_sao_cua: train/peas/Image_7.jpg
+trung_chinh_xac,606ab6fe5ed9127a,validation,peas,validation/peas/Image_7.jpg,ban_sao_cua: train/peas/Image_9.jpg
+trung_chinh_xac,606ab6fe5ed9127a,test,peas,test/peas/Image_7.jpg,ban_sao_cua: train/peas/Image_9.jpg
+trung_chinh_xac,3dd77504fcbe77e1,train,pineapple,train/pineapple/Image_95.jpg,ban_sao_cua: train/pineapple/Image_1.jpg
+trung_chinh_xac,3dd77504fcbe77e1,validation,pineapple,validation/pineapple/Image_1.jpg,ban_sao_cua: train/pineapple/Image_1.jpg
+trung_chinh_xac,3dd77504fcbe77e1,test,pineapple,test/pineapple/Image_1.jpg,ban_sao_cua: train/pineapple/Image_1.jpg
+trung_chinh_xac,5c5e587b285c63f6,validation,pineapple,validation/pineapple/Image_10.jpg,ban_sao_cua: train/pineapple/Image_10.jpg
+trung_chinh_xac,5c5e587b285c63f6,test,pineapple,test/pineapple/Image_10.jpg,ban_sao_cua: train/pineapple/Image_10.jpg
+trung_chinh_xac,c5bae4be2d955ba9,train,pineapple,train/pineapple/Image_6.jpg,ban_sao_cua: train/pineapple/Image_100.jpg
+trung_chinh_xac,c5bae4be2d955ba9,validation,pineapple,validation/pineapple/Image_4.jpg,ban_sao_cua: train/pineapple/Image_100.jpg
+trung_chinh_xac,c5bae4be2d955ba9,test,pineapple,test/pineapple/Image_4.jpg,ban_sao_cua: train/pineapple/Image_100.jpg
+trung_chinh_xac,a25132f9d37ace39,train,pineapple,train/pineapple/Image_96.jpg,ban_sao_cua: train/pineapple/Image_2.jpg
+trung_chinh_xac,a25132f9d37ace39,validation,pineapple,validation/pineapple/Image_3.jpg,ban_sao_cua: train/pineapple/Image_2.jpg
+trung_chinh_xac,a25132f9d37ace39,test,pineapple,test/pineapple/Image_3.jpg,ban_sao_cua: train/pineapple/Image_2.jpg
+trung_chinh_xac,c14b688649a15add,train,pineapple,train/pineapple/Image_97.jpg,ban_sao_cua: train/pineapple/Image_3.jpg
+trung_chinh_xac,c14b688649a15add,validation,pineapple,validation/pineapple/Image_6.jpg,ban_sao_cua: train/pineapple/Image_3.jpg
+trung_chinh_xac,c14b688649a15add,test,pineapple,test/pineapple/Image_6.jpg,ban_sao_cua: train/pineapple/Image_3.jpg
+trung_chinh_xac,b01d7baf80d83300,train,pineapple,train/pineapple/Image_98.jpg,ban_sao_cua: train/pineapple/Image_4.jpg
+trung_chinh_xac,b01d7baf80d83300,validation,pineapple,validation/pineapple/Image_8.jpg,ban_sao_cua: train/pineapple/Image_4.jpg
+trung_chinh_xac,b01d7baf80d83300,test,pineapple,test/pineapple/Image_8.jpg,ban_sao_cua: train/pineapple/Image_4.jpg
+trung_chinh_xac,17a70b803dc8b9ab,train,pineapple,train/pineapple/Image_99.jpg,ban_sao_cua: train/pineapple/Image_5.jpg
+trung_chinh_xac,17a70b803dc8b9ab,validation,pineapple,validation/pineapple/Image_9.jpg,ban_sao_cua: train/pineapple/Image_5.jpg
+trung_chinh_xac,17a70b803dc8b9ab,test,pineapple,test/pineapple/Image_9.jpg,ban_sao_cua: train/pineapple/Image_5.jpg
+trung_chinh_xac,c52da4b58dd22b33,validation,pineapple,validation/pineapple/Image_2.jpg,ban_sao_cua: train/pineapple/Image_7.jpg
+trung_chinh_xac,c52da4b58dd22b33,test,pineapple,test/pineapple/Image_2.jpg,ban_sao_cua: train/pineapple/Image_7.jpg
+trung_chinh_xac,a4f48d935ebcc810,validation,pineapple,validation/pineapple/Image_5.jpg,ban_sao_cua: train/pineapple/Image_8.jpg
+trung_chinh_xac,a4f48d935ebcc810,test,pineapple,test/pineapple/Image_5.jpg,ban_sao_cua: train/pineapple/Image_8.jpg
+trung_chinh_xac,0ade17a1083da8e9,validation,pineapple,validation/pineapple/Image_7.jpg,ban_sao_cua: train/pineapple/Image_9.jpg
+trung_chinh_xac,0ade17a1083da8e9,test,pineapple,test/pineapple/Image_7.jpg,ban_sao_cua: train/pineapple/Image_9.jpg
+trung_chinh_xac,9f6694ddc8e17b97,train,pomegranate,train/pomegranate/Image_96.jpg,ban_sao_cua: train/pomegranate/Image_1.jpg
+trung_chinh_xac,9f6694ddc8e17b97,validation,pomegranate,validation/pomegranate/Image_1.jpg,ban_sao_cua: train/pomegranate/Image_1.jpg
+trung_chinh_xac,9f6694ddc8e17b97,validation,pomegranate,validation/pomegranate/Image_10.jpg,ban_sao_cua: train/pomegranate/Image_1.jpg
+trung_chinh_xac,9f6694ddc8e17b97,test,pomegranate,test/pomegranate/Image_1.jpg,ban_sao_cua: train/pomegranate/Image_1.jpg
+trung_chinh_xac,9f6694ddc8e17b97,test,pomegranate,test/pomegranate/Image_10.jpg,ban_sao_cua: train/pomegranate/Image_1.jpg
+trung_chinh_xac,a48c1f86112597b3,train,pomegranate,train/pomegranate/Image_5.jpg,ban_sao_cua: train/pomegranate/Image_100.jpg
+trung_chinh_xac,a48c1f86112597b3,validation,pomegranate,validation/pomegranate/Image_5.jpg,ban_sao_cua: train/pomegranate/Image_100.jpg
+trung_chinh_xac,a48c1f86112597b3,test,pomegranate,test/pomegranate/Image_5.jpg,ban_sao_cua: train/pomegranate/Image_100.jpg
+trung_chinh_xac,97243d08c66f699f,train,pomegranate,train/pomegranate/Image_97.jpg,ban_sao_cua: train/pomegranate/Image_2.jpg
+trung_chinh_xac,97243d08c66f699f,validation,pomegranate,validation/pomegranate/Image_2.jpg,ban_sao_cua: train/pomegranate/Image_2.jpg
+trung_chinh_xac,97243d08c66f699f,test,pomegranate,test/pomegranate/Image_2.jpg,ban_sao_cua: train/pomegranate/Image_2.jpg
+trung_chinh_xac,061cee8ef2bcc066,validation,pomegranate,validation/pomegranate/Image_4.jpg,ban_sao_cua: train/pomegranate/Image_3.jpg
+trung_chinh_xac,061cee8ef2bcc066,test,pomegranate,test/pomegranate/Image_4.jpg,ban_sao_cua: train/pomegranate/Image_3.jpg
+trung_chinh_xac,5d9c95dfaed46668,train,pomegranate,train/pomegranate/Image_99.jpg,ban_sao_cua: train/pomegranate/Image_4.jpg
+trung_chinh_xac,5d9c95dfaed46668,validation,pomegranate,validation/pomegranate/Image_3.jpg,ban_sao_cua: train/pomegranate/Image_4.jpg
+trung_chinh_xac,5d9c95dfaed46668,test,pomegranate,test/pomegranate/Image_3.jpg,ban_sao_cua: train/pomegranate/Image_4.jpg
+trung_chinh_xac,e4b659f1ea51c119,validation,pomegranate,validation/pomegranate/Image_6.jpg,ban_sao_cua: train/pomegranate/Image_6.jpg
+trung_chinh_xac,e4b659f1ea51c119,test,pomegranate,test/pomegranate/Image_6.jpg,ban_sao_cua: train/pomegranate/Image_6.jpg
+trung_chinh_xac,0ca037b6e9639f69,validation,pomegranate,validation/pomegranate/Image_7.jpg,ban_sao_cua: train/pomegranate/Image_7.jpg
+trung_chinh_xac,0ca037b6e9639f69,test,pomegranate,test/pomegranate/Image_7.jpg,ban_sao_cua: train/pomegranate/Image_7.jpg
+trung_chinh_xac,d129a20361a451d3,validation,pomegranate,validation/pomegranate/Image_9.jpg,ban_sao_cua: train/pomegranate/Image_8.jpg
+trung_chinh_xac,d129a20361a451d3,test,pomegranate,test/pomegranate/Image_9.jpg,ban_sao_cua: train/pomegranate/Image_8.jpg
+trung_chinh_xac,da062e2e787122a8,validation,pomegranate,validation/pomegranate/Image_8.jpg,ban_sao_cua: train/pomegranate/Image_9.jpg
+trung_chinh_xac,da062e2e787122a8,test,pomegranate,test/pomegranate/Image_8.jpg,ban_sao_cua: train/pomegranate/Image_9.jpg
+trung_chinh_xac,8d9d8dc7b88e520f,train,potato,train/potato/Image_95.jpg,ban_sao_cua: train/potato/Image_1.jpg
+trung_chinh_xac,8d9d8dc7b88e520f,validation,potato,validation/potato/Image_1.jpg,ban_sao_cua: train/potato/Image_1.jpg
+trung_chinh_xac,8d9d8dc7b88e520f,test,potato,test/potato/Image_1.jpg,ban_sao_cua: train/potato/Image_1.jpg
+trung_chinh_xac,d3726ab28258f4c2,train,potato,train/potato/Image_6.jpg,ban_sao_cua: train/potato/Image_100.jpg
+trung_chinh_xac,d3726ab28258f4c2,validation,potato,validation/potato/Image_6.jpg,ban_sao_cua: train/potato/Image_100.jpg
+trung_chinh_xac,d3726ab28258f4c2,test,potato,test/potato/Image_6.jpg,ban_sao_cua: train/potato/Image_100.jpg
+trung_chinh_xac,c69626fdd04bd713,validation,potato,validation/potato/Image_9.jpg,ban_sao_cua: train/potato/Image_12.jpg
+trung_chinh_xac,c69626fdd04bd713,test,potato,test/potato/Image_9.jpg,ban_sao_cua: train/potato/Image_12.jpg
+trung_chinh_xac,2433a9008cce9ff1,validation,potato,validation/potato/Image_10.jpg,ban_sao_cua: train/potato/Image_13.jpg
+trung_chinh_xac,2433a9008cce9ff1,test,potato,test/potato/Image_10.jpg,ban_sao_cua: train/potato/Image_13.jpg
+trung_chinh_xac,2af8a1fa68ff753a,train,potato,train/potato/Image_97.jpg,ban_sao_cua: train/potato/Image_3.jpg
+trung_chinh_xac,2af8a1fa68ff753a,validation,potato,validation/potato/Image_3.jpg,ban_sao_cua: train/potato/Image_3.jpg
+trung_chinh_xac,2af8a1fa68ff753a,test,potato,test/potato/Image_3.jpg,ban_sao_cua: train/potato/Image_3.jpg
+trung_chinh_xac,35d0c806d8ca1b5f,train,potato,train/potato/Image_98.jpg,ban_sao_cua: train/potato/Image_4.jpg
+trung_chinh_xac,35d0c806d8ca1b5f,validation,potato,validation/potato/Image_4.jpg,ban_sao_cua: train/potato/Image_4.jpg
+trung_chinh_xac,35d0c806d8ca1b5f,test,potato,test/potato/Image_4.jpg,ban_sao_cua: train/potato/Image_4.jpg
+trung_chinh_xac,c9b31a86fb4ad219,train,potato,train/potato/Image_99.JPG,ban_sao_cua: train/potato/Image_5.JPG
+trung_chinh_xac,c9b31a86fb4ad219,validation,potato,validation/potato/Image_5.JPG,ban_sao_cua: train/potato/Image_5.JPG
+trung_chinh_xac,c9b31a86fb4ad219,test,potato,test/potato/Image_5.JPG,ban_sao_cua: train/potato/Image_5.JPG
+trung_chinh_xac,3182fb7efab2e888,validation,potato,validation/potato/Image_7.jpg,ban_sao_cua: train/potato/Image_7.jpg
+trung_chinh_xac,3182fb7efab2e888,test,potato,test/potato/Image_7.jpg,ban_sao_cua: train/potato/Image_7.jpg
+xung_dot_nhan,22d0ebdff81065de,train,potato,train/potato/Image_8.jpg,"trung_hash_giua_cac_lop: [potato, sweetpotato]"
+xung_dot_nhan,22d0ebdff81065de,train,sweetpotato,train/sweetpotato/Image_100.jpg,"trung_hash_giua_cac_lop: [potato, sweetpotato]"
+xung_dot_nhan,22d0ebdff81065de,train,sweetpotato,train/sweetpotato/Image_4.jpg,"trung_hash_giua_cac_lop: [potato, sweetpotato]"
+xung_dot_nhan,22d0ebdff81065de,validation,sweetpotato,validation/sweetpotato/Image_3.jpg,"trung_hash_giua_cac_lop: [potato, sweetpotato]"
+xung_dot_nhan,22d0ebdff81065de,test,sweetpotato,test/sweetpotato/Image_3.jpg,"trung_hash_giua_cac_lop: [potato, sweetpotato]"
+trung_chinh_xac,261587926e23a09b,train,raddish,train/raddish/Image_97.jpg,ban_sao_cua: train/raddish/Image_1.jpg
+trung_chinh_xac,261587926e23a09b,validation,raddish,validation/raddish/Image_1.jpg,ban_sao_cua: train/raddish/Image_1.jpg
+trung_chinh_xac,261587926e23a09b,validation,raddish,validation/raddish/Image_10.jpg,ban_sao_cua: train/raddish/Image_1.jpg
+trung_chinh_xac,261587926e23a09b,test,raddish,test/raddish/Image_1.jpg,ban_sao_cua: train/raddish/Image_1.jpg
+trung_chinh_xac,261587926e23a09b,test,raddish,test/raddish/Image_10.jpg,ban_sao_cua: train/raddish/Image_1.jpg
+trung_chinh_xac,e5c000d50cbb8c75,train,raddish,train/raddish/Image_4.jpg,ban_sao_cua: train/raddish/Image_100.jpg
+trung_chinh_xac,e5c000d50cbb8c75,validation,raddish,validation/raddish/Image_3.jpg,ban_sao_cua: train/raddish/Image_100.jpg
+trung_chinh_xac,e5c000d50cbb8c75,test,raddish,test/raddish/Image_3.jpg,ban_sao_cua: train/raddish/Image_100.jpg
+trung_chinh_xac,691691f011c5c587,train,raddish,train/raddish/Image_98.jpg,ban_sao_cua: train/raddish/Image_2.jpg
+trung_chinh_xac,691691f011c5c587,validation,raddish,validation/raddish/Image_2.jpg,ban_sao_cua: train/raddish/Image_2.jpg
+trung_chinh_xac,691691f011c5c587,test,raddish,test/raddish/Image_2.jpg,ban_sao_cua: train/raddish/Image_2.jpg
+trung_chinh_xac,7862303f2f300afc,train,raddish,train/raddish/Image_99.jpg,ban_sao_cua: train/raddish/Image_3.jpg
+trung_chinh_xac,7862303f2f300afc,validation,raddish,validation/raddish/Image_4.jpg,ban_sao_cua: train/raddish/Image_3.jpg
+trung_chinh_xac,7862303f2f300afc,test,raddish,test/raddish/Image_4.jpg,ban_sao_cua: train/raddish/Image_3.jpg
+trung_chinh_xac,93b6ced9006d95fb,validation,raddish,validation/raddish/Image_6.jpg,ban_sao_cua: train/raddish/Image_5.jpg
+trung_chinh_xac,93b6ced9006d95fb,test,raddish,test/raddish/Image_6.jpg,ban_sao_cua: train/raddish/Image_5.jpg
+trung_chinh_xac,cc47cfa3b3bd1b7b,validation,raddish,validation/raddish/Image_7.jpg,ban_sao_cua: train/raddish/Image_6.jpg
+trung_chinh_xac,cc47cfa3b3bd1b7b,test,raddish,test/raddish/Image_7.jpg,ban_sao_cua: train/raddish/Image_6.jpg
+trung_chinh_xac,25081a32c8fc25b2,validation,raddish,validation/raddish/Image_8.jpg,ban_sao_cua: train/raddish/Image_7.jpg
+trung_chinh_xac,25081a32c8fc25b2,test,raddish,test/raddish/Image_8.jpg,ban_sao_cua: train/raddish/Image_7.jpg
+trung_chinh_xac,4fb4fb897ee254a9,test,raddish,test/raddish/Image_9.jpeg,ban_sao_cua: train/raddish/Image_8.jpeg
+trung_chinh_xac,33df77ae84577051,validation,raddish,validation/raddish/Image_5.png,ban_sao_cua: train/raddish/Image_9.png
+trung_chinh_xac,33df77ae84577051,test,raddish,test/raddish/Image_5.png,ban_sao_cua: train/raddish/Image_9.png
+trung_chinh_xac,dfc68944a3ec3f8a,train,soy beans,train/soy beans/Image_97.jpg,ban_sao_cua: train/soy beans/Image_1.jpg
+trung_chinh_xac,dfc68944a3ec3f8a,validation,soy beans,validation/soy beans/Image_1.jpg,ban_sao_cua: train/soy beans/Image_1.jpg
+trung_chinh_xac,dfc68944a3ec3f8a,test,soy beans,test/soy beans/Image_1.jpg,ban_sao_cua: train/soy beans/Image_1.jpg
+trung_chinh_xac,5cf8412d4f9aeba4,validation,soy beans,validation/soy beans/Image_9.jpg,ban_sao_cua: train/soy beans/Image_10.jpg
+trung_chinh_xac,5cf8412d4f9aeba4,test,soy beans,test/soy beans/Image_9.jpg,ban_sao_cua: train/soy beans/Image_10.jpg
+trung_chinh_xac,152963bc9231962f,train,soy beans,train/soy beans/Image_4.jpg,ban_sao_cua: train/soy beans/Image_100.jpg
+trung_chinh_xac,152963bc9231962f,validation,soy beans,validation/soy beans/Image_4.jpg,ban_sao_cua: train/soy beans/Image_100.jpg
+trung_chinh_xac,152963bc9231962f,test,soy beans,test/soy beans/Image_4.jpg,ban_sao_cua: train/soy beans/Image_100.jpg
+trung_chinh_xac,8e65c251efd23b49,train,soy beans,train/soy beans/Image_98.jpg,ban_sao_cua: train/soy beans/Image_2.jpg
+trung_chinh_xac,8e65c251efd23b49,validation,soy beans,validation/soy beans/Image_2.jpg,ban_sao_cua: train/soy beans/Image_2.jpg
+trung_chinh_xac,8e65c251efd23b49,test,soy beans,test/soy beans/Image_2.jpg,ban_sao_cua: train/soy beans/Image_2.jpg
+trung_chinh_xac,4aa959678ce45b1c,train,soy beans,train/soy beans/Image_99.jpg,ban_sao_cua: train/soy beans/Image_3.jpg
+trung_chinh_xac,4aa959678ce45b1c,validation,soy beans,validation/soy beans/Image_3.jpg,ban_sao_cua: train/soy beans/Image_3.jpg
+trung_chinh_xac,4aa959678ce45b1c,test,soy beans,test/soy beans/Image_3.jpg,ban_sao_cua: train/soy beans/Image_3.jpg
+trung_chinh_xac,3840aaa37a13fefe,validation,soy beans,validation/soy beans/Image_5.jpg,ban_sao_cua: train/soy beans/Image_5.jpg
+trung_chinh_xac,3840aaa37a13fefe,test,soy beans,test/soy beans/Image_5.jpg,ban_sao_cua: train/soy beans/Image_5.jpg
+trung_chinh_xac,ca36a32a0b926793,validation,soy beans,validation/soy beans/Image_6.jpg,ban_sao_cua: train/soy beans/Image_6.jpg
+trung_chinh_xac,ca36a32a0b926793,test,soy beans,test/soy beans/Image_6.jpg,ban_sao_cua: train/soy beans/Image_6.jpg
+trung_chinh_xac,d1671b3be8fcd9f9,validation,soy beans,validation/soy beans/Image_10.jpg,ban_sao_cua: train/soy beans/Image_8.jpg
+trung_chinh_xac,d1671b3be8fcd9f9,test,soy beans,test/soy beans/Image_10.jpg,ban_sao_cua: train/soy beans/Image_8.jpg
+trung_chinh_xac,86fc2b63b129a34c,validation,soy beans,validation/soy beans/Image_8.jpg,ban_sao_cua: train/soy beans/Image_9.jpg
+trung_chinh_xac,86fc2b63b129a34c,test,soy beans,test/soy beans/Image_8.jpg,ban_sao_cua: train/soy beans/Image_9.jpg
+trung_chinh_xac,c0a05d5ee62f20f9,train,spinach,train/spinach/Image_94.jpg,ban_sao_cua: train/spinach/Image_1.jpg
+trung_chinh_xac,c0a05d5ee62f20f9,validation,spinach,validation/spinach/Image_1.jpg,ban_sao_cua: train/spinach/Image_1.jpg
+trung_chinh_xac,c0a05d5ee62f20f9,test,spinach,test/spinach/Image_1.jpg,ban_sao_cua: train/spinach/Image_1.jpg
+trung_chinh_xac,79e1bc09d26680f8,validation,spinach,validation/spinach/Image_10.jpg,ban_sao_cua: train/spinach/Image_10.jpg
+trung_chinh_xac,79e1bc09d26680f8,test,spinach,test/spinach/Image_10.jpg,ban_sao_cua: train/spinach/Image_10.jpg
+trung_chinh_xac,037fcb251538fe2c,train,spinach,train/spinach/Image_7.jpg,ban_sao_cua: train/spinach/Image_100.jpg
+trung_chinh_xac,037fcb251538fe2c,validation,spinach,validation/spinach/Image_7.jpg,ban_sao_cua: train/spinach/Image_100.jpg
+trung_chinh_xac,037fcb251538fe2c,test,spinach,test/spinach/Image_7.jpg,ban_sao_cua: train/spinach/Image_100.jpg
+trung_chinh_xac,a1972cafc0dcde5d,train,spinach,train/spinach/Image_95.jpg,ban_sao_cua: train/spinach/Image_2.jpg
+trung_chinh_xac,a1972cafc0dcde5d,validation,spinach,validation/spinach/Image_2.jpg,ban_sao_cua: train/spinach/Image_2.jpg
+trung_chinh_xac,a1972cafc0dcde5d,test,spinach,test/spinach/Image_2.jpg,ban_sao_cua: train/spinach/Image_2.jpg
+trung_chinh_xac,dde45fe13035dcd5,train,spinach,train/spinach/Image_96.jpg,ban_sao_cua: train/spinach/Image_3.jpg
+trung_chinh_xac,dde45fe13035dcd5,validation,spinach,validation/spinach/Image_3.jpg,ban_sao_cua: train/spinach/Image_3.jpg
+trung_chinh_xac,dde45fe13035dcd5,test,spinach,test/spinach/Image_3.jpg,ban_sao_cua: train/spinach/Image_3.jpg
+trung_chinh_xac,0c9c66009f88736f,train,spinach,train/spinach/Image_97.jpg,ban_sao_cua: train/spinach/Image_4.jpg
+trung_chinh_xac,0c9c66009f88736f,validation,spinach,validation/spinach/Image_5.jpg,ban_sao_cua: train/spinach/Image_4.jpg
+trung_chinh_xac,0c9c66009f88736f,test,spinach,test/spinach/Image_5.jpg,ban_sao_cua: train/spinach/Image_4.jpg
+trung_chinh_xac,16b37852785071cb,train,spinach,train/spinach/Image_98.jpg,ban_sao_cua: train/spinach/Image_5.jpg
+trung_chinh_xac,16b37852785071cb,validation,spinach,validation/spinach/Image_4.jpg,ban_sao_cua: train/spinach/Image_5.jpg
+trung_chinh_xac,16b37852785071cb,test,spinach,test/spinach/Image_4.jpg,ban_sao_cua: train/spinach/Image_5.jpg
+trung_chinh_xac,d341abe0cd2d21fc,train,spinach,train/spinach/Image_99.jpg,ban_sao_cua: train/spinach/Image_6.jpg
+trung_chinh_xac,d341abe0cd2d21fc,validation,spinach,validation/spinach/Image_6.jpg,ban_sao_cua: train/spinach/Image_6.jpg
+trung_chinh_xac,d341abe0cd2d21fc,test,spinach,test/spinach/Image_6.jpg,ban_sao_cua: train/spinach/Image_6.jpg
+trung_chinh_xac,cc6d54a6b6628bbe,validation,spinach,validation/spinach/Image_8.jpg,ban_sao_cua: train/spinach/Image_8.jpg
+trung_chinh_xac,cc6d54a6b6628bbe,test,spinach,test/spinach/Image_8.jpg,ban_sao_cua: train/spinach/Image_8.jpg
+trung_chinh_xac,bacdf27e5e1cfaaa,validation,spinach,validation/spinach/Image_9.jpg,ban_sao_cua: train/spinach/Image_9.jpg
+trung_chinh_xac,bacdf27e5e1cfaaa,test,spinach,test/spinach/Image_9.jpg,ban_sao_cua: train/spinach/Image_9.jpg
+trung_chinh_xac,37e331c0e4c17f31,train,sweetcorn,train/sweetcorn/Image_93.jpg,ban_sao_cua: train/sweetcorn/Image_1.jpg
+trung_chinh_xac,37e331c0e4c17f31,validation,sweetcorn,validation/sweetcorn/Image_1.jpg,ban_sao_cua: train/sweetcorn/Image_1.jpg
+trung_chinh_xac,37e331c0e4c17f31,test,sweetcorn,test/sweetcorn/Image_1.jpg,ban_sao_cua: train/sweetcorn/Image_1.jpg
+trung_chinh_xac,b9d208ffc363dc1e,validation,sweetcorn,validation/sweetcorn/Image_10.jpg,ban_sao_cua: train/sweetcorn/Image_10.jpg
+trung_chinh_xac,b9d208ffc363dc1e,test,sweetcorn,test/sweetcorn/Image_10.jpg,ban_sao_cua: train/sweetcorn/Image_10.jpg
+trung_chinh_xac,11b847c7cd036e8e,train,sweetcorn,train/sweetcorn/Image_8.jpg,ban_sao_cua: train/sweetcorn/Image_100.jpg
+trung_chinh_xac,11b847c7cd036e8e,validation,sweetcorn,validation/sweetcorn/Image_7.jpg,ban_sao_cua: train/sweetcorn/Image_100.jpg
+trung_chinh_xac,11b847c7cd036e8e,test,sweetcorn,test/sweetcorn/Image_7.jpg,ban_sao_cua: train/sweetcorn/Image_100.jpg
+trung_chinh_xac,f58ff9c495c0a37e,train,sweetcorn,train/sweetcorn/Image_94.jpg,ban_sao_cua: train/sweetcorn/Image_2.jpg
+trung_chinh_xac,f58ff9c495c0a37e,validation,sweetcorn,validation/sweetcorn/Image_2.jpg,ban_sao_cua: train/sweetcorn/Image_2.jpg
+trung_chinh_xac,f58ff9c495c0a37e,test,sweetcorn,test/sweetcorn/Image_2.jpg,ban_sao_cua: train/sweetcorn/Image_2.jpg
+trung_chinh_xac,52990a93de9ba3e8,train,sweetcorn,train/sweetcorn/Image_95.jpg,ban_sao_cua: train/sweetcorn/Image_3.jpg
+trung_chinh_xac,52990a93de9ba3e8,validation,sweetcorn,validation/sweetcorn/Image_3.jpg,ban_sao_cua: train/sweetcorn/Image_3.jpg
+trung_chinh_xac,52990a93de9ba3e8,test,sweetcorn,test/sweetcorn/Image_3.jpg,ban_sao_cua: train/sweetcorn/Image_3.jpg
+trung_chinh_xac,cdc56a4aac1322eb,train,sweetcorn,train/sweetcorn/Image_96.jpg,ban_sao_cua: train/sweetcorn/Image_4.jpg
+trung_chinh_xac,cdc56a4aac1322eb,validation,sweetcorn,validation/sweetcorn/Image_4.jpg,ban_sao_cua: train/sweetcorn/Image_4.jpg
+trung_chinh_xac,cdc56a4aac1322eb,test,sweetcorn,test/sweetcorn/Image_4.jpg,ban_sao_cua: train/sweetcorn/Image_4.jpg
+trung_chinh_xac,dd8252a381ca8b00,train,sweetcorn,train/sweetcorn/Image_97.jpg,ban_sao_cua: train/sweetcorn/Image_5.jpg
+trung_chinh_xac,dd8252a381ca8b00,validation,sweetcorn,validation/sweetcorn/Image_8.jpg,ban_sao_cua: train/sweetcorn/Image_5.jpg
+trung_chinh_xac,dd8252a381ca8b00,test,sweetcorn,test/sweetcorn/Image_8.jpg,ban_sao_cua: train/sweetcorn/Image_5.jpg
+trung_chinh_xac,65031dbc254a151e,train,sweetcorn,train/sweetcorn/Image_98.jpg,ban_sao_cua: train/sweetcorn/Image_6.jpg
+trung_chinh_xac,65031dbc254a151e,validation,sweetcorn,validation/sweetcorn/Image_6.jpg,ban_sao_cua: train/sweetcorn/Image_6.jpg
+trung_chinh_xac,65031dbc254a151e,test,sweetcorn,test/sweetcorn/Image_6.jpg,ban_sao_cua: train/sweetcorn/Image_6.jpg
+trung_chinh_xac,b3be0ba6d7a2de4b,train,sweetpotato,train/sweetpotato/Image_98.jpg,ban_sao_cua: train/sweetpotato/Image_2.jpg
+trung_chinh_xac,b3be0ba6d7a2de4b,validation,sweetpotato,validation/sweetpotato/Image_1.jpg,ban_sao_cua: train/sweetpotato/Image_2.jpg
+trung_chinh_xac,b3be0ba6d7a2de4b,validation,sweetpotato,validation/sweetpotato/Image_9.jpg,ban_sao_cua: train/sweetpotato/Image_2.jpg
+trung_chinh_xac,b3be0ba6d7a2de4b,test,sweetpotato,test/sweetpotato/Image_1.jpg,ban_sao_cua: train/sweetpotato/Image_2.jpg
+trung_chinh_xac,b3be0ba6d7a2de4b,test,sweetpotato,test/sweetpotato/Image_9.jpg,ban_sao_cua: train/sweetpotato/Image_2.jpg
+trung_chinh_xac,3c0dd4d720565b61,train,sweetpotato,train/sweetpotato/Image_99.jpg,ban_sao_cua: train/sweetpotato/Image_3.jpg
+trung_chinh_xac,3c0dd4d720565b61,validation,sweetpotato,validation/sweetpotato/Image_10.jpg,ban_sao_cua: train/sweetpotato/Image_3.jpg
+trung_chinh_xac,3c0dd4d720565b61,validation,sweetpotato,validation/sweetpotato/Image_2.jpg,ban_sao_cua: train/sweetpotato/Image_3.jpg
+trung_chinh_xac,3c0dd4d720565b61,test,sweetpotato,test/sweetpotato/Image_10.jpg,ban_sao_cua: train/sweetpotato/Image_3.jpg
+trung_chinh_xac,3c0dd4d720565b61,test,sweetpotato,test/sweetpotato/Image_2.jpg,ban_sao_cua: train/sweetpotato/Image_3.jpg
+trung_chinh_xac,8acbc65fa2b40149,validation,sweetpotato,validation/sweetpotato/Image_6.jpg,ban_sao_cua: train/sweetpotato/Image_5.jpg
+trung_chinh_xac,8acbc65fa2b40149,test,sweetpotato,test/sweetpotato/Image_6.jpg,ban_sao_cua: train/sweetpotato/Image_5.jpg
+trung_chinh_xac,5eb2b9cfef085b2b,validation,sweetpotato,validation/sweetpotato/Image_4.jpg,ban_sao_cua: train/sweetpotato/Image_97.jpg
+trung_chinh_xac,5eb2b9cfef085b2b,validation,sweetpotato,validation/sweetpotato/Image_8.jpg,ban_sao_cua: train/sweetpotato/Image_97.jpg
+trung_chinh_xac,5eb2b9cfef085b2b,test,sweetpotato,test/sweetpotato/Image_4.jpg,ban_sao_cua: train/sweetpotato/Image_97.jpg
+trung_chinh_xac,5eb2b9cfef085b2b,test,sweetpotato,test/sweetpotato/Image_8.jpg,ban_sao_cua: train/sweetpotato/Image_97.jpg
+trung_chinh_xac,5a6236242df2f3f7,train,tomato,train/tomato/Image_99.jpg,ban_sao_cua: train/tomato/Image_1.jpg
+trung_chinh_xac,5a6236242df2f3f7,validation,tomato,validation/tomato/Image_1.jpg,ban_sao_cua: train/tomato/Image_1.jpg
+trung_chinh_xac,5a6236242df2f3f7,validation,tomato,validation/tomato/Image_10.jpg,ban_sao_cua: train/tomato/Image_1.jpg
+trung_chinh_xac,5a6236242df2f3f7,test,tomato,test/tomato/Image_1.jpg,ban_sao_cua: train/tomato/Image_1.jpg
+trung_chinh_xac,5a6236242df2f3f7,test,tomato,test/tomato/Image_10.jpg,ban_sao_cua: train/tomato/Image_1.jpg
+trung_chinh_xac,de2f0d8d5cee9bd8,validation,tomato,validation/tomato/Image_7.jpg,ban_sao_cua: train/tomato/Image_10.jpg
+trung_chinh_xac,de2f0d8d5cee9bd8,test,tomato,test/tomato/Image_7.jpg,ban_sao_cua: train/tomato/Image_10.jpg
+trung_chinh_xac,b1b7ef51fe0e373e,train,tomato,train/tomato/Image_2.jpg,ban_sao_cua: train/tomato/Image_100.jpg
+trung_chinh_xac,b1b7ef51fe0e373e,validation,tomato,validation/tomato/Image_2.jpg,ban_sao_cua: train/tomato/Image_100.jpg
+trung_chinh_xac,b1b7ef51fe0e373e,test,tomato,test/tomato/Image_2.jpg,ban_sao_cua: train/tomato/Image_100.jpg
+trung_chinh_xac,3ff38293844269b5,validation,tomato,validation/tomato/Image_3.jpg,ban_sao_cua: train/tomato/Image_3.jpg
+trung_chinh_xac,3ff38293844269b5,test,tomato,test/tomato/Image_3.jpg,ban_sao_cua: train/tomato/Image_3.jpg
+trung_chinh_xac,8f5ab3607858a720,validation,tomato,validation/tomato/Image_6.jpg,ban_sao_cua: train/tomato/Image_4.jpg
+trung_chinh_xac,8f5ab3607858a720,test,tomato,test/tomato/Image_6.jpg,ban_sao_cua: train/tomato/Image_4.jpg
+trung_chinh_xac,a90eaa8cebfc2d37,validation,tomato,validation/tomato/Image_5.jpg,ban_sao_cua: train/tomato/Image_5.jpg
+trung_chinh_xac,a90eaa8cebfc2d37,test,tomato,test/tomato/Image_5.jpg,ban_sao_cua: train/tomato/Image_5.jpg
+trung_chinh_xac,2c5f39b79f380da3,validation,tomato,validation/tomato/Image_4.jpg,ban_sao_cua: train/tomato/Image_6.jpg
+trung_chinh_xac,2c5f39b79f380da3,test,tomato,test/tomato/Image_4.jpg,ban_sao_cua: train/tomato/Image_6.jpg
+trung_chinh_xac,a835a75cbd9f9eb2,validation,tomato,validation/tomato/Image_9.jpg,ban_sao_cua: train/tomato/Image_7.jpg
+trung_chinh_xac,a835a75cbd9f9eb2,test,tomato,test/tomato/Image_9.jpg,ban_sao_cua: train/tomato/Image_7.jpg
+trung_chinh_xac,14df9688b4049a3f,validation,tomato,validation/tomato/Image_8.jpg,ban_sao_cua: train/tomato/Image_9.jpg
+trung_chinh_xac,14df9688b4049a3f,test,tomato,test/tomato/Image_8.jpg,ban_sao_cua: train/tomato/Image_9.jpg
+trung_chinh_xac,c519a83e8d4b2f5e,train,turnip,train/turnip/Image_94.jpg,ban_sao_cua: train/turnip/Image_1.jpg
+trung_chinh_xac,c519a83e8d4b2f5e,validation,turnip,validation/turnip/Image_1.jpg,ban_sao_cua: train/turnip/Image_1.jpg
+trung_chinh_xac,c519a83e8d4b2f5e,validation,turnip,validation/turnip/Image_10.jpg,ban_sao_cua: train/turnip/Image_1.jpg
+trung_chinh_xac,c519a83e8d4b2f5e,test,turnip,test/turnip/Image_1.jpg,ban_sao_cua: train/turnip/Image_1.jpg
+trung_chinh_xac,c519a83e8d4b2f5e,test,turnip,test/turnip/Image_10.jpg,ban_sao_cua: train/turnip/Image_1.jpg
+trung_chinh_xac,d3785bdeda6b8cee,validation,turnip,validation/turnip/Image_9.jpg,ban_sao_cua: train/turnip/Image_10.jpg
+trung_chinh_xac,d3785bdeda6b8cee,test,turnip,test/turnip/Image_9.jpg,ban_sao_cua: train/turnip/Image_10.jpg
+trung_chinh_xac,03f5fce75ed5c215,train,turnip,train/turnip/Image_7.jpg,ban_sao_cua: train/turnip/Image_100.jpg
+trung_chinh_xac,03f5fce75ed5c215,validation,turnip,validation/turnip/Image_7.jpg,ban_sao_cua: train/turnip/Image_100.jpg
+trung_chinh_xac,03f5fce75ed5c215,test,turnip,test/turnip/Image_7.jpg,ban_sao_cua: train/turnip/Image_100.jpg
+trung_chinh_xac,8ea4aa7b11f07806,train,turnip,train/turnip/Image_95.jpg,ban_sao_cua: train/turnip/Image_2.jpg
+trung_chinh_xac,8ea4aa7b11f07806,validation,turnip,validation/turnip/Image_2.jpg,ban_sao_cua: train/turnip/Image_2.jpg
+trung_chinh_xac,8ea4aa7b11f07806,test,turnip,test/turnip/Image_2.jpg,ban_sao_cua: train/turnip/Image_2.jpg
+trung_chinh_xac,ebb63766f757475b,train,turnip,train/turnip/Image_96.jpg,ban_sao_cua: train/turnip/Image_3.jpg
+trung_chinh_xac,ebb63766f757475b,validation,turnip,validation/turnip/Image_3.jpg,ban_sao_cua: train/turnip/Image_3.jpg
+trung_chinh_xac,ebb63766f757475b,test,turnip,test/turnip/Image_3.jpg,ban_sao_cua: train/turnip/Image_3.jpg
+trung_chinh_xac,a2f50ea8006b6820,train,turnip,train/turnip/Image_97.jpg,ban_sao_cua: train/turnip/Image_4.jpg
+trung_chinh_xac,a2f50ea8006b6820,validation,turnip,validation/turnip/Image_4.jpg,ban_sao_cua: train/turnip/Image_4.jpg
+trung_chinh_xac,a2f50ea8006b6820,test,turnip,test/turnip/Image_4.jpg,ban_sao_cua: train/turnip/Image_4.jpg
+trung_chinh_xac,a58f96781369316d,train,turnip,train/turnip/Image_98.jpg,ban_sao_cua: train/turnip/Image_5.jpg
+trung_chinh_xac,a58f96781369316d,validation,turnip,validation/turnip/Image_6.jpg,ban_sao_cua: train/turnip/Image_5.jpg
+trung_chinh_xac,a58f96781369316d,test,turnip,test/turnip/Image_6.jpg,ban_sao_cua: train/turnip/Image_5.jpg
+trung_chinh_xac,fd1998172f465682,train,turnip,train/turnip/Image_99.jpg,ban_sao_cua: train/turnip/Image_6.jpg
+trung_chinh_xac,fd1998172f465682,validation,turnip,validation/turnip/Image_5.jpg,ban_sao_cua: train/turnip/Image_6.jpg
+trung_chinh_xac,fd1998172f465682,test,turnip,test/turnip/Image_5.jpg,ban_sao_cua: train/turnip/Image_6.jpg
+trung_chinh_xac,27c080fed5267ebe,validation,turnip,validation/turnip/Image_8.jpg,ban_sao_cua: train/turnip/Image_9.jpg
+trung_chinh_xac,27c080fed5267ebe,test,turnip,test/turnip/Image_8.jpg,ban_sao_cua: train/turnip/Image_9.jpg
+trung_chinh_xac,8b9b4832f9c4b06d,train,watermelon,train/watermelon/Image_97.jpg,ban_sao_cua: train/watermelon/Image_1.jpg
+trung_chinh_xac,8b9b4832f9c4b06d,validation,watermelon,validation/watermelon/Image_1.jpg,ban_sao_cua: train/watermelon/Image_1.jpg
+trung_chinh_xac,8b9b4832f9c4b06d,test,watermelon,test/watermelon/Image_1.jpg,ban_sao_cua: train/watermelon/Image_1.jpg
+trung_chinh_xac,954597bb38980c24,validation,watermelon,validation/watermelon/Image_10.jpg,ban_sao_cua: train/watermelon/Image_10.jpg
+trung_chinh_xac,954597bb38980c24,test,watermelon,test/watermelon/Image_10.jpg,ban_sao_cua: train/watermelon/Image_10.jpg
+trung_chinh_xac,43081dabb92aafd9,train,watermelon,train/watermelon/Image_4.jpg,ban_sao_cua: train/watermelon/Image_100.jpg
+trung_chinh_xac,43081dabb92aafd9,validation,watermelon,validation/watermelon/Image_4.jpg,ban_sao_cua: train/watermelon/Image_100.jpg
+trung_chinh_xac,43081dabb92aafd9,test,watermelon,test/watermelon/Image_4.jpg,ban_sao_cua: train/watermelon/Image_100.jpg
+trung_chinh_xac,ff91fd3ab2645327,train,watermelon,train/watermelon/Image_98.jpg,ban_sao_cua: train/watermelon/Image_2.jpg
+trung_chinh_xac,ff91fd3ab2645327,validation,watermelon,validation/watermelon/Image_2.jpg,ban_sao_cua: train/watermelon/Image_2.jpg
+trung_chinh_xac,ff91fd3ab2645327,test,watermelon,test/watermelon/Image_2.jpg,ban_sao_cua: train/watermelon/Image_2.jpg
+trung_chinh_xac,8c80d986a4beba21,train,watermelon,train/watermelon/Image_99.jpg,ban_sao_cua: train/watermelon/Image_3.jpg
+trung_chinh_xac,8c80d986a4beba21,validation,watermelon,validation/watermelon/Image_3.jpg,ban_sao_cua: train/watermelon/Image_3.jpg
+trung_chinh_xac,8c80d986a4beba21,test,watermelon,test/watermelon/Image_3.jpg,ban_sao_cua: train/watermelon/Image_3.jpg
+trung_chinh_xac,8368c5f07d5ad9a6,validation,watermelon,validation/watermelon/Image_5.jpg,ban_sao_cua: train/watermelon/Image_5.jpg
+trung_chinh_xac,8368c5f07d5ad9a6,test,watermelon,test/watermelon/Image_5.jpg,ban_sao_cua: train/watermelon/Image_5.jpg
+trung_chinh_xac,497c26e071a8b5b1,validation,watermelon,validation/watermelon/Image_6.jpg,ban_sao_cua: train/watermelon/Image_6.jpg
+trung_chinh_xac,497c26e071a8b5b1,test,watermelon,test/watermelon/Image_6.jpg,ban_sao_cua: train/watermelon/Image_6.jpg
+trung_chinh_xac,9ceecdb75138ed78,validation,watermelon,validation/watermelon/Image_7.jpg,ban_sao_cua: train/watermelon/Image_7.jpg
+trung_chinh_xac,9ceecdb75138ed78,test,watermelon,test/watermelon/Image_7.jpg,ban_sao_cua: train/watermelon/Image_7.jpg
+trung_chinh_xac,4b6f4b9624b20fe6,validation,watermelon,validation/watermelon/Image_8.jpg,ban_sao_cua: train/watermelon/Image_8.jpg
+trung_chinh_xac,4b6f4b9624b20fe6,test,watermelon,test/watermelon/Image_8.jpg,ban_sao_cua: train/watermelon/Image_8.jpg
+trung_chinh_xac,fe7c7361e6beb911,validation,watermelon,validation/watermelon/Image_9.jpg,ban_sao_cua: train/watermelon/Image_9.jpg
+trung_chinh_xac,fe7c7361e6beb911,test,watermelon,test/watermelon/Image_9.jpg,ban_sao_cua: train/watermelon/Image_9.jpg
+trung_chinh_xac,cf5c47239641f10c,test,apple,test/apple/Image_4.jpg,ban_sao_cua: validation/apple/Image_4.jpg
+trung_chinh_xac,710bd2bd75321cd0,test,apple,test/apple/Image_5.jpg,ban_sao_cua: validation/apple/Image_5.jpg
+trung_chinh_xac,d57976ede72d2bdb,test,apple,test/apple/Image_9.jpg,ban_sao_cua: validation/apple/Image_9.jpg
+trung_chinh_xac,19d930dea0f2f62d,test,banana,test/banana/Image_2.jpg,ban_sao_cua: validation/banana/Image_2.jpg
+trung_chinh_xac,a3b1a4cecaba5815,test,banana,test/banana/Image_9.jpg,ban_sao_cua: validation/banana/Image_9.jpg
+trung_chinh_xac,a1e91218445f4094,test,carrot,test/carrot/Image_4.png,ban_sao_cua: validation/carrot/Image_4.png
+trung_chinh_xac,e1d3b4c1d570fe43,test,chilli pepper,test/chilli pepper/Image_2.png,ban_sao_cua: validation/chilli pepper/Image_2.png
+trung_chinh_xac,9e904d8f78ff8533,test,potato,test/potato/Image_2.jpg,ban_sao_cua: validation/potato/Image_2.jpg
+trung_chinh_xac,1beaeb8d6ddd7e42,test,potato,test/potato/Image_8.jpg,ban_sao_cua: validation/potato/Image_8.jpg
+trung_chinh_xac,6f9505d4821cdb2e,test,soy beans,test/soy beans/Image_7.jpg,ban_sao_cua: validation/soy beans/Image_7.jpg
+trung_chinh_xac,640e55c7c0c4eef6,test,sweetpotato,test/sweetpotato/Image_5.jpg,ban_sao_cua: validation/sweetpotato/Image_5.jpg
+trung_chinh_xac,ade51caaa737a4b4,test,sweetpotato,test/sweetpotato/Image_7.jpg,ban_sao_cua: validation/sweetpotato/Image_7.jpg
+cum_gan_trung,group_0069,train|train,banana|banana,train/banana/Image_100.jpg <-> train/banana/Image_8.jpg,dHash_hamming=0; MAE=0.00017
+cum_gan_trung,group_0069,train|validation,banana|banana,train/banana/Image_100.jpg <-> validation/banana/Image_8.jpg,dHash_hamming=0; MAE=0.00055
+cum_gan_trung,group_0087,train|train,banana|banana,train/banana/Image_41.jpg <-> train/banana/Image_53.png,dHash_hamming=0; MAE=0.00123
+cum_gan_trung,group_0089,train|train,banana|banana,train/banana/Image_43.png <-> train/banana/Image_61.png,dHash_hamming=0; MAE=0.00490
+cum_gan_trung,group_0110,train|train,banana|banana,train/banana/Image_65.png <-> train/banana/Image_80.png,dHash_hamming=1; MAE=0.01401
+cum_gan_trung,group_0069,train|validation,banana|banana,train/banana/Image_8.jpg <-> validation/banana/Image_8.jpg,dHash_hamming=0; MAE=0.00054
+cum_gan_trung,group_0247,train|train,bell pepper|capsicum,train/bell pepper/Image_44.jpg <-> train/capsicum/Image_47.jpg,dHash_hamming=0; MAE=0.00058
+cum_gan_trung,group_0271,train|train,bell pepper|capsicum,train/bell pepper/Image_7.jpg <-> train/capsicum/Image_7.jpg,dHash_hamming=0; MAE=0.00108
+cum_gan_trung,group_0474,train|train,carrot|carrot,train/carrot/Image_28.jpg <-> train/carrot/Image_53.jpg,dHash_hamming=4; MAE=0.04512
+cum_gan_trung,group_0474,train|train,carrot|carrot,train/carrot/Image_53.jpg <-> train/carrot/Image_60.jpg,dHash_hamming=2; MAE=0.03357
+cum_gan_trung,group_0743,train|test,corn|corn,train/corn/Image_7.jpg <-> test/corn/Image_7.jpg,dHash_hamming=0; MAE=0.00012
+cum_gan_trung,group_0962,train|train,garlic|garlic,train/garlic/Image_41.jpg <-> train/garlic/Image_76.jpg,dHash_hamming=2; MAE=0.04585
+cum_gan_trung,group_1204,train|train,jalepeno|kiwi,train/jalepeno/Image_4.jpg <-> train/kiwi/Image_1.jpg,dHash_hamming=2; MAE=0.04542
+cum_gan_trung,group_1823,train|train,pear|pear,train/pear/Image_28.jpg <-> train/pear/Image_7.jpg,dHash_hamming=4; MAE=0.04566
+cum_gan_trung,group_2165,train|train,potato|potato,train/potato/Image_44.jpg <-> train/potato/Image_62.jpg,dHash_hamming=0; MAE=0.03984
+cum_gan_trung,group_2257,train|train,raddish|raddish,train/raddish/Image_54.png <-> train/raddish/Image_65.jpg,dHash_hamming=4; MAE=0.02954
+cum_gan_trung,group_2353,train|validation,soy beans|soy beans,train/soy beans/Image_7.jpg <-> validation/soy beans/Image_7.jpg,dHash_hamming=0; MAE=0.00118
+cum_gan_trung,group_2482,train|train,sweetcorn|sweetcorn,train/sweetcorn/Image_2.jpg <-> train/sweetcorn/Image_62.jpg,dHash_hamming=1; MAE=0.00257
