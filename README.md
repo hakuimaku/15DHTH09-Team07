@@ -11,7 +11,9 @@ Kho lưu trữ tổng hợp toàn bộ sản phẩm nộp cuối kỳ học ph�
 
 | Thư mục | Nội dung |
 | :--- | :--- |
-| [`BTCN_VoChauBaoTien/`](BTCN_VoChauBaoTien/) | Bài tập cá nhân — **Võ Châu Bảo Tiến** (`2001240499`): notebook, dữ liệu `BTCN_2001240499.csv`, báo cáo PDF/DOCX. |
+| [`HocMay_BTCN_2001240095.zip`](HocMay_BTCN_2001240095.zip) | Bài tập cá nhân — **Nguyễn Hoàng Dũng** (`2001240095`). |
+| [`HocMay_BTCN_2001240499.zip`](HocMay_BTCN_2001240499.zip) | Bài tập cá nhân — **Võ Châu Bảo Tiến** (`2001240499`). |
+| [`Học máy_BTCN_2045230080_15DHTH09.zip`](H%E1%BB%8Dc%20m%C3%A1y_BTCN_2045230080_15DHTH09.zip) | Bài tập cá nhân — **Đinh Thị Quỳnh** (`2045230080`). |
 | [`BTN/`](BTN/) | Bài tập nhóm (Nhóm 07): mã nguồn notebook & `requirements.txt`, dữ liệu kiểm kê, báo cáo PDF, biên bản họp và bảng phân công. |
 | [`GD1/`](GD1/) | Hồ sơ Đồ án Giai đoạn 1 (`HR05`): mã nguồn tái lập thực nghiệm, kết quả biểu đồ/CSV, video minh họa và báo cáo. |
 | [`DoAn/`](DoAn/) | Đồ án cuối môn (Giai đoạn 2 — Đề tài `DA-07`): mã nguồn NumPy tự cài đặt, kiểm thử `tests/`, ứng dụng web `app/`, kết quả `results/`, báo cáo PDF, slide bảo vệ, video demo và hồ sơ hành chính. |
